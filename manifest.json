@@ -66,14 +66,14 @@
     },
     {
       "id": "bandwise-academic-1",
-      "title": "Cambridge 21 – Test 1",
+      "title": "Bandwise 21 – Test 1",
       "kind": "academic",
       "sections": [
         "reading",
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-1/audio/part1.mp3",
@@ -102,21 +102,21 @@
         },
         {
           "path": "tests/bandwise-academic-1/test.json",
-          "sha256": "bffb0ae8d63ca4d7bc057ebcbdfc02e059832abad1c535f1ca8b5045739c13e9",
-          "size": 92467
+          "sha256": "406c944cd95aa018df768caffb206443388ded09b6608e554e6d8c2af85524a5",
+          "size": 92470
         }
       ]
     },
     {
       "id": "bandwise-academic-2",
-      "title": "Cambridge 21 – Test 2",
+      "title": "Bandwise 21 – Test 2",
       "kind": "academic",
       "sections": [
         "reading",
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-2/audio/part1.mp3",
@@ -150,21 +150,21 @@
         },
         {
           "path": "tests/bandwise-academic-2/test.json",
-          "sha256": "fbc040c89cf2f0144028f28e1a56ad7cb57d74737193f436f457c49c66f4cc71",
-          "size": 89069
+          "sha256": "643509164001ba32e5a68b43eb9cccd499fc50d46f201caacafffd79d0cea79d",
+          "size": 89068
         }
       ]
     },
     {
       "id": "bandwise-academic-3",
-      "title": "Cambridge 21 – Test 3",
+      "title": "Bandwise 21 – Test 3",
       "kind": "academic",
       "sections": [
         "reading",
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-3/audio/part1.mp3",
@@ -193,21 +193,21 @@
         },
         {
           "path": "tests/bandwise-academic-3/test.json",
-          "sha256": "1e84bb6133514459783039cd972d0dbb3690a3272f480c96191d61732fda07be",
-          "size": 83360
+          "sha256": "6b117e8d840a2defb9d4d709eb542841f883b8422e82e3ac5e5a7f1023530d40",
+          "size": 87383
         }
       ]
     },
     {
       "id": "bandwise-academic-4",
-      "title": "Cambridge 21 – Test 4",
+      "title": "Bandwise 21 – Test 4",
       "kind": "academic",
       "sections": [
         "reading",
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-4/audio/part1.mp3",
@@ -236,8 +236,8 @@
         },
         {
           "path": "tests/bandwise-academic-4/test.json",
-          "sha256": "4fe56fd9c6b315647fb332db6ac5c41671fb01a117f53078d1b2724dd0cb3178",
-          "size": 92174
+          "sha256": "a396bece65ed020f24ddf498bf5d41a925e3ae16dcc60f01a2badf5264501dbd",
+          "size": 92177
         }
       ]
     }

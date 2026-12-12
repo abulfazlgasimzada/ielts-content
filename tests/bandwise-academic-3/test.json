@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "bandwise-academic-3",
-  "title": "Bandwise Academic 3",
+  "title": "Bandwise 21 – Test 3",
   "kind": "academic",
   "reading": {
     "passages": [
@@ -82,13 +82,27 @@
               "- climate change, causing the disappearance of {{7}} which the saiga relied on"
             ],
             "answers": {
-              "1": ["dust"],
-              "2": ["blood"],
-              "3": ["coat"],
-              "4": ["horns"],
-              "5": ["habitat"],
-              "6": ["routes"],
-              "7": ["streams"]
+              "1": [
+                "dust"
+              ],
+              "2": [
+                "blood"
+              ],
+              "3": [
+                "coat"
+              ],
+              "4": [
+                "horns"
+              ],
+              "5": [
+                "habitat"
+              ],
+              "6": [
+                "routes"
+              ],
+              "7": [
+                "streams"
+              ]
             }
           },
           {
@@ -241,14 +255,30 @@
               "- {{26}} frequently build up during rush hours"
             ],
             "answers": {
-              "19": ["lanes"],
-              "20": ["boarding"],
-              "21": ["wheelchairs"],
-              "22": ["fuel"],
-              "23": ["flood"],
-              "24": ["smartcards"],
-              "25": ["gates"],
-              "26": ["queues"]
+              "19": [
+                "lanes"
+              ],
+              "20": [
+                "boarding"
+              ],
+              "21": [
+                "wheelchairs"
+              ],
+              "22": [
+                "fuel"
+              ],
+              "23": [
+                "flood"
+              ],
+              "24": [
+                "smartcards"
+              ],
+              "25": [
+                "gates"
+              ],
+              "26": [
+                "queues"
+              ]
             }
           }
         ]
@@ -723,16 +753,37 @@
               "- The {{10}} restaurant in a nearby village is recommended"
             ],
             "answers": {
-              "1": ["Northern"],
-              "2": ["week"],
-              "3": ["250", "two hundred and fifty"],
-              "4": ["voucher"],
-              "5": ["window"],
-              "6": ["books"],
-              "7": ["blanket"],
-              "8": ["dolphins"],
-              "9": ["Drum"],
-              "10": ["Italian"]
+              "1": [
+                "Northern"
+              ],
+              "2": [
+                "week"
+              ],
+              "3": [
+                "250",
+                "two hundred and fifty"
+              ],
+              "4": [
+                "voucher"
+              ],
+              "5": [
+                "window"
+              ],
+              "6": [
+                "books"
+              ],
+              "7": [
+                "blanket"
+              ],
+              "8": [
+                "dolphins"
+              ],
+              "9": [
+                "Drum"
+              ],
+              "10": [
+                "Italian"
+              ]
             }
           }
         ]
@@ -817,31 +868,73 @@
             "id": "l2-g1",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [11, 12],
+            "numbers": [
+              11,
+              12
+            ],
             "prompt": "Which **TWO** explanations for the popularity of street food are given?",
             "options": [
-              { "key": "A", "text": "low price" },
-              { "key": "B", "text": "locally sourced" },
-              { "key": "C", "text": "freshly made" },
-              { "key": "D", "text": "convenience" },
-              { "key": "E", "text": "unusual food" }
+              {
+                "key": "A",
+                "text": "low price"
+              },
+              {
+                "key": "B",
+                "text": "locally sourced"
+              },
+              {
+                "key": "C",
+                "text": "freshly made"
+              },
+              {
+                "key": "D",
+                "text": "convenience"
+              },
+              {
+                "key": "E",
+                "text": "unusual food"
+              }
             ],
-            "answer": ["C", "E"]
+            "answer": [
+              "C",
+              "E"
+            ]
           },
           {
             "id": "l2-g2",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [13, 14],
+            "numbers": [
+              13,
+              14
+            ],
             "prompt": "Which **TWO** places are recommended for new street food businesses?",
             "options": [
-              { "key": "A", "text": "music festivals" },
-              { "key": "B", "text": "food markets" },
-              { "key": "C", "text": "weddings" },
-              { "key": "D", "text": "parties" },
-              { "key": "E", "text": "parks" }
+              {
+                "key": "A",
+                "text": "music festivals"
+              },
+              {
+                "key": "B",
+                "text": "food markets"
+              },
+              {
+                "key": "C",
+                "text": "weddings"
+              },
+              {
+                "key": "D",
+                "text": "parties"
+              },
+              {
+                "key": "E",
+                "text": "parks"
+              }
             ],
-            "answer": ["B", "E"]
+            "answer": [
+              "B",
+              "E"
+            ]
           },
           {
             "id": "l2-g3",
@@ -852,9 +945,18 @@
                 "number": 15,
                 "prompt": "What does the speaker say about getting equipment for a street food business?",
                 "options": [
-                  { "key": "A", "text": "High quality equipment is a good investment." },
-                  { "key": "B", "text": "It's best to buy second-hand equipment." },
-                  { "key": "C", "text": "Renting equipment can be cheap." }
+                  {
+                    "key": "A",
+                    "text": "High quality equipment is a good investment."
+                  },
+                  {
+                    "key": "B",
+                    "text": "It's best to buy second-hand equipment."
+                  },
+                  {
+                    "key": "C",
+                    "text": "Renting equipment can be cheap."
+                  }
                 ],
                 "answer": "B"
               },
@@ -862,9 +964,18 @@
                 "number": 16,
                 "prompt": "What advice is given about creating a product for a street food business?",
                 "options": [
-                  { "key": "A", "text": "Provide information about the ingredients." },
-                  { "key": "B", "text": "It is important to have an original product." },
-                  { "key": "C", "text": "The presentation is an important factor." }
+                  {
+                    "key": "A",
+                    "text": "Provide information about the ingredients."
+                  },
+                  {
+                    "key": "B",
+                    "text": "It is important to have an original product."
+                  },
+                  {
+                    "key": "C",
+                    "text": "The presentation is an important factor."
+                  }
                 ],
                 "answer": "C"
               }
@@ -877,18 +988,52 @@
             "optionsTitle": "Problems",
             "allowReuse": false,
             "options": [
-              { "key": "A", "text": "Some ingredients were too expensive." },
-              { "key": "B", "text": "The meals took a long time to prepare." },
-              { "key": "C", "text": "They had no money for marketing." },
-              { "key": "D", "text": "It was difficult to get a permit to sell food." },
-              { "key": "E", "text": "A competitor was selling similar food in their area." },
-              { "key": "F", "text": "They worked very long hours." }
+              {
+                "key": "A",
+                "text": "Some ingredients were too expensive."
+              },
+              {
+                "key": "B",
+                "text": "The meals took a long time to prepare."
+              },
+              {
+                "key": "C",
+                "text": "They had no money for marketing."
+              },
+              {
+                "key": "D",
+                "text": "It was difficult to get a permit to sell food."
+              },
+              {
+                "key": "E",
+                "text": "A competitor was selling similar food in their area."
+              },
+              {
+                "key": "F",
+                "text": "They worked very long hours."
+              }
             ],
             "questions": [
-              { "number": 17, "prompt": "Thai Basil", "answer": "F" },
-              { "number": 18, "prompt": "Basque", "answer": "A" },
-              { "number": 19, "prompt": "Lou's kitchen", "answer": "B" },
-              { "number": 20, "prompt": "Chip Chop", "answer": "D" }
+              {
+                "number": 17,
+                "prompt": "Thai Basil",
+                "answer": "F"
+              },
+              {
+                "number": 18,
+                "prompt": "Basque",
+                "answer": "A"
+              },
+              {
+                "number": 19,
+                "prompt": "Lou's kitchen",
+                "answer": "B"
+              },
+              {
+                "number": 20,
+                "prompt": "Chip Chop",
+                "answer": "D"
+              }
             ]
           }
         ]
@@ -1099,31 +1244,73 @@
             "id": "l3-g1",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [21, 22],
+            "numbers": [
+              21,
+              22
+            ],
             "prompt": "Which **TWO** points do the speakers make about the terms 'ethical' and 'sustainable' fashion?",
             "options": [
-              { "key": "A", "text": "Their definitions keep changing." },
-              { "key": "B", "text": "People think they mean the same thing." },
-              { "key": "C", "text": "The term 'eco-friendly' is preferable." },
-              { "key": "D", "text": "They are often used imprecisely." },
-              { "key": "E", "text": "Companies should avoid using them on clothing labels." }
+              {
+                "key": "A",
+                "text": "Their definitions keep changing."
+              },
+              {
+                "key": "B",
+                "text": "People think they mean the same thing."
+              },
+              {
+                "key": "C",
+                "text": "The term 'eco-friendly' is preferable."
+              },
+              {
+                "key": "D",
+                "text": "They are often used imprecisely."
+              },
+              {
+                "key": "E",
+                "text": "Companies should avoid using them on clothing labels."
+              }
             ],
-            "answer": ["B", "D"]
+            "answer": [
+              "B",
+              "D"
+            ]
           },
           {
             "id": "l3-g2",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [23, 24],
+            "numbers": [
+              23,
+              24
+            ],
             "prompt": "Which **TWO** claims about wool production do the speakers disagree with?",
             "options": [
-              { "key": "A", "text": "Sheep are generally well-treated." },
-              { "key": "B", "text": "Wool is easy to recycle." },
-              { "key": "C", "text": "Wool is a long-lasting fabric." },
-              { "key": "D", "text": "Wool production involves few chemicals." },
-              { "key": "E", "text": "Sheep do less environmental damage than other livestock." }
+              {
+                "key": "A",
+                "text": "Sheep are generally well-treated."
+              },
+              {
+                "key": "B",
+                "text": "Wool is easy to recycle."
+              },
+              {
+                "key": "C",
+                "text": "Wool is a long-lasting fabric."
+              },
+              {
+                "key": "D",
+                "text": "Wool production involves few chemicals."
+              },
+              {
+                "key": "E",
+                "text": "Sheep do less environmental damage than other livestock."
+              }
             ],
-            "answer": ["D", "E"]
+            "answer": [
+              "D",
+              "E"
+            ]
           },
           {
             "id": "l3-g3",
@@ -1132,22 +1319,70 @@
             "optionsTitle": "Comments",
             "allowReuse": false,
             "options": [
-              { "key": "A", "text": "The production process is fuel efficient." },
-              { "key": "B", "text": "It is the least sustainable of alternative fabrics." },
-              { "key": "C", "text": "Production costs are high." },
-              { "key": "D", "text": "It provides additional health benefits." },
-              { "key": "E", "text": "It is not durable in the long-term." },
-              { "key": "F", "text": "It needs to be produced in a certain way to be sustainable." },
-              { "key": "G", "text": "Chemicals required for production can be reused." },
-              { "key": "H", "text": "This is from a wholly sustainable source." }
+              {
+                "key": "A",
+                "text": "The production process is fuel efficient."
+              },
+              {
+                "key": "B",
+                "text": "It is the least sustainable of alternative fabrics."
+              },
+              {
+                "key": "C",
+                "text": "Production costs are high."
+              },
+              {
+                "key": "D",
+                "text": "It provides additional health benefits."
+              },
+              {
+                "key": "E",
+                "text": "It is not durable in the long-term."
+              },
+              {
+                "key": "F",
+                "text": "It needs to be produced in a certain way to be sustainable."
+              },
+              {
+                "key": "G",
+                "text": "Chemicals required for production can be reused."
+              },
+              {
+                "key": "H",
+                "text": "This is from a wholly sustainable source."
+              }
             ],
             "questions": [
-              { "number": 25, "prompt": "Lyocell", "answer": "G" },
-              { "number": 26, "prompt": "Cupro", "answer": "B" },
-              { "number": 27, "prompt": "Bamboo", "answer": "F" },
-              { "number": 28, "prompt": "EcoVero", "answer": "A" },
-              { "number": 29, "prompt": "Cork", "answer": "H" },
-              { "number": 30, "prompt": "Hemp", "answer": "D" }
+              {
+                "number": 25,
+                "prompt": "Lyocell",
+                "answer": "G"
+              },
+              {
+                "number": 26,
+                "prompt": "Cupro",
+                "answer": "B"
+              },
+              {
+                "number": 27,
+                "prompt": "Bamboo",
+                "answer": "F"
+              },
+              {
+                "number": 28,
+                "prompt": "EcoVero",
+                "answer": "A"
+              },
+              {
+                "number": 29,
+                "prompt": "Cork",
+                "answer": "H"
+              },
+              {
+                "number": 30,
+                "prompt": "Hemp",
+                "answer": "D"
+              }
             ]
           }
         ]
@@ -1244,16 +1479,37 @@
               "- Asking the public to {{40}} and report them helps with monitoring."
             ],
             "answers": {
-              "31": ["disease"],
-              "32": ["ecosystem"],
-              "33": ["holiday(s)"],
-              "34": ["pets"],
-              "35": ["sugar"],
-              "36": ["light"],
-              "37": ["virus"],
-              "38": ["behaviour", "behavior"],
-              "39": ["database"],
-              "40": ["photograph"]
+              "31": [
+                "disease"
+              ],
+              "32": [
+                "ecosystem"
+              ],
+              "33": [
+                "holiday(s)"
+              ],
+              "34": [
+                "pets"
+              ],
+              "35": [
+                "sugar"
+              ],
+              "36": [
+                "light"
+              ],
+              "37": [
+                "virus"
+              ],
+              "38": [
+                "behaviour",
+                "behavior"
+              ],
+              "39": [
+                "database"
+              ],
+              "40": [
+                "photograph"
+              ]
             }
           }
         ]

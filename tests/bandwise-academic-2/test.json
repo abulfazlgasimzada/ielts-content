@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "bandwise-academic-2",
-  "title": "Bandwise Academic 2",
+  "title": "Bandwise 21 – Test 2",
   "kind": "academic",
   "reading": {
     "passages": [
@@ -1046,7 +1046,7 @@
               {
                 "number": 15,
                 "x": 49,
-                "y": 70.0,
+                "y": 70,
                 "answer": [
                   "F"
                 ]
@@ -1054,7 +1054,7 @@
               {
                 "number": 16,
                 "x": 49,
-                "y": 75.0,
+                "y": 75,
                 "answer": [
                   "B"
                 ]
