@@ -63,6 +63,183 @@
           "size": 88286
         }
       ]
+    },
+    {
+      "id": "bandwise-academic-1",
+      "title": "Cambridge 21 – Test 1",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-1/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-1/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-1/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-1/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-1/images/task1.png",
+          "sha256": "0cd9d15c09dadb77b4961a30391d6e93e39f5ab3315ef87fcff90a415dd7558e",
+          "size": 260783
+        },
+        {
+          "path": "tests/bandwise-academic-1/test.json",
+          "sha256": "bffb0ae8d63ca4d7bc057ebcbdfc02e059832abad1c535f1ca8b5045739c13e9",
+          "size": 92467
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-2",
+      "title": "Cambridge 21 – Test 2",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-2/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-2/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-2/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-2/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-2/images/melby-coal-mine.png",
+          "sha256": "44d444782c70df4bc3b998883335a2b06f8f946e354a5bc1549cb518f426959b",
+          "size": 278216
+        },
+        {
+          "path": "tests/bandwise-academic-2/images/task1.png",
+          "sha256": "0a78aede7a5d745c0b5880c5bf6808ea42de890dfd7dd62977f6af96dde7f29b",
+          "size": 312097
+        },
+        {
+          "path": "tests/bandwise-academic-2/test.json",
+          "sha256": "fbc040c89cf2f0144028f28e1a56ad7cb57d74737193f436f457c49c66f4cc71",
+          "size": 89069
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-3",
+      "title": "Cambridge 21 – Test 3",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-3/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-3/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-3/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-3/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-3/images/task1.png",
+          "sha256": "45e9f3834f6af872ce9c6c7fc08a0eb8cf1232ff9f7b7e2b0924316c032df6fa",
+          "size": 422087
+        },
+        {
+          "path": "tests/bandwise-academic-3/test.json",
+          "sha256": "1e84bb6133514459783039cd972d0dbb3690a3272f480c96191d61732fda07be",
+          "size": 83360
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-4",
+      "title": "Cambridge 21 – Test 4",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-4/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-4/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-4/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-4/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-4/images/task1.png",
+          "sha256": "5a83d37c72e9efc07845aea9895675129b0ca55740ebf60a5afa2256ef73fa25",
+          "size": 388303
+        },
+        {
+          "path": "tests/bandwise-academic-4/test.json",
+          "sha256": "4fe56fd9c6b315647fb332db6ac5c41671fb01a117f53078d1b2724dd0cb3178",
+          "size": 92174
+        }
+      ]
     }
   ]
 }
