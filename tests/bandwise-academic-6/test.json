@@ -86,12 +86,25 @@
               "- may regulate the {{6}} of their bodies by using muscles of diaphragm to store air internally"
             ],
             "answers": {
-              "1": ["tail"],
-              "2": ["flippers"],
-              "3": ["hair", "hairs"],
-              "4": ["seagrasses"],
-              "5": ["lips"],
-              "6": ["buoyancy"]
+              "1": [
+                "tail"
+              ],
+              "2": [
+                "flippers"
+              ],
+              "3": [
+                "hair",
+                "hairs"
+              ],
+              "4": [
+                "seagrasses"
+              ],
+              "5": [
+                "lips"
+              ],
+              "6": [
+                "buoyancy"
+              ]
             }
           },
           {
@@ -197,12 +210,30 @@
             "optionsTitle": "Paragraphs",
             "allowReuse": true,
             "options": [
-              { "key": "A", "text": "Paragraph A" },
-              { "key": "B", "text": "Paragraph B" },
-              { "key": "C", "text": "Paragraph C" },
-              { "key": "D", "text": "Paragraph D" },
-              { "key": "E", "text": "Paragraph E" },
-              { "key": "F", "text": "Paragraph F" }
+              {
+                "key": "A",
+                "text": "Paragraph A"
+              },
+              {
+                "key": "B",
+                "text": "Paragraph B"
+              },
+              {
+                "key": "C",
+                "text": "Paragraph C"
+              },
+              {
+                "key": "D",
+                "text": "Paragraph D"
+              },
+              {
+                "key": "E",
+                "text": "Paragraph E"
+              },
+              {
+                "key": "F",
+                "text": "Paragraph F"
+              }
             ],
             "questions": [
               {
@@ -238,43 +269,97 @@
               "Procrastination is only a short-term measure for managing emotions. It's often followed by a feeling of {{22}}, which worsens our mood and leads to more procrastination."
             ],
             "answers": {
-              "17": ["laziness"],
-              "18": ["anxious"],
-              "19": ["threats"],
-              "20": ["exams"],
-              "21": ["perfectionists"],
-              "22": ["guilt"]
+              "17": [
+                "laziness"
+              ],
+              "18": [
+                "anxious"
+              ],
+              "19": [
+                "threats"
+              ],
+              "20": [
+                "exams"
+              ],
+              "21": [
+                "perfectionists"
+              ],
+              "22": [
+                "guilt"
+              ]
             }
           },
           {
             "id": "p2-g3",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [23, 24],
+            "numbers": [
+              23,
+              24
+            ],
             "prompt": "Which TWO comparisons between employees who often procrastinate and those who do not are mentioned in the text?",
             "options": [
-              { "key": "A", "text": "Their salaries are lower." },
-              { "key": "B", "text": "The quality of their work is inferior." },
-              { "key": "C", "text": "They don't keep their jobs for as long." },
-              { "key": "D", "text": "They don't enjoy their working lives as much." },
-              { "key": "E", "text": "They have poorer relationships with colleagues." }
+              {
+                "key": "A",
+                "text": "Their salaries are lower."
+              },
+              {
+                "key": "B",
+                "text": "The quality of their work is inferior."
+              },
+              {
+                "key": "C",
+                "text": "They don't keep their jobs for as long."
+              },
+              {
+                "key": "D",
+                "text": "They don't enjoy their working lives as much."
+              },
+              {
+                "key": "E",
+                "text": "They have poorer relationships with colleagues."
+              }
             ],
-            "answer": ["A", "C"]
+            "answer": [
+              "A",
+              "C"
+            ]
           },
           {
             "id": "p2-g4",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [25, 26],
+            "numbers": [
+              25,
+              26
+            ],
             "prompt": "Which TWO recommendations for getting out of a cycle of procrastination does the writer give?",
             "options": [
-              { "key": "A", "text": "not judging ourselves harshly" },
-              { "key": "B", "text": "setting ourselves manageable aims" },
-              { "key": "C", "text": "rewarding ourselves for tasks achieved" },
-              { "key": "D", "text": "prioritising tasks according to their importance" },
-              { "key": "E", "text": "avoiding things that stop us concentrating on our tasks" }
+              {
+                "key": "A",
+                "text": "not judging ourselves harshly"
+              },
+              {
+                "key": "B",
+                "text": "setting ourselves manageable aims"
+              },
+              {
+                "key": "C",
+                "text": "rewarding ourselves for tasks achieved"
+              },
+              {
+                "key": "D",
+                "text": "prioritising tasks according to their importance"
+              },
+              {
+                "key": "E",
+                "text": "avoiding things that stop us concentrating on our tasks"
+              }
             ],
-            "answer": ["A", "E"]
+            "answer": [
+              "A",
+              "E"
+            ]
           }
         ]
       },
@@ -382,14 +467,38 @@
             "instructions": "Complete the summary using the list of phrases, **A–H**, below.",
             "title": "Calls by the umpire",
             "options": [
-              { "key": "A", "text": "pitch boundary" },
-              { "key": "B", "text": "numerous disputes" },
-              { "key": "C", "text": "team tactics" },
-              { "key": "D", "text": "subjective assessment" },
-              { "key": "E", "text": "widespread approval" },
-              { "key": "F", "text": "former roles" },
-              { "key": "G", "text": "total silence" },
-              { "key": "H", "text": "perceived area" }
+              {
+                "key": "A",
+                "text": "pitch boundary"
+              },
+              {
+                "key": "B",
+                "text": "numerous disputes"
+              },
+              {
+                "key": "C",
+                "text": "team tactics"
+              },
+              {
+                "key": "D",
+                "text": "subjective assessment"
+              },
+              {
+                "key": "E",
+                "text": "widespread approval"
+              },
+              {
+                "key": "F",
+                "text": "former roles"
+              },
+              {
+                "key": "G",
+                "text": "total silence"
+              },
+              {
+                "key": "H",
+                "text": "perceived area"
+              }
             ],
             "lines": [
               "Even after ABS was developed, MLB still wanted human umpires to shout out decisions as they had in their {{33}}. The umpire's job had, at one time, required a {{34}} about whether a ball was a strike. A ball is considered a strike when the batter does not hit it and it crosses through a {{35}} extending approximately from the batter's knee to his chest.",
@@ -412,10 +521,22 @@
                 "number": 38,
                 "prompt": "What does the writer suggest about ABS in the fifth paragraph?",
                 "options": [
-                  { "key": "A", "text": "It is bound to make key decisions that are wrong." },
-                  { "key": "B", "text": "It may reduce some of the appeal of the game." },
-                  { "key": "C", "text": "It will lead to the disappearance of human umpires." },
-                  { "key": "D", "text": "It may increase calls for the rules of baseball to be changed." }
+                  {
+                    "key": "A",
+                    "text": "It is bound to make key decisions that are wrong."
+                  },
+                  {
+                    "key": "B",
+                    "text": "It may reduce some of the appeal of the game."
+                  },
+                  {
+                    "key": "C",
+                    "text": "It will lead to the disappearance of human umpires."
+                  },
+                  {
+                    "key": "D",
+                    "text": "It may increase calls for the rules of baseball to be changed."
+                  }
                 ],
                 "answer": "B"
               },
@@ -423,10 +544,22 @@
                 "number": 39,
                 "prompt": "Morgan Sword says that the introduction of ABS",
                 "options": [
-                  { "key": "A", "text": "was regarded as an experiment without a guaranteed outcome." },
-                  { "key": "B", "text": "was intended to keep up with developments in other sports." },
-                  { "key": "C", "text": "was a response to changing attitudes about the role of sport." },
-                  { "key": "D", "text": "was an attempt to ensure baseball retained a young audience." }
+                  {
+                    "key": "A",
+                    "text": "was regarded as an experiment without a guaranteed outcome."
+                  },
+                  {
+                    "key": "B",
+                    "text": "was intended to keep up with developments in other sports."
+                  },
+                  {
+                    "key": "C",
+                    "text": "was a response to changing attitudes about the role of sport."
+                  },
+                  {
+                    "key": "D",
+                    "text": "was an attempt to ensure baseball retained a young audience."
+                  }
                 ],
                 "answer": "D"
               },
@@ -434,10 +567,22 @@
                 "number": 40,
                 "prompt": "Why does the writer include the views of Noe and Russo?",
                 "options": [
-                  { "key": "A", "text": "to show that attitudes to technology vary widely" },
-                  { "key": "B", "text": "to argue that people have unrealistic expectations of sport" },
-                  { "key": "C", "text": "to indicate that accuracy is not the same thing as enjoyment" },
-                  { "key": "D", "text": "to suggest that the number of baseball fans needs to increase" }
+                  {
+                    "key": "A",
+                    "text": "to show that attitudes to technology vary widely"
+                  },
+                  {
+                    "key": "B",
+                    "text": "to argue that people have unrealistic expectations of sport"
+                  },
+                  {
+                    "key": "C",
+                    "text": "to indicate that accuracy is not the same thing as enjoyment"
+                  },
+                  {
+                    "key": "D",
+                    "text": "to suggest that the number of baseball fans needs to increase"
+                  }
                 ],
                 "answer": "C"
               }
@@ -649,16 +794,36 @@
               "- help to reduce {{10}}"
             ],
             "answers": {
-              "1": ["break"],
-              "2": ["time"],
-              "3": ["shower"],
-              "4": ["money"],
-              "5": ["memory"],
-              "6": ["lifting"],
-              "7": ["fall"],
-              "8": ["taxi"],
-              "9": ["insurance"],
-              "10": ["stress"]
+              "1": [
+                "break"
+              ],
+              "2": [
+                "time"
+              ],
+              "3": [
+                "shower"
+              ],
+              "4": [
+                "money"
+              ],
+              "5": [
+                "memory"
+              ],
+              "6": [
+                "lifting"
+              ],
+              "7": [
+                "fall"
+              ],
+              "8": [
+                "taxi"
+              ],
+              "9": [
+                "insurance"
+              ],
+              "10": [
+                "stress"
+              ]
             }
           }
         ]
@@ -692,15 +857,42 @@
             "optionsTitle": "Role of volunteers",
             "allowReuse": false,
             "options": [
-              { "key": "A", "text": "providing entertainment" },
-              { "key": "B", "text": "providing publicity about a council service" },
-              { "key": "C", "text": "contacting local businesses" },
-              { "key": "D", "text": "giving advice to visitors" },
-              { "key": "E", "text": "collecting feedback on events" },
-              { "key": "F", "text": "selling tickets" },
-              { "key": "G", "text": "introducing guest speakers at an event" },
-              { "key": "H", "text": "encouraging cooperation between local organisations" },
-              { "key": "I", "text": "helping people find their seats" }
+              {
+                "key": "A",
+                "text": "providing entertainment"
+              },
+              {
+                "key": "B",
+                "text": "providing publicity about a council service"
+              },
+              {
+                "key": "C",
+                "text": "contacting local businesses"
+              },
+              {
+                "key": "D",
+                "text": "giving advice to visitors"
+              },
+              {
+                "key": "E",
+                "text": "collecting feedback on events"
+              },
+              {
+                "key": "F",
+                "text": "selling tickets"
+              },
+              {
+                "key": "G",
+                "text": "introducing guest speakers at an event"
+              },
+              {
+                "key": "H",
+                "text": "encouraging cooperation between local organisations"
+              },
+              {
+                "key": "I",
+                "text": "helping people find their seats"
+              }
             ],
             "questions": [
               {
@@ -744,9 +936,18 @@
                 "number": 17,
                 "prompt": "Which event requires the largest number of volunteers?",
                 "options": [
-                  { "key": "A", "text": "the music festival" },
-                  { "key": "B", "text": "the science festival" },
-                  { "key": "C", "text": "the book festival" }
+                  {
+                    "key": "A",
+                    "text": "the music festival"
+                  },
+                  {
+                    "key": "B",
+                    "text": "the science festival"
+                  },
+                  {
+                    "key": "C",
+                    "text": "the book festival"
+                  }
                 ],
                 "answer": "B"
               },
@@ -754,9 +955,18 @@
                 "number": 18,
                 "prompt": "What is the most important requirement for volunteers at the festivals?",
                 "options": [
-                  { "key": "A", "text": "interpersonal skills" },
-                  { "key": "B", "text": "personal interest in the event" },
-                  { "key": "C", "text": "flexibility" }
+                  {
+                    "key": "A",
+                    "text": "interpersonal skills"
+                  },
+                  {
+                    "key": "B",
+                    "text": "personal interest in the event"
+                  },
+                  {
+                    "key": "C",
+                    "text": "flexibility"
+                  }
                 ],
                 "answer": "A"
               },
@@ -764,9 +974,18 @@
                 "number": 19,
                 "prompt": "New volunteers will start working in the week beginning",
                 "options": [
-                  { "key": "A", "text": "2 September." },
-                  { "key": "B", "text": "9 September." },
-                  { "key": "C", "text": "23 September." }
+                  {
+                    "key": "A",
+                    "text": "2 September."
+                  },
+                  {
+                    "key": "B",
+                    "text": "9 September."
+                  },
+                  {
+                    "key": "C",
+                    "text": "23 September."
+                  }
                 ],
                 "answer": "B"
               },
@@ -774,9 +993,18 @@
                 "number": 20,
                 "prompt": "What is the next annual event for volunteers?",
                 "options": [
-                  { "key": "A", "text": "a boat trip" },
-                  { "key": "B", "text": "a barbecue" },
-                  { "key": "C", "text": "a party" }
+                  {
+                    "key": "A",
+                    "text": "a boat trip"
+                  },
+                  {
+                    "key": "B",
+                    "text": "a barbecue"
+                  },
+                  {
+                    "key": "C",
+                    "text": "a party"
+                  }
                 ],
                 "answer": "A"
               }
@@ -969,13 +1197,34 @@
             "optionsTitle": "Opinions",
             "allowReuse": false,
             "options": [
-              { "key": "A", "text": "The information given about this was too vague." },
-              { "key": "B", "text": "This may not be relevant to their course." },
-              { "key": "C", "text": "This will involve only a small number of statistics." },
-              { "key": "D", "text": "It will be easy to find facts about this." },
-              { "key": "E", "text": "The facts about this may not be reliable." },
-              { "key": "F", "text": "No useful research has been done on this." },
-              { "key": "G", "text": "The information provided about this was interesting." }
+              {
+                "key": "A",
+                "text": "The information given about this was too vague."
+              },
+              {
+                "key": "B",
+                "text": "This may not be relevant to their course."
+              },
+              {
+                "key": "C",
+                "text": "This will involve only a small number of statistics."
+              },
+              {
+                "key": "D",
+                "text": "It will be easy to find facts about this."
+              },
+              {
+                "key": "E",
+                "text": "The facts about this may not be reliable."
+              },
+              {
+                "key": "F",
+                "text": "No useful research has been done on this."
+              },
+              {
+                "key": "G",
+                "text": "The information provided about this was interesting."
+              }
             ],
             "questions": [
               {
@@ -1014,9 +1263,18 @@
                 "number": 26,
                 "prompt": "Rosie says that in her own city the main problem is",
                 "options": [
-                  { "key": "A", "text": "crime." },
-                  { "key": "B", "text": "housing." },
-                  { "key": "C", "text": "unemployment." }
+                  {
+                    "key": "A",
+                    "text": "crime."
+                  },
+                  {
+                    "key": "B",
+                    "text": "housing."
+                  },
+                  {
+                    "key": "C",
+                    "text": "unemployment."
+                  }
                 ],
                 "answer": "C"
               },
@@ -1024,9 +1282,18 @@
                 "number": 27,
                 "prompt": "What recent additions to the outskirts of their cities are both students happy about?",
                 "options": [
-                  { "key": "A", "text": "conference centres" },
-                  { "key": "B", "text": "sports centres" },
-                  { "key": "C", "text": "retail centres" }
+                  {
+                    "key": "A",
+                    "text": "conference centres"
+                  },
+                  {
+                    "key": "B",
+                    "text": "sports centres"
+                  },
+                  {
+                    "key": "C",
+                    "text": "retail centres"
+                  }
                 ],
                 "answer": "A"
               },
@@ -1034,9 +1301,18 @@
                 "number": 28,
                 "prompt": "The students agree that developing disused industrial sites may",
                 "options": [
-                  { "key": "A", "text": "have unexpected costs." },
-                  { "key": "B", "text": "damage the urban environment." },
-                  { "key": "C", "text": "destroy valuable historical buildings." }
+                  {
+                    "key": "A",
+                    "text": "have unexpected costs."
+                  },
+                  {
+                    "key": "B",
+                    "text": "damage the urban environment."
+                  },
+                  {
+                    "key": "C",
+                    "text": "destroy valuable historical buildings."
+                  }
                 ],
                 "answer": "A"
               },
@@ -1044,9 +1320,18 @@
                 "number": 29,
                 "prompt": "The students will mention Masdar City as an example of an attempt to achieve",
                 "options": [
-                  { "key": "A", "text": "daily collections for waste recycling." },
-                  { "key": "B", "text": "sustainable energy use." },
-                  { "key": "C", "text": "free transport for everyone." }
+                  {
+                    "key": "A",
+                    "text": "daily collections for waste recycling."
+                  },
+                  {
+                    "key": "B",
+                    "text": "sustainable energy use."
+                  },
+                  {
+                    "key": "C",
+                    "text": "free transport for everyone."
+                  }
                 ],
                 "answer": "B"
               },
@@ -1054,9 +1339,18 @@
                 "number": 30,
                 "prompt": "When discussing the Eco town of Greenhill Abbots, Colin is uncertain about",
                 "options": [
-                  { "key": "A", "text": "what its objectives were." },
-                  { "key": "B", "text": "why there was opposition to it." },
-                  { "key": "C", "text": "how much of it has actually been built." }
+                  {
+                    "key": "A",
+                    "text": "what its objectives were."
+                  },
+                  {
+                    "key": "B",
+                    "text": "why there was opposition to it."
+                  },
+                  {
+                    "key": "C",
+                    "text": "how much of it has actually been built."
+                  }
                 ],
                 "answer": "C"
               }
@@ -1137,16 +1431,41 @@
               "  - Overuse of resources resulted in poor quality {{40}}."
             ],
             "answers": {
-              "31": ["photos", "photographs", "pictures"],
-              "32": ["vegan"],
-              "33": ["chefs", "cooks"],
-              "34": ["journalists", "reporters"],
-              "35": ["health"],
-              "36": ["coffee"],
-              "37": ["environment"],
-              "38": ["reputation"],
-              "39": ["price", "cost"],
-              "40": ["soil"]
+              "31": [
+                "photos",
+                "photographs",
+                "pictures"
+              ],
+              "32": [
+                "vegan"
+              ],
+              "33": [
+                "chefs",
+                "cooks"
+              ],
+              "34": [
+                "journalists",
+                "reporters"
+              ],
+              "35": [
+                "health"
+              ],
+              "36": [
+                "coffee"
+              ],
+              "37": [
+                "environment"
+              ],
+              "38": [
+                "reputation"
+              ],
+              "39": [
+                "price",
+                "cost"
+              ],
+              "40": [
+                "soil"
+              ]
             }
           }
         ]

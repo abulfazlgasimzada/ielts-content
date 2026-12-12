@@ -128,13 +128,27 @@
               "- a current goal of the Recovery Plan is to maintain the involvement of {{13}} in kākāpō protection."
             ],
             "answers": {
-              "7": ["bulbs"],
-              "8": ["soil"],
-              "9": ["feathers"],
-              "10": ["deer"],
-              "11": ["1980"],
-              "12": ["funding"],
-              "13": ["stakeholders"]
+              "7": [
+                "bulbs"
+              ],
+              "8": [
+                "soil"
+              ],
+              "9": [
+                "feathers"
+              ],
+              "10": [
+                "deer"
+              ],
+              "11": [
+                "1980"
+              ],
+              "12": [
+                "funding"
+              ],
+              "13": [
+                "stakeholders"
+              ]
             }
           }
         ]
@@ -209,13 +223,34 @@
             "optionsTitle": "Sections",
             "allowReuse": true,
             "options": [
-              { "key": "A", "text": "Section A" },
-              { "key": "B", "text": "Section B" },
-              { "key": "C", "text": "Section C" },
-              { "key": "D", "text": "Section D" },
-              { "key": "E", "text": "Section E" },
-              { "key": "F", "text": "Section F" },
-              { "key": "G", "text": "Section G" }
+              {
+                "key": "A",
+                "text": "Section A"
+              },
+              {
+                "key": "B",
+                "text": "Section B"
+              },
+              {
+                "key": "C",
+                "text": "Section C"
+              },
+              {
+                "key": "D",
+                "text": "Section D"
+              },
+              {
+                "key": "E",
+                "text": "Section E"
+              },
+              {
+                "key": "F",
+                "text": "Section F"
+              },
+              {
+                "key": "G",
+                "text": "Section G"
+              }
             ],
             "questions": [
               {
@@ -252,9 +287,18 @@
             "optionsTitle": "List of People",
             "allowReuse": true,
             "options": [
-              { "key": "A", "text": "Matt Elliot" },
-              { "key": "B", "text": "Karen Russell" },
-              { "key": "C", "text": "Peter Bourne" }
+              {
+                "key": "A",
+                "text": "Matt Elliot"
+              },
+              {
+                "key": "B",
+                "text": "Karen Russell"
+              },
+              {
+                "key": "C",
+                "text": "Peter Bourne"
+              }
             ],
             "questions": [
               {
@@ -298,9 +342,15 @@
               "For hundreds of years, the only tree that was more popular in Britain than elm was {{24}}. Starting in the Bronze Age, many tools were made from elm and people also used it to make weapons. In the 18th century, it was grown to provide wood for boxes and {{25}}. Due to its strength, elm was often used for mining equipment and the *Cutty Sark*'s {{26}} was also constructed from elm."
             ],
             "answers": {
-              "24": ["oak"],
-              "25": ["flooring"],
-              "26": ["keel"]
+              "24": [
+                "oak"
+              ],
+              "25": [
+                "flooring"
+              ],
+              "26": [
+                "keel"
+              ]
             }
           }
         ]
@@ -380,10 +430,22 @@
                 "number": 27,
                 "prompt": "In the first paragraph, the writer introduces the topic of the text by",
                 "options": [
-                  { "key": "A", "text": "defining some commonly used terms." },
-                  { "key": "B", "text": "questioning a widely held assumption." },
-                  { "key": "C", "text": "mentioning a challenge faced by everyone." },
-                  { "key": "D", "text": "specifying a situation which makes us most anxious." }
+                  {
+                    "key": "A",
+                    "text": "defining some commonly used terms."
+                  },
+                  {
+                    "key": "B",
+                    "text": "questioning a widely held assumption."
+                  },
+                  {
+                    "key": "C",
+                    "text": "mentioning a challenge faced by everyone."
+                  },
+                  {
+                    "key": "D",
+                    "text": "specifying a situation which makes us most anxious."
+                  }
                 ],
                 "answer": "C"
               },
@@ -391,10 +453,22 @@
                 "number": 28,
                 "prompt": "What point does the writer make about firefighters in the second paragraph?",
                 "options": [
-                  { "key": "A", "text": "The regular changes of stress levels in their working lives make them ideal study subjects." },
-                  { "key": "B", "text": "The strategies they use to handle stress are of particular interest to researchers." },
-                  { "key": "C", "text": "The stressful nature of their job is typical of many public service professions." },
-                  { "key": "D", "text": "Their personalities make them especially well-suited to working under stress." }
+                  {
+                    "key": "A",
+                    "text": "The regular changes of stress levels in their working lives make them ideal study subjects."
+                  },
+                  {
+                    "key": "B",
+                    "text": "The strategies they use to handle stress are of particular interest to researchers."
+                  },
+                  {
+                    "key": "C",
+                    "text": "The stressful nature of their job is typical of many public service professions."
+                  },
+                  {
+                    "key": "D",
+                    "text": "Their personalities make them especially well-suited to working under stress."
+                  }
                 ],
                 "answer": "A"
               },
@@ -402,10 +476,22 @@
                 "number": 29,
                 "prompt": "What is the writer doing in the fourth paragraph?",
                 "options": [
-                  { "key": "A", "text": "explaining their findings" },
-                  { "key": "B", "text": "justifying their approach" },
-                  { "key": "C", "text": "setting out their objectives" },
-                  { "key": "D", "text": "describing their methodology" }
+                  {
+                    "key": "A",
+                    "text": "explaining their findings"
+                  },
+                  {
+                    "key": "B",
+                    "text": "justifying their approach"
+                  },
+                  {
+                    "key": "C",
+                    "text": "setting out their objectives"
+                  },
+                  {
+                    "key": "D",
+                    "text": "describing their methodology"
+                  }
                 ],
                 "answer": "D"
               },
@@ -413,10 +499,22 @@
                 "number": 30,
                 "prompt": "In the seventh paragraph, the writer describes a mechanism in the brain which",
                 "options": [
-                  { "key": "A", "text": "enables people to respond more quickly to stressful situations." },
-                  { "key": "B", "text": "results in increased ability to control our levels of anxiety." },
-                  { "key": "C", "text": "produces heightened sensitivity to indications of external threats." },
-                  { "key": "D", "text": "is activated when there is a need to communicate a sense of danger." }
+                  {
+                    "key": "A",
+                    "text": "enables people to respond more quickly to stressful situations."
+                  },
+                  {
+                    "key": "B",
+                    "text": "results in increased ability to control our levels of anxiety."
+                  },
+                  {
+                    "key": "C",
+                    "text": "produces heightened sensitivity to indications of external threats."
+                  },
+                  {
+                    "key": "D",
+                    "text": "is activated when there is a need to communicate a sense of danger."
+                  }
                 ],
                 "answer": "C"
               }
@@ -429,13 +527,34 @@
             "optionsTitle": "Sentence endings",
             "allowReuse": false,
             "options": [
-              { "key": "A", "text": "made them feel optimistic." },
-              { "key": "B", "text": "took relatively little notice of bad news." },
-              { "key": "C", "text": "responded to negative and positive information in the same way." },
-              { "key": "D", "text": "were feeling under stress." },
-              { "key": "E", "text": "put them in a stressful situation." },
-              { "key": "F", "text": "behaved in a similar manner, regardless of the circumstances." },
-              { "key": "G", "text": "thought it more likely that they would experience something bad." }
+              {
+                "key": "A",
+                "text": "made them feel optimistic."
+              },
+              {
+                "key": "B",
+                "text": "took relatively little notice of bad news."
+              },
+              {
+                "key": "C",
+                "text": "responded to negative and positive information in the same way."
+              },
+              {
+                "key": "D",
+                "text": "were feeling under stress."
+              },
+              {
+                "key": "E",
+                "text": "put them in a stressful situation."
+              },
+              {
+                "key": "F",
+                "text": "behaved in a similar manner, regardless of the circumstances."
+              },
+              {
+                "key": "G",
+                "text": "thought it more likely that they would experience something bad."
+              }
             ],
             "questions": [
               {
@@ -777,16 +896,39 @@
               ]
             ],
             "answers": {
-              "1": ["fish"],
-              "2": ["roof"],
-              "3": ["Spanish"],
-              "4": ["vegetarians", "vegetarian"],
-              "5": ["Audley"],
-              "6": ["hotel"],
-              "7": ["reviews"],
-              "8": ["local"],
-              "9": ["30", "£30", "thirty"],
-              "10": ["average"]
+              "1": [
+                "fish"
+              ],
+              "2": [
+                "roof"
+              ],
+              "3": [
+                "Spanish"
+              ],
+              "4": [
+                "vegetarians",
+                "vegetarian"
+              ],
+              "5": [
+                "Audley"
+              ],
+              "6": [
+                "hotel"
+              ],
+              "7": [
+                "reviews"
+              ],
+              "8": [
+                "local"
+              ],
+              "9": [
+                "30",
+                "£30",
+                "thirty"
+              ],
+              "10": [
+                "average"
+              ]
             }
           }
         ]
@@ -822,9 +964,18 @@
                 "number": 11,
                 "prompt": "Heather says pottery differs from other art forms because",
                 "options": [
-                  { "key": "A", "text": "it lasts longer in the ground." },
-                  { "key": "B", "text": "it is practised by more people." },
-                  { "key": "C", "text": "it can be repaired more easily." }
+                  {
+                    "key": "A",
+                    "text": "it lasts longer in the ground."
+                  },
+                  {
+                    "key": "B",
+                    "text": "it is practised by more people."
+                  },
+                  {
+                    "key": "C",
+                    "text": "it can be repaired more easily."
+                  }
                 ],
                 "answer": "A"
               },
@@ -832,9 +983,18 @@
                 "number": 12,
                 "prompt": "Archaeologists sometimes identify the use of ancient pottery from",
                 "options": [
-                  { "key": "A", "text": "the clay it was made with." },
-                  { "key": "B", "text": "the marks that are on it." },
-                  { "key": "C", "text": "the basic shape of it." }
+                  {
+                    "key": "A",
+                    "text": "the clay it was made with."
+                  },
+                  {
+                    "key": "B",
+                    "text": "the marks that are on it."
+                  },
+                  {
+                    "key": "C",
+                    "text": "the basic shape of it."
+                  }
                 ],
                 "answer": "B"
               },
@@ -842,9 +1002,18 @@
                 "number": 13,
                 "prompt": "Some people join Heather's pottery class because they want to",
                 "options": [
-                  { "key": "A", "text": "create an item that looks very old." },
-                  { "key": "B", "text": "find something that they are good at." },
-                  { "key": "C", "text": "make something that will outlive them." }
+                  {
+                    "key": "A",
+                    "text": "create an item that looks very old."
+                  },
+                  {
+                    "key": "B",
+                    "text": "find something that they are good at."
+                  },
+                  {
+                    "key": "C",
+                    "text": "make something that will outlive them."
+                  }
                 ],
                 "answer": "C"
               },
@@ -852,9 +1021,18 @@
                 "number": 14,
                 "prompt": "What does Heather value most about being a potter?",
                 "options": [
-                  { "key": "A", "text": "its calming effect" },
-                  { "key": "B", "text": "its messy nature" },
-                  { "key": "C", "text": "its physical benefits" }
+                  {
+                    "key": "A",
+                    "text": "its calming effect"
+                  },
+                  {
+                    "key": "B",
+                    "text": "its messy nature"
+                  },
+                  {
+                    "key": "C",
+                    "text": "its physical benefits"
+                  }
                 ],
                 "answer": "A"
               },
@@ -862,9 +1040,18 @@
                 "number": 15,
                 "prompt": "Most of the visitors to Edelman Pottery",
                 "options": [
-                  { "key": "A", "text": "bring friends to join courses." },
-                  { "key": "B", "text": "have never made a pot before." },
-                  { "key": "C", "text": "try to learn techniques too quickly." }
+                  {
+                    "key": "A",
+                    "text": "bring friends to join courses."
+                  },
+                  {
+                    "key": "B",
+                    "text": "have never made a pot before."
+                  },
+                  {
+                    "key": "C",
+                    "text": "try to learn techniques too quickly."
+                  }
                 ],
                 "answer": "B"
               },
@@ -872,9 +1059,18 @@
                 "number": 16,
                 "prompt": "Heather reminds her visitors that they should",
                 "options": [
-                  { "key": "A", "text": "put on their aprons." },
-                  { "key": "B", "text": "change their clothes." },
-                  { "key": "C", "text": "take off their jewellery." }
+                  {
+                    "key": "A",
+                    "text": "put on their aprons."
+                  },
+                  {
+                    "key": "B",
+                    "text": "change their clothes."
+                  },
+                  {
+                    "key": "C",
+                    "text": "take off their jewellery."
+                  }
                 ],
                 "answer": "C"
               }
@@ -884,31 +1080,73 @@
             "id": "l2-g2",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [17, 18],
+            "numbers": [
+              17,
+              18
+            ],
             "prompt": "Which TWO things does Heather explain about kilns?",
             "options": [
-              { "key": "A", "text": "what their function is" },
-              { "key": "B", "text": "when they were invented" },
-              { "key": "C", "text": "ways of keeping them safe" },
-              { "key": "D", "text": "where to put one in your home" },
-              { "key": "E", "text": "what some people use instead of one" }
+              {
+                "key": "A",
+                "text": "what their function is"
+              },
+              {
+                "key": "B",
+                "text": "when they were invented"
+              },
+              {
+                "key": "C",
+                "text": "ways of keeping them safe"
+              },
+              {
+                "key": "D",
+                "text": "where to put one in your home"
+              },
+              {
+                "key": "E",
+                "text": "what some people use instead of one"
+              }
             ],
-            "answer": ["A", "E"]
+            "answer": [
+              "A",
+              "E"
+            ]
           },
           {
             "id": "l2-g3",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [19, 20],
+            "numbers": [
+              19,
+              20
+            ],
             "prompt": "Which TWO points does Heather make about a potter's tools?",
             "options": [
-              { "key": "A", "text": "Some are hard to hold." },
-              { "key": "B", "text": "Some are worth buying." },
-              { "key": "C", "text": "Some are essential items." },
-              { "key": "D", "text": "Some have memorable names." },
-              { "key": "E", "text": "Some are available for use by participants." }
+              {
+                "key": "A",
+                "text": "Some are hard to hold."
+              },
+              {
+                "key": "B",
+                "text": "Some are worth buying."
+              },
+              {
+                "key": "C",
+                "text": "Some are essential items."
+              },
+              {
+                "key": "D",
+                "text": "Some have memorable names."
+              },
+              {
+                "key": "E",
+                "text": "Some are available for use by participants."
+              }
             ],
-            "answer": ["C", "E"]
+            "answer": [
+              "C",
+              "E"
+            ]
           }
         ]
       },
@@ -1130,46 +1368,109 @@
             "id": "l3-g1",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [21, 22],
+            "numbers": [
+              21,
+              22
+            ],
             "prompt": "Which TWO things do the students both believe are responsible for the increase in loneliness?",
             "options": [
-              { "key": "A", "text": "social media" },
-              { "key": "B", "text": "smaller nuclear families" },
-              { "key": "C", "text": "urban design" },
-              { "key": "D", "text": "longer lifespans" },
-              { "key": "E", "text": "a mobile workforce" }
+              {
+                "key": "A",
+                "text": "social media"
+              },
+              {
+                "key": "B",
+                "text": "smaller nuclear families"
+              },
+              {
+                "key": "C",
+                "text": "urban design"
+              },
+              {
+                "key": "D",
+                "text": "longer lifespans"
+              },
+              {
+                "key": "E",
+                "text": "a mobile workforce"
+              }
             ],
-            "answer": ["C", "E"]
+            "answer": [
+              "C",
+              "E"
+            ]
           },
           {
             "id": "l3-g2",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [23, 24],
+            "numbers": [
+              23,
+              24
+            ],
             "prompt": "Which TWO health risks associated with loneliness do the students agree are based on solid evidence?",
             "options": [
-              { "key": "A", "text": "a weakened immune system" },
-              { "key": "B", "text": "dementia" },
-              { "key": "C", "text": "cancer" },
-              { "key": "D", "text": "obesity" },
-              { "key": "E", "text": "cardiovascular disease" }
+              {
+                "key": "A",
+                "text": "a weakened immune system"
+              },
+              {
+                "key": "B",
+                "text": "dementia"
+              },
+              {
+                "key": "C",
+                "text": "cancer"
+              },
+              {
+                "key": "D",
+                "text": "obesity"
+              },
+              {
+                "key": "E",
+                "text": "cardiovascular disease"
+              }
             ],
-            "answer": ["A", "C"]
+            "answer": [
+              "A",
+              "C"
+            ]
           },
           {
             "id": "l3-g3",
             "type": "mcq-multi",
             "instructions": "Choose **TWO** letters, **A–E**.",
-            "numbers": [25, 26],
+            "numbers": [
+              25,
+              26
+            ],
             "prompt": "Which TWO opinions do both the students express about the evolutionary theory of loneliness?",
             "options": [
-              { "key": "A", "text": "It has little practical relevance." },
-              { "key": "B", "text": "It needs further investigation." },
-              { "key": "C", "text": "It is misleading." },
-              { "key": "D", "text": "It should be more widely accepted." },
-              { "key": "E", "text": "It is difficult to understand." }
+              {
+                "key": "A",
+                "text": "It has little practical relevance."
+              },
+              {
+                "key": "B",
+                "text": "It needs further investigation."
+              },
+              {
+                "key": "C",
+                "text": "It is misleading."
+              },
+              {
+                "key": "D",
+                "text": "It should be more widely accepted."
+              },
+              {
+                "key": "E",
+                "text": "It is difficult to understand."
+              }
             ],
-            "answer": ["A", "B"]
+            "answer": [
+              "A",
+              "B"
+            ]
           },
           {
             "id": "l3-g4",
@@ -1180,9 +1481,18 @@
                 "number": 27,
                 "prompt": "When comparing loneliness to depression, the students",
                 "options": [
-                  { "key": "A", "text": "doubt that there will ever be a medical cure for loneliness." },
-                  { "key": "B", "text": "claim that the link between loneliness and mental health is overstated." },
-                  { "key": "C", "text": "express frustration that loneliness is not taken more seriously." }
+                  {
+                    "key": "A",
+                    "text": "doubt that there will ever be a medical cure for loneliness."
+                  },
+                  {
+                    "key": "B",
+                    "text": "claim that the link between loneliness and mental health is overstated."
+                  },
+                  {
+                    "key": "C",
+                    "text": "express frustration that loneliness is not taken more seriously."
+                  }
                 ],
                 "answer": "A"
               },
@@ -1190,9 +1500,18 @@
                 "number": 28,
                 "prompt": "Why do the students decide to start their presentation with an example from their own experience?",
                 "options": [
-                  { "key": "A", "text": "to explain how difficult loneliness can be" },
-                  { "key": "B", "text": "to highlight a situation that most students will recognise" },
-                  { "key": "C", "text": "to emphasise that feeling lonely is more common for men than women" }
+                  {
+                    "key": "A",
+                    "text": "to explain how difficult loneliness can be"
+                  },
+                  {
+                    "key": "B",
+                    "text": "to highlight a situation that most students will recognise"
+                  },
+                  {
+                    "key": "C",
+                    "text": "to emphasise that feeling lonely is more common for men than women"
+                  }
                 ],
                 "answer": "B"
               },
@@ -1200,9 +1519,18 @@
                 "number": 29,
                 "prompt": "The students agree that talking to strangers is a good strategy for dealing with loneliness because",
                 "options": [
-                  { "key": "A", "text": "it creates a sense of belonging." },
-                  { "key": "B", "text": "it builds self-confidence." },
-                  { "key": "C", "text": "it makes people feel more positive." }
+                  {
+                    "key": "A",
+                    "text": "it creates a sense of belonging."
+                  },
+                  {
+                    "key": "B",
+                    "text": "it builds self-confidence."
+                  },
+                  {
+                    "key": "C",
+                    "text": "it makes people feel more positive."
+                  }
                 ],
                 "answer": "A"
               },
@@ -1210,9 +1538,18 @@
                 "number": 30,
                 "prompt": "The students find it difficult to understand why solitude is considered to be",
                 "options": [
-                  { "key": "A", "text": "similar to loneliness." },
-                  { "key": "B", "text": "necessary for mental health." },
-                  { "key": "C", "text": "an enjoyable experience." }
+                  {
+                    "key": "A",
+                    "text": "similar to loneliness."
+                  },
+                  {
+                    "key": "B",
+                    "text": "necessary for mental health."
+                  },
+                  {
+                    "key": "C",
+                    "text": "an enjoyable experience."
+                  }
                 ],
                 "answer": "C"
               }
@@ -1279,16 +1616,36 @@
               "- Instead of road transport, goods could be transported by large freight barges and electric {{39}} or, in future, by {{40}}."
             ],
             "answers": {
-              "31": ["factories"],
-              "32": ["dead"],
-              "33": ["whale"],
-              "34": ["apartments"],
-              "35": ["park"],
-              "36": ["art"],
-              "37": ["beaches"],
-              "38": ["ferry"],
-              "39": ["bikes"],
-              "40": ["drone"]
+              "31": [
+                "factories"
+              ],
+              "32": [
+                "dead"
+              ],
+              "33": [
+                "whale"
+              ],
+              "34": [
+                "apartments"
+              ],
+              "35": [
+                "park"
+              ],
+              "36": [
+                "art"
+              ],
+              "37": [
+                "beaches"
+              ],
+              "38": [
+                "ferry"
+              ],
+              "39": [
+                "bikes"
+              ],
+              "40": [
+                "drone"
+              ]
             }
           }
         ]
