@@ -10,7 +10,7 @@
         "listening",
         "writing"
       ],
-      "version": 2,
+      "version": 3,
       "files": [
         {
           "path": "tests/bandwise-academic-1/audio/part1.mp3",
@@ -39,8 +39,8 @@
         },
         {
           "path": "tests/bandwise-academic-1/test.json",
-          "sha256": "406c944cd95aa018df768caffb206443388ded09b6608e554e6d8c2af85524a5",
-          "size": 92470
+          "sha256": "d8a31d52b75126743dc9df9b1ff1b5ec7a4af9f3ca26c45f67828db749b547cd",
+          "size": 94331
         }
       ]
     },
@@ -53,7 +53,7 @@
         "listening",
         "writing"
       ],
-      "version": 2,
+      "version": 3,
       "files": [
         {
           "path": "tests/bandwise-academic-2/audio/part1.mp3",
@@ -87,8 +87,8 @@
         },
         {
           "path": "tests/bandwise-academic-2/test.json",
-          "sha256": "643509164001ba32e5a68b43eb9cccd499fc50d46f201caacafffd79d0cea79d",
-          "size": 89068
+          "sha256": "fb351a772157cdb7265557f17f62cb3d16453f58dca0c9699f46bf8df63abc64",
+          "size": 90904
         }
       ]
     },
@@ -101,7 +101,7 @@
         "listening",
         "writing"
       ],
-      "version": 2,
+      "version": 3,
       "files": [
         {
           "path": "tests/bandwise-academic-3/audio/part1.mp3",
@@ -130,8 +130,8 @@
         },
         {
           "path": "tests/bandwise-academic-3/test.json",
-          "sha256": "6b117e8d840a2defb9d4d709eb542841f883b8422e82e3ac5e5a7f1023530d40",
-          "size": 87383
+          "sha256": "aa33cfabf84bbae80d17989f87b5f5886a28fc93adb0130738da7896d3ac911b",
+          "size": 89112
         }
       ]
     },
@@ -144,7 +144,7 @@
         "listening",
         "writing"
       ],
-      "version": 2,
+      "version": 3,
       "files": [
         {
           "path": "tests/bandwise-academic-4/audio/part1.mp3",
@@ -173,8 +173,8 @@
         },
         {
           "path": "tests/bandwise-academic-4/test.json",
-          "sha256": "a396bece65ed020f24ddf498bf5d41a925e3ae16dcc60f01a2badf5264501dbd",
-          "size": 92177
+          "sha256": "eb40fd4dfc00ee2ed23069a465f76336131dbfa7a2476596471d20916ef83d1d",
+          "size": 94010
         }
       ]
     },
@@ -187,7 +187,7 @@
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-5/audio/part1.mp3",
@@ -216,8 +216,8 @@
         },
         {
           "path": "tests/bandwise-academic-5/test.json",
-          "sha256": "91cd0dbdf0f531632cfaf83e4f472f9e05267fc67ac199885c5ea07cb3a42423",
-          "size": 92029
+          "sha256": "ea5b6276d94907c5b0b547dd94227d28cbe8ef37749d9da4c3800fe4a7b2d2bb",
+          "size": 86001
         }
       ]
     },
@@ -230,7 +230,7 @@
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-6/audio/part1.mp3",
@@ -259,8 +259,8 @@
         },
         {
           "path": "tests/bandwise-academic-6/test.json",
-          "sha256": "cbe9f4ed8040285949b1d1f58ccd2d7929d45b7e20ff73475faafdb5c681dcaf",
-          "size": 85547
+          "sha256": "e6a0067f817e7370e1f6df160d89f192ae9d829f18e4f4a121331a7facd48bcf",
+          "size": 80157
         }
       ]
     },
@@ -273,7 +273,7 @@
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-7/audio/part1.mp3",
@@ -307,8 +307,8 @@
         },
         {
           "path": "tests/bandwise-academic-7/test.json",
-          "sha256": "909302bfa9fe30565f7ec66e9f7430d6ee2980cbd0381c12cae4deedc163fc65",
-          "size": 91125
+          "sha256": "3b4e4d2b87a14b5fa408f653acf38804e6cf32b280c485d9b23704c5693911b1",
+          "size": 89863
         }
       ]
     },
@@ -321,7 +321,7 @@
         "listening",
         "writing"
       ],
-      "version": 1,
+      "version": 2,
       "files": [
         {
           "path": "tests/bandwise-academic-8/audio/part1.mp3",
@@ -352,6 +352,360 @@
           "path": "tests/bandwise-academic-8/test.json",
           "sha256": "ffe05d15442445354e79ed164ae3f32f58336b766f1e19873b15dcaf63aecf83",
           "size": 86998
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-9",
+      "title": "Bandwise 19 – Test 1",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-9/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-9/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-9/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-9/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-9/images/farley-house-map.png",
+          "sha256": "3f99a04ce78deeb27f2cd3d1913684937347c97b2d415c3e6d403c717fce8886",
+          "size": 230193
+        },
+        {
+          "path": "tests/bandwise-academic-9/images/task1.png",
+          "sha256": "06ae778cbc5e82407644e2d236dcb46f960556daa7fe94affa873e15acca7570",
+          "size": 147967
+        },
+        {
+          "path": "tests/bandwise-academic-9/test.json",
+          "sha256": "bc68e44832da1f72d2deb1ab093748477cde4908c0cb7231c23ff7a663617a79",
+          "size": 89510
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-10",
+      "title": "Bandwise 19 – Test 2",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-10/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-10/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-10/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-10/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-10/images/task1.png",
+          "sha256": "0135d0883a0127370e271cb1482912f00f29e4badd955dfef54e65c9b505cef2",
+          "size": 280720
+        },
+        {
+          "path": "tests/bandwise-academic-10/test.json",
+          "sha256": "4bb6d9307a435773fa83447e1a1f57f1cee385064fb977b8f6e1c3893e3581b8",
+          "size": 87608
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-11",
+      "title": "Bandwise 19 – Test 3",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-11/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-11/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-11/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-11/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-11/images/task1.png",
+          "sha256": "a28127a087940d734807fcc5865f07385e847478226afe57a45a20b9d802c2e6",
+          "size": 380179
+        },
+        {
+          "path": "tests/bandwise-academic-11/test.json",
+          "sha256": "3d048d5188410e978e57d16cefd9bba9854861422d60478c3075ce22d19f0f40",
+          "size": 83238
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-12",
+      "title": "Bandwise 19 – Test 4",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-12/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-12/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-12/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-12/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-12/images/task1.png",
+          "sha256": "b6f30c3ec323ecc411ec745608fed0191acd4837c517a05ac8f80dbd1f88f471",
+          "size": 174457
+        },
+        {
+          "path": "tests/bandwise-academic-12/test.json",
+          "sha256": "27d0271249dc5dc6ae06d893685230cd69be7edf0a9dcbfb2013661f32b58db3",
+          "size": 91575
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-13",
+      "title": "Bandwise 18 – Test 1",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-13/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-13/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-13/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-13/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-13/images/task1.png",
+          "sha256": "d691cb887e76a7363ed41746f9e747c384929d665b99e77332c0b4e9930abc26",
+          "size": 130096
+        },
+        {
+          "path": "tests/bandwise-academic-13/test.json",
+          "sha256": "b4fb437221b921213cd97c1d10bfa9ed4ab19974c03ebf17d1eb5255b87a2de3",
+          "size": 84120
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-14",
+      "title": "Bandwise 18 – Test 2",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-14/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-14/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-14/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-14/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-14/images/housing-map.png",
+          "sha256": "55aca8bef999570c6b9650e16bf98eb15ace0d9ce32fa7e3098296f6f97e81fb",
+          "size": 258792
+        },
+        {
+          "path": "tests/bandwise-academic-14/images/task1.png",
+          "sha256": "86fb0882589347ec1f31f3e638a9d0e9d9cbc78c6994f610b6f88e3c79e24289",
+          "size": 185367
+        },
+        {
+          "path": "tests/bandwise-academic-14/test.json",
+          "sha256": "1dc6e348dbfd500c636219fd455fd156c9d052e41a0f644118eccb2f6e9f66e7",
+          "size": 82460
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-15",
+      "title": "Bandwise 18 – Test 3",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-15/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-15/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-15/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-15/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-15/images/task1.png",
+          "sha256": "881c64dc8e9b8da873ec6101b337a9754fd25b2502e832b5acd5c4b400a5bac5",
+          "size": 178804
+        },
+        {
+          "path": "tests/bandwise-academic-15/test.json",
+          "sha256": "a25b173c98ccd3daa1ea8b7dd185f11879d6302c608bfea640062fc7af1b80b2",
+          "size": 82677
+        }
+      ]
+    },
+    {
+      "id": "bandwise-academic-16",
+      "title": "Bandwise 18 – Test 4",
+      "kind": "academic",
+      "sections": [
+        "reading",
+        "listening",
+        "writing"
+      ],
+      "version": 1,
+      "files": [
+        {
+          "path": "tests/bandwise-academic-16/audio/part1.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-16/audio/part2.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-16/audio/part3.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-16/audio/part4.mp3",
+          "sha256": "171435939916b48b8a161093b82fbe619347795c01c442e0f4c681fa656caa4c",
+          "size": 20160
+        },
+        {
+          "path": "tests/bandwise-academic-16/images/task1.png",
+          "sha256": "6976f7f399f2caa7bd6ee5adf75b3201d7e40c642ebd1c4c77690e349b0b529f",
+          "size": 134225
+        },
+        {
+          "path": "tests/bandwise-academic-16/test.json",
+          "sha256": "0dcdc26266fb9d3ca69cbf8a5f72de5b78f366ecc271baf6b27135264bf3a3c9",
+          "size": 80891
         }
       ]
     }

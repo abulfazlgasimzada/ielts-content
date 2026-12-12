@@ -1,0 +1,1210 @@
+{
+  "formatVersion": 1,
+  "id": "bandwise-academic-11",
+  "title": "Bandwise 19 – Test 3",
+  "kind": "academic",
+  "reading": {
+    "passages": [
+      {
+        "id": "p1",
+        "title": "Archaeologists discover evidence of prehistoric island settlers",
+        "blocks": [
+          {
+            "id": "p1-b1",
+            "type": "paragraph",
+            "text": "In early April 2019, Dr Ceri Shipton and his colleagues from Australian National University became the first archaeologists to explore Obi, one of many tropical islands in Indonesia's Maluku Utara province. The research team's discoveries suggest that the prehistoric people who lived on Obi were adept on both land and sea, hunting in the dense rainforest, foraging on the seashore, and possibly even voyaging between islands."
+          },
+          {
+            "id": "p1-b2",
+            "type": "paragraph",
+            "text": "The excavations were part of a project to learn more about how people first dispersed from mainland Asia, through the Indonesian archipelago and into the prehistoric continent that once connected Australia and New Guinea. The team's earlier research suggested that the northernmost islands in the group, known as the Wallacean islands, including Obi, would have offered the easiest migration route. It also seemed likely that these islands were crucial 'stepping stones' on humans' island-hopping voyages through this region millennia ago. But to support this idea, they needed archaeological evidence for humans living in this remote area in the ancient past. So, they travelled to Obi to look for sites that might reveal evidence of early occupation."
+          },
+          {
+            "id": "p1-b3",
+            "type": "paragraph",
+            "text": "Just inland from the village of Kelo on Obi's northern coast, Shipton and his colleagues found two caves containing prehistoric rock shelters that were suitable for excavation. With the permission and help of the local people of Kelo, they dug a small test excavation in each shelter. There they found numerous artefacts, including fragments of axes, some dating to about 14,000 years ago. The earliest axes at Kelo were made using clam shells. Axes made from clam shells from roughly the same time had also previously been found elsewhere in this region, including on the nearby island of Gebe to the northeast. As on Gebe, it is highly likely that Obi's axes were used in the construction of canoes, thus allowing these early peoples to maintain connections between communities on neighbouring islands."
+          },
+          {
+            "id": "p1-b4",
+            "type": "paragraph",
+            "text": "The oldest cultural layers from the Kelo site provided the team with the earliest record for human occupation on Obi, dating back around 18,000 years. At this time the climate was drier and colder than today, and the island's dense rainforests would likely have been much less impenetrable than they are now. Sea levels were about 120 metres lower, meaning Obi was a much larger island, encompassing what is today the separate island of Bisa, as well as several other small islands nearby."
+          },
+          {
+            "id": "p1-b5",
+            "type": "paragraph",
+            "text": "Roughly 11,700 years ago, as the most recent ice age ended, the climate became significantly warmer and wetter, no doubt making Obi's jungle much thicker. According to the researchers, it is no coincidence that around this time the first axes crafted from stone rather than sea shells appear, likely in response to their heavy-duty use for clearing and modification of the increasingly dense rainforest. While stone takes about twice as long to grind into an axe compared to shell, the harder material keeps its sharp edge for longer."
+          },
+          {
+            "id": "p1-b6",
+            "type": "paragraph",
+            "text": "Judging by the bones which the researchers unearthed in the Kelo caves, people living there mainly hunted the Rothschild's cuscus, a possum-like creature that still lives on Obi today. As the forest grew more dense, people probably used axes to clear patches of forest and make hunting easier."
+          },
+          {
+            "id": "p1-b7",
+            "type": "paragraph",
+            "text": "Shipton's team's excavation of the shelters at the Kelo site unearthed a volcanic glass substance called obsidian, which must have been brought over from another island, as there is no known source on Obi. It also revealed particular types of beads, similar to those previously found on islands in southern Wallacea. These finds again support the idea that Obi islanders routinely travelled to other islands."
+          },
+          {
+            "id": "p1-b8",
+            "type": "paragraph",
+            "text": "The excavations suggest people successfully lived in the two Kelo shelters for about 10,000 years. But then, about 8,000 years ago, both were abandoned. Did the residents leave Obi completely, or move elsewhere on the island? Perhaps the jungle had grown so thick that axes were no longer a match for the dense undergrowth. Perhaps people simply moved to the coast and turned to fishing rather than hunting as a means of survival."
+          },
+          {
+            "id": "p1-b9",
+            "type": "paragraph",
+            "text": "Whatever the reason for the departure, there is no evidence for use of the Kelo shelters after this time, until about 1,000 years ago, when they were re-occupied by people who owned pottery as well as items made out of gold and silver. It seems likely, in view of Obi's location, that this final phase of occupation also saw the Kelo shelters used by people involved in the historic trade in spices between the Maluku islands and the rest of the world."
+          }
+        ],
+        "groups": [
+          {
+            "id": "p1-g1",
+            "type": "tfng",
+            "instructions": "Do the following statements agree with the information given in Reading Passage 1?\n\nWrite **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.",
+            "questions": [
+              {
+                "number": 1,
+                "statement": "Archaeological research had taken place on the island of Obi before the arrival of Ceri Shipton and his colleagues.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 2,
+                "statement": "At the Kelo sites, the researchers found the first clam shell axes ever to be discovered in the region.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 3,
+                "statement": "The size of Obi today is less than it was 18,000 years ago.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 4,
+                "statement": "A change in the climate around 11,700 years ago had a greater impact on Obi than on the surrounding islands.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 5,
+                "statement": "The researchers believe there is a connection between warmer, wetter weather and a change in the material used to make axes.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 6,
+                "statement": "Shipton's team were surprised to find evidence of the Obi islanders' hunting practices.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 7,
+                "statement": "It is thought that the Kelo shelters were occupied continuously until about 1,000 years ago.",
+                "answer": "FALSE"
+              }
+            ]
+          },
+          {
+            "id": "p1-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nChoose **ONE WORD ONLY** from the passage for each answer.",
+            "title": "Archaeological findings on Obi",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "Excavations of rock shelters inside {{8}} near the village of Kelo revealed:",
+              "- axes from around 14,000 years ago, probably used to make canoes",
+              "- axes made out of {{9}}, dating from around 11,700 years ago",
+              "- {{10}} of an animal: evidence of what ancient islanders ate",
+              "- evidence of travel between islands:",
+              "  – obsidian: a material that is not found naturally on Obi",
+              "  – {{11}} which resembled ones found on other islands.",
+              "It is thought that from 8,000 years ago, Obi islanders:",
+              "- may have switched from hunting to fishing",
+              "- had {{12}} as well as items made out of metal",
+              "- probably took part in the production and sale of {{13}}."
+            ],
+            "answers": {
+              "8": ["caves"],
+              "9": ["stone"],
+              "10": ["bones"],
+              "11": ["beads"],
+              "12": ["pottery"],
+              "13": ["spices"]
+            }
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "The global importance of wetlands",
+        "blocks": [
+          {
+            "id": "p2-b1",
+            "type": "paragraph",
+            "label": "A",
+            "text": "Wetlands are areas where water covers the soil, or is present either at or near the surface of the soil, for all or part of the year. These are complex ecosystems, rich in unique plant and animal life. But according to the World Wide Fund for Nature (WWFN), half of the world's wetlands have disappeared since 1990 – converted or destroyed for commercial development, drainage schemes and the extraction of minerals and peat*. Many of those that remain have been damaged by agricultural pesticides and fertilisers, industrial pollutants, and construction works."
+          },
+          {
+            "id": "p2-b2",
+            "type": "paragraph",
+            "label": "B",
+            "text": "Throughout history, humans have gathered around wetlands, and their fertile ecosystems have played an important part in human development. Consequently, they are of considerable religious, historical and archaeological value to many communities around the world. 'Wetlands directly support the livelihoods and well-being of millions of people,' says Dr Matthew McCartney, principal researcher and hydrologist at the International Water Management Institute (IWMI). 'In many developing countries, large numbers of people are dependent on wetland agriculture for their livelihoods.'"
+          },
+          {
+            "id": "p2-b3",
+            "type": "paragraph",
+            "label": "C",
+            "text": "They also serve a crucial environmental purpose. 'Wetlands are one of the key tools in mitigating climate change across the planet,' says Pieter van Eijk, head of Climate Adaptation at Wetlands International (WI), pointing to their use as buffers that protect coastal areas from sea-level rise and extreme weather events such as hurricanes and flooding. Wetland coastal forests provide food and water, as well as shelter from storms, and WI and other agencies are working to restore those forests which have been lost. 'It can be as simple as planting a few trees per hectare to create shade and substantially change a microclimate,' he says. 'Implementing climate change projects isn't so much about money.'"
+          },
+          {
+            "id": "p2-b4",
+            "type": "paragraph",
+            "label": "D",
+            "text": "The world's wetlands are, unfortunately, rich sources for in-demand commodities, such as palm oil and pulpwood. Peatlands – wetlands with a waterlogged organic soil layer – are particularly targeted. When peatlands are drained for cultivation, they become net carbon emitters instead of active carbon stores, and, according to Marcel Silvius, head of Climate-smart Land-use at WI, this practice causes six per cent of all global carbon emissions. The clearance of peatlands for planting also increases the risk of forest fires, which release huge amounts of CO₂. 'We're seeing huge peatland forests with extremely high biodiversity value being lost for a few decades of oil palm revenues,' says Silvius."
+          },
+          {
+            "id": "p2-b5",
+            "type": "paragraph",
+            "label": "E",
+            "text": "The damage starts when logging companies arrive to clear the trees. They dig ditches to enter the peat swamps by boat and then float the logs out the same way. These are then used to drain water out of the peatlands to allow for the planting of corn, oil palms or pulpwood trees. Once the water has drained away, bacteria and fungi then break down the carbon in the peat and turn it into CO₂ and methane. Meanwhile, the remainder of the solid matter in the peat starts to move downwards, in a process known as subsidence**. Peat comprises 90 per cent water, so this is one of the most alarming consequences of peatland clearances. 'In the tropics, peat subsides at about four centimetres a year, so within half a century, very large landscapes on Sumatra and Borneo will become flooded as the peat drops below water level,' says Silvius. 'It's a huge catastrophe that's in preparation. Some provinces will lose 40 per cent of their landmass.'"
+          },
+          {
+            "id": "p2-b6",
+            "type": "paragraph",
+            "label": "F",
+            "text": "And while these industries affect wetlands in ways that can easily be documented, Dr Dave Tickner of the WWFN believes that more subtle impacts can be even more devastating. 'Sediment run-off and fertilisers can be pretty invisible,' says Tickner. 'Over-extraction of water is equally invisible. You do get shock stories about rivers running red, or even catching fire, but there's seldom one big impact that really hurts a wetland.' Tickner does not blame anyone for deliberate damage, however. 'I've worked on wetland issues for 20 years and have never met anybody who wanted to damage a wetland,' he says. 'It isn't something that people generally set out to do. Quite often, the effects simply come from people trying to make a living.'"
+          },
+          {
+            "id": "p2-b7",
+            "type": "paragraph",
+            "label": "G",
+            "text": "Silvius also acknowledges the importance of income generation. 'It's not that we just want to restore the biodiversity of wetlands – which we do – but we recognise there's a need to provide an income for local people.' This approach is supported by IWMI. 'The idea is that people in a developing country will only protect wetlands if they value and profit from them,' says McCartney. 'For sustainability, it's essential that local people are involved in wetland planning and decision making and have clear rights to use wetlands.'"
+          },
+          {
+            "id": "p2-b8",
+            "type": "paragraph",
+            "label": "H",
+            "text": "The fortunes of wetlands would be improved, Silvius suggests, if more governments recognised their long-term value. 'Different governments have different attitudes,' he says, and goes on to explain that some countries place a high priority on restoring wetlands, while others still deny the issue. McCartney is cautiously optimistic, however. 'Awareness of the importance of wetlands is growing,' he says. 'It's true that wetland degradation still continues at a rapid pace, but my impression is that things are slowly changing.'"
+          },
+          {
+            "id": "p2-b9",
+            "type": "paragraph",
+            "text": "* peat: a brown deposit formed by the partial decomposition of vegetation in wet acidic conditions, often cut out and dried for use as fuel"
+          },
+          {
+            "id": "p2-b10",
+            "type": "paragraph",
+            "text": "** subsidence: the sinking of the Earth's surface, most often caused by the removal of resources from the ground"
+          }
+        ],
+        "groups": [
+          {
+            "id": "p2-g1",
+            "type": "matching",
+            "instructions": "Reading Passage 2 has eight paragraphs, **A–H**.\n\nWhich paragraph contains the following information?\n\nChoose the correct letter, **A–H**.",
+            "optionsTitle": "Paragraphs",
+            "allowReuse": false,
+            "options": [
+              { "key": "A", "text": "Paragraph A" },
+              { "key": "B", "text": "Paragraph B" },
+              { "key": "C", "text": "Paragraph C" },
+              { "key": "D", "text": "Paragraph D" },
+              { "key": "E", "text": "Paragraph E" },
+              { "key": "F", "text": "Paragraph F" },
+              { "key": "G", "text": "Paragraph G" },
+              { "key": "H", "text": "Paragraph H" }
+            ],
+            "questions": [
+              {
+                "number": 14,
+                "prompt": "reference to the need to ensure that inhabitants of wetland regions continue to benefit from them",
+                "answer": "G"
+              },
+              {
+                "number": 15,
+                "prompt": "the proportion of wetlands which have already been lost",
+                "answer": "A"
+              },
+              {
+                "number": 16,
+                "prompt": "reference to the idea that people are beginning to appreciate the value of wetlands",
+                "answer": "H"
+              },
+              {
+                "number": 17,
+                "prompt": "mention of the cultural significance of wetlands",
+                "answer": "B"
+              }
+            ]
+          },
+          {
+            "id": "p2-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the sentences below.\n\nChoose **ONE WORD ONLY** from the passage for each answer.",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "- Peatlands which have been drained begin to release {{18}} instead of storing it.",
+              "- Once peatland areas have been cleared, {{19}} are more likely to occur.",
+              "- Clearing peatland forests to make way for oil palm plantations destroys the {{20}} of the local environment.",
+              "- Water is drained out of peatlands through the {{21}} which are created by logging companies.",
+              "- Draining peatlands leads to {{22}}: a serious problem which can eventually result in coastal flooding and land loss."
+            ],
+            "answers": {
+              "18": ["carbon"],
+              "19": ["fires"],
+              "20": ["biodiversity"],
+              "21": ["ditches"],
+              "22": ["subsidence"]
+            }
+          },
+          {
+            "id": "p2-g3",
+            "type": "matching",
+            "instructions": "Look at the following statements (Questions 23–26) and the list of experts below.\n\nMatch each statement with the correct expert, **A–D**.",
+            "optionsTitle": "List of Experts",
+            "allowReuse": false,
+            "options": [
+              { "key": "A", "text": "Matthew McCartney" },
+              { "key": "B", "text": "Pieter van Eijk" },
+              { "key": "C", "text": "Marcel Silvius" },
+              { "key": "D", "text": "Dave Tickner" }
+            ],
+            "questions": [
+              {
+                "number": 23,
+                "prompt": "Communities living in wetland regions must be included in discussions about the future of these areas.",
+                "answer": "A"
+              },
+              {
+                "number": 24,
+                "prompt": "Official policies towards wetlands vary from one nation to the next.",
+                "answer": "C"
+              },
+              {
+                "number": 25,
+                "prompt": "People cause harm to wetlands without having any intention to do so.",
+                "answer": "D"
+              },
+              {
+                "number": 26,
+                "prompt": "Initiatives to reverse environmental damage need not be complex.",
+                "answer": "B"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Is the era of artificial speech translation upon us?",
+        "blocks": [
+          {
+            "id": "p3-h1",
+            "type": "heading",
+            "text": "Once the stuff of science fiction, technology that enables people to talk using different languages is now here. But how effective is it?"
+          },
+          {
+            "id": "p3-b1",
+            "type": "paragraph",
+            "text": "Noise, Alex Waibel tells me, is one of the major challenges that artificial speech translation has to meet. A device may be able to recognise speech in a laboratory, or a meeting room, but will struggle to cope with the kind of background noise I can hear in my office surrounding Professor Waibel as he speaks to me from Kyoto station in Japan. I'm struggling to follow him in English, on a scratchy line that reminds me we are nearly 10,000 kilometres apart – and that distance is still an obstacle to communication even if you're speaking the same language, as we are. We haven't reached the future yet. If we had, Waibel would have been able to speak more comfortably in his native German and I would have been able to hear his words in English."
+          },
+          {
+            "id": "p3-b2",
+            "type": "paragraph",
+            "text": "At Karlsruhe Institute of Technology, where he is a professor of computer science, Waibel and his colleagues already give lectures in German that their students can follow in English via an electronic translator. The system generates text that students can read on their laptops or phones, so the process is somewhat similar to subtitling. It helps that lecturers speak clearly, don't have to compete with background chatter, and say much the same thing each year."
+          },
+          {
+            "id": "p3-b3",
+            "type": "paragraph",
+            "text": "The idea of artificial speech translation has been around for a long time. Douglas Adams' science fiction novel, The Hitchhiker's Guide to the Galaxy, published in 1979, featured a life form called the 'Babel fish' which, when placed in the ear, enabled a listener to understand any language in the universe. It came to represent one of those devices that technology enthusiasts dream of long before they become practically realisable, like TVs flat enough to hang on walls: objects that we once could only dream of having but that are now commonplace. Now devices that look like prototype Babel fish have started to appear, riding a wave of advances in artificial translation and voice recognition."
+          },
+          {
+            "id": "p3-b4",
+            "type": "paragraph",
+            "text": "At this stage, however, they seem to be regarded as eye-catching novelties rather than steps towards what Waibel calls 'making a language-transparent society'. They tend to be domestic devices or applications suitable for hotel check-ins, for example, providing a practical alternative to speaking traveller's English. The efficiency of the translator is less important than the social function. However, 'Professionals are less inclined to be patient in a conversation,' founder and CEO at Waverly Labs, Andrew Ochoa, observes. To redress this, Waverly is now preparing a new model for professional applications, which entails performance improvements in speech recognition, translation accuracy and the time it takes to deliver the translated speech."
+          },
+          {
+            "id": "p3-b5",
+            "type": "paragraph",
+            "text": "For a conversation, both speakers need to have devices called Pilots (translator earpieces) in their ears. 'We find that there's a barrier with sharing one of the earphones with a stranger,' says Ochoa. That can't have been totally unexpected. The problem would be solved if earpiece translators became sufficiently prevalent that strangers would be likely to already have their own in their ears. Whether that happens, and how quickly, will probably depend not so much on the earpieces themselves, but on the prevalence of voice-controlled devices and artificial translation in general."
+          },
+          {
+            "id": "p3-b6",
+            "type": "paragraph",
+            "text": "Waibel highlights the significance of certain Asian nations, noting that voice translation has really taken off in countries such as Japan with a range of systems. There is still a long way to go, though. A translation system needs to be simultaneous, like the translator's voice speaking over the foreign politician being interviewed on the TV, rather than in sections that oblige speakers to pause after every few remarks and wait for the translation to be delivered. It needs to work offline, for situations where internet access isn't possible, and to address apprehensions about the amount of private speech data accumulating in the cloud, having been sent to servers for processing."
+          },
+          {
+            "id": "p3-b7",
+            "type": "paragraph",
+            "text": "Systems not only need to cope with physical challenges such as noise, they will also need to be socially aware by addressing people in the right way. Some cultural traditions demand solemn respect for academic status, for example, and it is only polite to respect this. Etiquette-sensitive artificial translators could relieve people of the need to know these differing cultural norms. At the same time, they might help to preserve local customs, slowing the spread of habits associated with international English, such as its readiness to get on first-name terms."
+          },
+          {
+            "id": "p3-b8",
+            "type": "paragraph",
+            "text": "Professors and other professionals will not outsource language awareness to software, though. If the technology matures into seamless, ubiquitous artificial speech translation, it will actually add value to language skills. Whether it will help people conduct their family lives or relationships is open to question – though one noteworthy possibility is that it could overcome the language barriers that often arise between generations after migration, leaving children and their grandparents without a shared language."
+          },
+          {
+            "id": "p3-b9",
+            "type": "paragraph",
+            "text": "Whatever uses it is put to, though, it will never be as good as the real thing. Even if voice-morphing technology simulates the speaker's voice, their lip movements won't match, and they will look like they are in a dubbed movie. The contrast will underline the value of shared languages, and the value of learning them. Sharing a language can promote a sense of belonging and community, as with the international scientists who use English as a lingua franca, where their predecessors used Latin. Though the practical need for a common language will diminish, the social value of sharing one will persist. And software will never be a substitute for the subtle but vital understanding that comes with knowledge of a language."
+          }
+        ],
+        "groups": [
+          {
+            "id": "p3-g1",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B**, **C** or **D**.",
+            "questions": [
+              {
+                "number": 27,
+                "prompt": "What does the reader learn about the conversation in the first paragraph?",
+                "options": [
+                  { "key": "A", "text": "The speakers are communicating in different languages." },
+                  { "key": "B", "text": "Neither of the speakers is familiar with their environment." },
+                  { "key": "C", "text": "The topic of the conversation is difficult for both speakers." },
+                  { "key": "D", "text": "Aspects of the conversation are challenging for both speakers." }
+                ],
+                "answer": "D"
+              },
+              {
+                "number": 28,
+                "prompt": "What assists the electronic translator during lectures at Karlsruhe Institute of Technology?",
+                "options": [
+                  { "key": "A", "text": "the repeated content of lectures" },
+                  { "key": "B", "text": "the students' reading skills" },
+                  { "key": "C", "text": "the languages used" },
+                  { "key": "D", "text": "the lecturers' technical ability" }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 29,
+                "prompt": "When referring to *The Hitchhiker's Guide to the Galaxy*, the writer suggests that",
+                "options": [
+                  { "key": "A", "text": "the Babel fish was considered undesirable at the time." },
+                  { "key": "B", "text": "this book was not seriously intending to predict the future." },
+                  { "key": "C", "text": "artificial speech translation was not a surprising development." },
+                  { "key": "D", "text": "some speech translation techniques are better than others." }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 30,
+                "prompt": "What does the writer say about sharing earpieces?",
+                "options": [
+                  { "key": "A", "text": "It is something people will get used to doing." },
+                  { "key": "B", "text": "The reluctance to do this is understandable." },
+                  { "key": "C", "text": "The equipment will be unnecessary in the future." },
+                  { "key": "D", "text": "It is something few people need to worry about." }
+                ],
+                "answer": "B"
+              }
+            ]
+          },
+          {
+            "id": "p3-g2",
+            "type": "matching",
+            "instructions": "Complete each sentence with the correct ending, **A–F**, below.",
+            "optionsTitle": "Sentence endings",
+            "allowReuse": false,
+            "options": [
+              { "key": "A", "text": "but there are concerns about this." },
+              { "key": "B", "text": "as systems do not need to conform to standard practices." },
+              { "key": "C", "text": "but they are far from perfect." },
+              { "key": "D", "text": "despite the noise issues." },
+              { "key": "E", "text": "because translation is immediate." },
+              { "key": "F", "text": "and have an awareness of good manners." }
+            ],
+            "questions": [
+              {
+                "number": 31,
+                "prompt": "Speech translation methods are developing fast in Japan",
+                "answer": "C"
+              },
+              {
+                "number": 32,
+                "prompt": "TV interviews that use translation voiceover methods are successful",
+                "answer": "E"
+              },
+              {
+                "number": 33,
+                "prompt": "Future translation systems should address people appropriately",
+                "answer": "F"
+              },
+              {
+                "number": 34,
+                "prompt": "Users may be able to maintain their local customs",
+                "answer": "B"
+              }
+            ]
+          },
+          {
+            "id": "p3-g3",
+            "type": "ynng",
+            "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3?\n\nWrite **YES** if the statement agrees with the views of the writer, **NO** if the statement contradicts the views of the writer, or **NOT GIVEN** if it is impossible to say what the writer thinks about this.",
+            "questions": [
+              {
+                "number": 35,
+                "statement": "Language translation systems will be seen as very useful throughout the academic and professional worlds.",
+                "answer": "NO"
+              },
+              {
+                "number": 36,
+                "statement": "The overall value of automated translation to family life is yet to be shown.",
+                "answer": "YES"
+              },
+              {
+                "number": 37,
+                "statement": "Automated translation could make life more difficult for immigrant families.",
+                "answer": "NO"
+              },
+              {
+                "number": 38,
+                "statement": "Visual aspects of language translation are being considered by scientists.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 39,
+                "statement": "International scientists have found English easier to translate into other languages than Latin.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 40,
+                "statement": "As far as language is concerned, there is a difference between people's social and practical needs.",
+                "answer": "YES"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "title": "Part 1",
+        "audio": {
+          "src": "audio/part1.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          { "id": "l1-t1", "type": "paragraph", "label": "Leon", "text": "Hi Shannon – how are you settling into your new flat?" },
+          { "id": "l1-t2", "type": "paragraph", "label": "Shannon", "text": "Really well, thanks." },
+          { "id": "l1-t3", "type": "paragraph", "label": "Leon", "text": "You look like you're going shopping." },
+          { "id": "l1-t4", "type": "paragraph", "label": "Shannon", "text": "Yes, I am. My cousins are coming to stay for a couple of days, and I have to cook for them." },
+          { "id": "l1-t5", "type": "paragraph", "label": "Leon", "text": "Well, there are plenty of places to buy food in Kite Place – it's the area by the harbour." },
+          { "id": "l1-t6", "type": "paragraph", "label": "Shannon", "text": "Oh, OK, I'll find that on the map. Thanks." },
+          { "id": "l1-t7", "type": "paragraph", "label": "Leon", "text": "What sort of food do you need to get?" },
+          { "id": "l1-t8", "type": "paragraph", "label": "Shannon", "text": "Well, neither of them eats meat but they both like fish." },
+          { "id": "l1-t9", "type": "paragraph", "label": "Leon", "text": "Well, there's a really good fish market there." },
+          { "id": "l1-t10", "type": "paragraph", "label": "Shannon", "text": "Oh great – where is it exactly?" },
+          { "id": "l1-t11", "type": "paragraph", "label": "Leon", "text": "It's at the far end of Kite Place, so you have to go over the bridge and then it's on the right." },
+          { "id": "l1-t12", "type": "paragraph", "label": "Shannon", "text": "OK – is it open all day?" },
+          { "id": "l1-t13", "type": "paragraph", "label": "Leon", "text": "It doesn't close until four, but I'd recommend going earlier than that – it does run out of some things." },
+          { "id": "l1-t14", "type": "paragraph", "label": "Shannon", "text": "Oh, I don't want that to happen." },
+          { "id": "l1-t15", "type": "paragraph", "label": "Leon", "text": "As long as you get there by 3.30, you should be fine. It's only 11 now, so plenty of time." },
+          { "id": "l1-t16", "type": "paragraph", "label": "Shannon", "text": "Right." },
+          { "id": "l1-t17", "type": "paragraph", "label": "Leon", "text": "Do you need to buy vegetables too?" },
+          { "id": "l1-t18", "type": "paragraph", "label": "Shannon", "text": "I do, and I want to avoid all the plastic packaging in the supermarket!" },
+          { "id": "l1-t19", "type": "paragraph", "label": "Leon", "text": "Well, there's a really nice organic shop there. Now what's it called ... it's the name of a flower. I know, it's 'Rose'." },
+          { "id": "l1-t20", "type": "paragraph", "label": "Shannon", "text": "That's a nice name." },
+          { "id": "l1-t21", "type": "paragraph", "label": "Leon", "text": "Yeah – it sells vegetables and quite a lot of other stuff." },
+          { "id": "l1-t22", "type": "paragraph", "label": "Shannon", "text": "And where's that?" },
+          { "id": "l1-t23", "type": "paragraph", "label": "Leon", "text": "Well, as you reach the market, you'll see a big grey building on your left – I think it used to be a warehouse. Anyway, now it's a restaurant upstairs, but the ground floor has two shops either side of the entrance and it's the one on the left." },
+          { "id": "l1-t24", "type": "paragraph", "label": "Shannon", "text": "That's easy enough." },
+          { "id": "l1-t25", "type": "paragraph", "label": "Leon", "text": "You can't miss it – there's also a big sign on the pavement so you can look for that." },
+          { "id": "l1-t26", "type": "paragraph", "label": "Shannon", "text": "Fine! I guess if I need anything else, I'll have to go to the supermarket." },
+          { "id": "l1-t27", "type": "paragraph", "label": "Leon", "text": "Yeah – you should be able to get everything you need, but there's a minibus that goes to the supermarket if you need it. It's purple and the number is 289." },
+          { "id": "l1-t28", "type": "paragraph", "label": "Shannon", "text": "Thanks, that's great." },
+          { "id": "l1-t29", "type": "paragraph", "label": "Leon", "text": "So what do you need to get at the fish market? The salmon is always very good and the shellfish." },
+          { "id": "l1-t30", "type": "paragraph", "label": "Shannon", "text": "I'm going to make a curry, I think, and I need about 12 prawns for that." },
+          { "id": "l1-t31", "type": "paragraph", "label": "Leon", "text": "They'll have plenty of those." },
+          { "id": "l1-t32", "type": "paragraph", "label": "Shannon", "text": "OK." },
+          { "id": "l1-t33", "type": "paragraph", "label": "Leon", "text": "Have you ever tried samphire?" },
+          { "id": "l1-t34", "type": "paragraph", "label": "Shannon", "text": "No – what's that?" },
+          { "id": "l1-t35", "type": "paragraph", "label": "Leon", "text": "It's a type of seaweed. I just ask for a handful and you fry it in butter. It's delicious!" },
+          { "id": "l1-t36", "type": "paragraph", "label": "Shannon", "text": "Oh, I might try that – how do you spell it?" },
+          { "id": "l1-t37", "type": "paragraph", "label": "Leon", "text": "It's S-A-M-P-H-I-R-E." },
+          { "id": "l1-t38", "type": "paragraph", "label": "Shannon", "text": "Great – it's always good to try something different." },
+          { "id": "l1-t39", "type": "paragraph", "label": "Leon", "text": "Yeah." },
+          { "id": "l1-t40", "type": "paragraph", "label": "Shannon", "text": "I'll see what beans they have in the organic shop and I think I'll get something for dessert there." },
+          { "id": "l1-t41", "type": "paragraph", "label": "Leon", "text": "How about a mango?" },
+          { "id": "l1-t42", "type": "paragraph", "label": "Shannon", "text": "I'm not sure – they're not always ripe. I'd prefer a melon – it's bigger too." },
+          { "id": "l1-t43", "type": "paragraph", "label": "Leon", "text": "Good idea. The owner also sells a lot of spices there that you can put in a curry, and things like coconut." },
+          { "id": "l1-t44", "type": "paragraph", "label": "Shannon", "text": "Oh, that's very helpful. I'll have a look." },
+          { "id": "l1-t45", "type": "paragraph", "label": "Leon", "text": "No problem." },
+          { "id": "l1-t46", "type": "paragraph", "label": "Shannon", "text": "I know bread doesn't really go with curry but I always like to have some in case." },
+          { "id": "l1-t47", "type": "paragraph", "label": "Leon", "text": "As I said – all the bread is home-made and there's lots of variety. I like the brown bread myself." },
+          { "id": "l1-t48", "type": "paragraph", "label": "Shannon", "text": "Mm, sounds good." },
+          { "id": "l1-t49", "type": "paragraph", "label": "Leon", "text": "They sell other things there too." },
+          { "id": "l1-t50", "type": "paragraph", "label": "Shannon", "text": "Like cakes? I love chocolate cake." },
+          { "id": "l1-t51", "type": "paragraph", "label": "Leon", "text": "Well – not that, but they have a whole range of tarts and the best are the strawberry ones." },
+          { "id": "l1-t52", "type": "paragraph", "label": "Shannon", "text": "Perfect – hopefully I won't even have to go to the supermarket!" }
+        ],
+        "groups": [
+          {
+            "id": "l1-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nWrite **ONE WORD AND/OR A NUMBER** for each answer.",
+            "title": "Local food shops",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": true
+            },
+            "layout": "text",
+            "lines": [
+              "**Where to go**",
+              "- Kite Place – near the {{1}}",
+              "**Fish market**",
+              "- cross the {{2}} and turn right",
+              "- best to go before {{3}} pm, earlier than closing time",
+              "**Organic shop**",
+              "- called '{{4}}'",
+              "- below a restaurant in the large, grey building",
+              "- look for the large {{5}} outside",
+              "**Supermarket**",
+              "- take a {{6}} minibus, number 289"
+            ],
+            "answers": {
+              "1": ["harbour", "harbor"],
+              "2": ["bridge"],
+              "3": ["3.30", "3:30", "half 3", "½ 3"],
+              "4": ["Rose", "rose"],
+              "5": ["sign"],
+              "6": ["purple"]
+            }
+          },
+          {
+            "id": "l1-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the table below.\n\nWrite **ONE WORD ONLY** for each answer.",
+            "title": "Shopping",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "table",
+            "table": [
+              ["", "To buy", "Other ideas"],
+              ["**Fish market**", "a dozen prawns", "a handful of {{7}} (type of seaweed)"],
+              ["**Organic shop**", "beans and a {{8}} for dessert", "spices and {{9}}"],
+              ["**Bakery**", "a brown loaf", "a {{10}} tart"]
+            ],
+            "answers": {
+              "7": ["samphire"],
+              "8": ["melon"],
+              "9": ["coconut"],
+              "10": ["strawberry"]
+            }
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "title": "Part 2",
+        "audio": {
+          "src": "audio/part2.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l2-t1",
+            "type": "paragraph",
+            "label": "Presenter",
+            "text": "The children's book festival is coming up again soon and here to tell us all about it is the festival's organiser, Jenny Morgan. So tell us what we can expect this year, Jenny."
+          },
+          {
+            "id": "l2-t2",
+            "type": "paragraph",
+            "label": "Jenny",
+            "text": "Well, as usual we've got five days of action-packed exciting events for children, with writers coming from all over the country getting involved."
+          },
+          {
+            "id": "l2-t3",
+            "type": "paragraph",
+            "text": "Just to give you an idea of what's on offer in the workshops, first of all, there's a very special event called Superheroes. This is a chance for deaf children to share their reading experiences with author Madeleine Gordon, who is herself hearing impaired."
+          },
+          {
+            "id": "l2-t4",
+            "type": "paragraph",
+            "text": "'Just do it' is a practical workshop led by the well-known illustrator Mark Keane. He'll take participants on a magical journey to faraway lands with an opportunity for aspiring actors to do some role play."
+          },
+          {
+            "id": "l2-t5",
+            "type": "paragraph",
+            "text": "'Count on me' is an inspiring and entertaining look at the issues of friendship for 13–14-year-olds. It looks at some of the friendships described in popular books and asks participants to compare these with their own experiences."
+          },
+          {
+            "id": "l2-t6",
+            "type": "paragraph",
+            "text": "'Speak up' is part of a series of workshops on the subject of mental health. This is a creative writing workshop encouraging children to describe situations where young people experience loneliness. A recent survey revealed that children can be lonely even when they're at home with their families."
+          },
+          {
+            "id": "l2-t7",
+            "type": "paragraph",
+            "text": "'Jump for joy', as many of you will know, is the heart-warming, best-selling story by Nina Karan about a young girl's trip to visit her relatives in India. It recently received the gold medal at the Waterford Awards. Nina will get children to celebrate the word 'joy' by writing a poem."
+          },
+          {
+            "id": "l2-t8",
+            "type": "paragraph",
+            "text": "'Sticks and stones' is the beautifully illustrated picture book for young readers about a community who organise an African-Caribbean festival to help local children learn about their Jamaican roots. This will be a musical event where children will have the chance to play steel drums. This is bound to be very popular, so please book as soon as possible."
+          },
+          {
+            "id": "l2-t9",
+            "type": "paragraph",
+            "label": "Presenter",
+            "text": "Thanks Jenny. That all sounds really interesting. I'm just wondering if you have a favourite book you could recommend for our readers?"
+          },
+          {
+            "id": "l2-t10",
+            "type": "paragraph",
+            "label": "Jenny",
+            "text": "It's hard to choose, but Alive and Kicking is definitely worth mentioning. You won't have heard of the writer as it's her first book – which is really impressive. It's basically the teenage diary of a boy from Somalia who comes to live in the UK. It deals with the serious issue of immigration and all the challenges the boy has to face at school and with the language barrier, etc. Usually, books like this are quite sad, but this one actually made me cry with laughter. On each page, there are simple but hilarious black and white stick drawings of the boy with his friends and teachers. At the end of each diary entry, there are new English words the boy learns each day, which may help develop some children's vocabulary."
+          },
+          {
+            "id": "l2-t11",
+            "type": "paragraph",
+            "label": "Presenter",
+            "text": "I think my kids would enjoy that. What about any advice for parents on how to encourage their children to read more?"
+          },
+          {
+            "id": "l2-t12",
+            "type": "paragraph",
+            "label": "Jenny",
+            "text": "Well, this is something I get asked about a lot. There are so many distractions for kids these days that it can be hard to find time for reading. One thing I'd say is to make time to sit down with your child and share books with them. A lot of parents give up reading aloud to their children as soon as they learn to read independently, but this is a mistake. It's good to read more advanced books to them as it helps to develop their vocabulary. If you don't have time for this, then let them listen to audio books. Often, they'll want to read books they've listened to for themselves. I think it's a good idea to make a mental note of the type of books your child is reading – often they just read the same genre all the time, which can get a bit boring. You can introduce new authors and genres to them. Librarians should be able to help you with this."
+          },
+          {
+            "id": "l2-t13",
+            "type": "paragraph",
+            "label": "Presenter",
+            "text": "Well Jenny, I think that's really useful..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l2-g1",
+            "type": "matching",
+            "instructions": "What information is given about each of the following festival workshops?\n\nChoose **SIX** answers from the box and write the correct letter, **A–H**, next to Questions 11–16.",
+            "optionsTitle": "Information",
+            "allowReuse": false,
+            "options": [
+              { "key": "A", "text": "involves painting and drawing" },
+              { "key": "B", "text": "will be led by a prize-winning author" },
+              { "key": "C", "text": "is aimed at children with a disability" },
+              { "key": "D", "text": "involves a drama activity" },
+              { "key": "E", "text": "focuses on new relationships" },
+              { "key": "F", "text": "is aimed at a specific age group" },
+              { "key": "G", "text": "explores an unhappy feeling" },
+              { "key": "H", "text": "raises awareness of a particular culture" }
+            ],
+            "questions": [
+              { "number": 11, "prompt": "Superheroes", "answer": "C" },
+              { "number": 12, "prompt": "Just do it", "answer": "D" },
+              { "number": 13, "prompt": "Count on me", "answer": "F" },
+              { "number": 14, "prompt": "Speak up", "answer": "G" },
+              { "number": 15, "prompt": "Jump for joy", "answer": "B" },
+              { "number": 16, "prompt": "Sticks and stones", "answer": "H" }
+            ]
+          },
+          {
+            "id": "l2-g2",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [17, 18],
+            "prompt": "Which **TWO** reasons does the speaker give for recommending *Alive and Kicking*?",
+            "options": [
+              { "key": "A", "text": "It will appeal to both boys and girls." },
+              { "key": "B", "text": "The author is well known." },
+              { "key": "C", "text": "It has colourful illustrations." },
+              { "key": "D", "text": "It is funny." },
+              { "key": "E", "text": "It deals with an important topic." }
+            ],
+            "answer": ["D", "E"]
+          },
+          {
+            "id": "l2-g3",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [19, 20],
+            "prompt": "Which **TWO** pieces of advice does the speaker give to parents about reading?",
+            "options": [
+              { "key": "A", "text": "Encourage children to write down new vocabulary." },
+              { "key": "B", "text": "Allow children to listen to audio books." },
+              { "key": "C", "text": "Get recommendations from librarians." },
+              { "key": "D", "text": "Give children a choice about what they read." },
+              { "key": "E", "text": "Only read aloud to children until they can read independently." }
+            ],
+            "answer": ["B", "C"]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "title": "Part 3",
+        "audio": {
+          "src": "audio/part3.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          { "id": "l3-t1", "type": "paragraph", "label": "Clare", "text": "Hi Jake. How are you getting on with the practical teaching?" },
+          { "id": "l3-t2", "type": "paragraph", "label": "Jake", "text": "It's harder than I expected, but I've got some great classes. How about you?" },
+          { "id": "l3-t3", "type": "paragraph", "label": "Clare", "text": "Not brilliant. I'm really struggling with my Year 12 science class." },
+          { "id": "l3-t4", "type": "paragraph", "label": "Jake", "text": "Are they hard to control?" },
+          { "id": "l3-t5", "type": "paragraph", "label": "Clare", "text": "Well, I don't have discipline problems as such. It's just that they don't seem to think that science has anything to do with their lives. It's depressing. They listen to what I say, and I gave them a test last week and the results weren't too bad, but there's no real engagement." },
+          { "id": "l3-t6", "type": "paragraph", "label": "Jake", "text": "Right." },
+          { "id": "l3-t7", "type": "paragraph", "label": "Clare", "text": "And as part of my teaching practice, I have to design an experiment for them to do. I was wondering about something on the children's diets ... you know, asking them to record what they eat and maybe linking it to their state of health." },
+          { "id": "l3-t8", "type": "paragraph", "label": "Jake", "text": "Mmm. Let's think. So your methodology would involve the children recording what they eat. OK, but you'd also need to have access to the children's medical records and I don't think people would be happy about that; confidentiality would be an issue. If you could get the right data, the conclusions might be significant, but I suspect it's not going to be easy." },
+          { "id": "l3-t9", "type": "paragraph", "label": "Clare", "text": "Right." },
+          { "id": "l3-t10", "type": "paragraph", "label": "Jake", "text": "Have you thought about doing an experiment using animals?" },
+          { "id": "l3-t11", "type": "paragraph", "label": "Clare", "text": "Wouldn't that be upsetting for the children?" },
+          { "id": "l3-t12", "type": "paragraph", "label": "Jake", "text": "Well, the animals don't have to be harmed in any way. It could just be an experiment where they're given a certain diet and the effects are observed." },
+          { "id": "l3-t13", "type": "paragraph", "label": "Clare", "text": "Would I have to get permission to use animals?" },
+          { "id": "l3-t14", "type": "paragraph", "label": "Jake", "text": "Yes, you'd have to submit an outline of the experiment and fill in a form, but it's quite straightforward." },
+          { "id": "l3-t15", "type": "paragraph", "label": "Clare", "text": "But if we found out that, say, a particular diet affects the health of animals, the same thing wouldn't necessarily be true for people, would it?" },
+          { "id": "l3-t16", "type": "paragraph", "label": "Jake", "text": "No that's true, but the findings for any experiment are going to be limited. It's inevitable." },
+          { "id": "l3-t17", "type": "paragraph", "label": "Clare", "text": "I suppose so. So what animals could I use to investigate the effects of diet? Mice?" },
+          { "id": "l3-t18", "type": "paragraph", "label": "Jake", "text": "Yes. You'd need experimental mice – ones that have been specially bred for experiments." },
+          { "id": "l3-t19", "type": "paragraph", "text": "OK, so what will your experiment be investigating exactly?" },
+          { "id": "l3-t20", "type": "paragraph", "label": "Clare", "text": "Well, something to do with nutrition. So maybe we could look at food supplements ... things like extra iron and extra protein, and their impact on health." },
+          { "id": "l3-t21", "type": "paragraph", "label": "Jake", "text": "Mmm. That might be rather broad. Maybe just look at the effects of one supplement, like sugar, on the health of the mice?" },
+          { "id": "l3-t22", "type": "paragraph", "label": "Clare", "text": "In fact, maybe the focus could be on whether mice can control their own diet." },
+          { "id": "l3-t23", "type": "paragraph", "label": "Jake", "text": "So, what happens when they have access to more sugar, that they don't really need?" },
+          { "id": "l3-t24", "type": "paragraph", "label": "Clare", "text": "Exactly. Do they eat it or do they decide to leave it?" },
+          { "id": "l3-t25", "type": "paragraph", "label": "Jake", "text": "Great. Then later on, you could do a follow-up experiment adding another variable. Like, you could give some of the mice the chance to be more active, running on a wheel or something, and the others just sit around and don't do much." },
+          { "id": "l3-t26", "type": "paragraph", "label": "Clare", "text": "Or I could repeat the experiment but change the type of food I provided ... or use mice with a different genetic structure. But I think your idea would be more interesting, I might think about that some more." },
+          { "id": "l3-t27", "type": "paragraph", "label": "Clare", "text": "So can I talk through a possible procedure for the experiment where mice are given a sugar supplement?" },
+          { "id": "l3-t28", "type": "paragraph", "label": "Jake", "text": "Sure. I did a similar experiment in college actually." },
+          { "id": "l3-t29", "type": "paragraph", "label": "Clare", "text": "Great. So how many mice would I need?" },
+          { "id": "l3-t30", "type": "paragraph", "label": "Jake", "text": "I'd say about 12. And all young ones, not a mixture of old and young." },
+          { "id": "l3-t31", "type": "paragraph", "label": "Clare", "text": "OK. And I'd need two groups of equal sizes, so six in each group. And how would I tell them apart? I suppose I could put some sort of tag on one group ... or just mark them in some way?" },
+          { "id": "l3-t32", "type": "paragraph", "label": "Jake", "text": "You could use food colouring, that wouldn't hurt them." },
+          { "id": "l3-t33", "type": "paragraph", "label": "Clare", "text": "Perfect. Then each group would go into a separate cage, and one group, let's call them group A, would be the control group. So they'd just have ordinary mouse food. I suppose you can buy that?" },
+          { "id": "l3-t34", "type": "paragraph", "label": "Jake", "text": "Yes, it comes in dry pellets." },
+          { "id": "l3-t35", "type": "paragraph", "label": "Clare", "text": "And the other group would have the same as the first group, but they'd also have the extra sugar." },
+          { "id": "l3-t36", "type": "paragraph", "label": "Jake", "text": "Would you just give them straight sugar?" },
+          { "id": "l3-t37", "type": "paragraph", "label": "Clare", "text": "It might be better to give them something like cereal with it." },
+          { "id": "l3-t38", "type": "paragraph", "label": "Jake", "text": "Mmm. Then you'd need to weigh the mice, I should think once a week. And you'd need an electronic balance." },
+          { "id": "l3-t39", "type": "paragraph", "label": "Clare", "text": "But we can't hold them on the balance, or it'd affect the reading." },
+          { "id": "l3-t40", "type": "paragraph", "label": "Jake", "text": "Exactly. So you need something called a weighing chamber to stop the mice from running away. It sounds complicated, but actually you can just use a plastic box with holes in the top." },
+          { "id": "l3-t41", "type": "paragraph", "label": "Clare", "text": "OK. So once we've measured the weight gain of each mouse we can work out the average for each group, as well as the standard deviation. And then see where we go from there. That sounds cool, I think the students will enjoy it." },
+          { "id": "l3-t42", "type": "paragraph", "label": "Jake", "text": "Yes. One thing ..." }
+        ],
+        "groups": [
+          {
+            "id": "l3-g1",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B** or **C**.\n\n**Science experiment for Year 12 students**",
+            "questions": [
+              {
+                "number": 21,
+                "prompt": "How does Clare feel about the students in her Year 12 science class?",
+                "options": [
+                  { "key": "A", "text": "worried that they are not making progress" },
+                  { "key": "B", "text": "challenged by their poor behaviour in class" },
+                  { "key": "C", "text": "frustrated at their lack of interest in the subject" }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 22,
+                "prompt": "How does Jake react to Clare's suggestion about an experiment based on children's diet?",
+                "options": [
+                  { "key": "A", "text": "He is concerned that the results might not be meaningful." },
+                  { "key": "B", "text": "He feels some of the data might be difficult to obtain." },
+                  { "key": "C", "text": "He suspects that the conclusions might be upsetting." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 23,
+                "prompt": "What problem do they agree may be involved in an experiment involving animals?",
+                "options": [
+                  { "key": "A", "text": "Any results may not apply to humans." },
+                  { "key": "B", "text": "It may be complicated to get permission." },
+                  { "key": "C", "text": "Students may not be happy about animal experiments." }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 24,
+                "prompt": "What question do they decide the experiment should address?",
+                "options": [
+                  { "key": "A", "text": "Are mice capable of controlling their food intake?" },
+                  { "key": "B", "text": "Does an increase in sugar lead to health problems?" },
+                  { "key": "C", "text": "How much do supplements of different kinds affect health?" }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 25,
+                "prompt": "Clare might also consider doing another experiment involving",
+                "options": [
+                  { "key": "A", "text": "other types of food supplement." },
+                  { "key": "B", "text": "different genetic strains of mice." },
+                  { "key": "C", "text": "varying amounts of exercise." }
+                ],
+                "answer": "C"
+              }
+            ]
+          },
+          {
+            "id": "l3-g2",
+            "type": "word-bank",
+            "instructions": "Complete the flowchart below.\n\nChoose **FIVE** answers from the box and write the correct letter, **A–H**, next to Questions 26–30.",
+            "options": [
+              { "key": "A", "text": "size" },
+              { "key": "B", "text": "escape" },
+              { "key": "C", "text": "age" },
+              { "key": "D", "text": "water" },
+              { "key": "E", "text": "cereal" },
+              { "key": "F", "text": "calculations" },
+              { "key": "G", "text": "changes" },
+              { "key": "H", "text": "colour" }
+            ],
+            "lines": [
+              "Choose mice which are all the same {{26}}.",
+              "↓",
+              "Divide the mice into two groups, each with a different {{27}}.",
+              "↓",
+              "Put each group in a separate cage.",
+              "Feed group A commercial mouse food.",
+              "Feed group B the same, but also sugar contained in {{28}}.",
+              "↓",
+              "Take measurements using an electronic scale.",
+              "Place them in a weighing chamber to prevent {{29}}.",
+              "↓",
+              "Do all necessary {{30}}."
+            ],
+            "answers": {
+              "26": "C",
+              "27": "H",
+              "28": "E",
+              "29": "B",
+              "30": "F"
+            }
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "title": "Part 4",
+        "audio": {
+          "src": "audio/part4.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l4-t1",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "In today's lecture, I'm going to be talking about microplastics."
+          },
+          {
+            "id": "l4-t2",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Microplastics are tiny pieces of plastic smaller than five millimetres in size. Recently there's been a greater awareness that there are large quantities of plastic waste – big and small – in the environment. The amount of plastic waste in the oceans has received widespread attention, but far less is known about the effects of microplastics in freshwater and particularly in soil."
+          },
+          {
+            "id": "l4-t3",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Microplastics can enter the environment via a number of different sources. Threads and microfibres detach from synthetic clothing every time they're put in a washing machine, and these find their way into the water system. Other sources include big pieces of plastic waste that are already in the environment, and these break down into microscopic particles over a period of time. On a larger scale, factory waste is another route, as are tyres which wear down as cars, lorries and so on travel along road surfaces."
+          },
+          {
+            "id": "l4-t4",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "We already understand some of the impacts of microplastics from studies involving fish and other animals. There is evidence that microplastics harm small creatures in a variety of ways, such as by damaging their mouths, or by impairing their ability to feed, for example when microplastics get lodged in their digestive system."
+          },
+          {
+            "id": "l4-t5",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Surprisingly perhaps, it is likely that humans consume microplastics, as these have been detected in a wide range of food and drink products, including bottled water, as well as in water that comes direct from the tap. What's more, salt and many kinds of seafood have also been found to contain microplastics."
+          },
+          {
+            "id": "l4-t6",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "However, it's important to underline that there is not yet conclusive proof that microplastics cause significant harm to people. In many countries, including here in the UK, there is legislation which prevents manufacturers from adding plastic microbeads to shower gels, facial cleansers and toothpaste."
+          },
+          {
+            "id": "l4-t7",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "It is very difficult to accurately estimate the total amount of microplastic particles in the soil as they can be hard to detect, but we do know they are carried in the air and deposited in the soil by rain. What's more, many of the fertilisers used by both farmers and gardeners contain microplastics."
+          },
+          {
+            "id": "l4-t8",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "A team from the Anglia Ruskin University in Cambridge has carried out a study of the effects of microplastics on the digestive tracts of earthworms. These worms, which live in topsoil, are an essential component of our agricultural system. By feeding on soil, they mix nutrients into it, thereby making it more fertile."
+          },
+          {
+            "id": "l4-t9",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "The researchers set out to discover whether the introduction of microplastics into the soil – and the subsequent ingestion of these by earthworms – would impact soil quality and ultimately inhibit plant growth. The short answer was, yes, it did. After placing three different types of microplastic particles into the soil, they planted perennial rye grass. The particles of microplastic, which included biodegradable PLA and conventional high-density polyethylene, or HDPE, were then ingested by the earthworms in the soil. The result was that the worms lost weight rapidly. What's more, a lower percentage than normal of the rye grass seeds germinated, and the researchers concluded that this was a direct result of the earthworms being unable to fulfil their normal role in making soil more fertile. The team also discovered that there was an increase in the amount of acid found in the soil, and this was attributed mainly to the microplastic particles from conventional HDPE plastic."
+          },
+          {
+            "id": "l4-t10",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "The conclusions of the study make for very interesting reading – I've included the reference in the notes to give you at the end of this session. To summarise, the authors proposed the idea that we need to regard soil as we would regard any other process in nature. This means we should accept the implications of soil being dependent on decaying and dead matter constantly being passed through the bodies of earthworms. That is, when soil becomes impoverished by the presence of microplastics, not only ecosystems but also the whole of society are negatively impacted."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l4-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nWrite **ONE WORD ONLY** for each answer.",
+            "title": "Microplastics",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "**Where microplastics come from**",
+              "- fibres from some {{31}} during washing",
+              "- the breakdown of large pieces of plastic",
+              "- waste from industry",
+              "- the action of vehicle tyres on roads",
+              "**Effects of microplastics**",
+              "- They cause injuries to the {{32}} of wildlife and affect their digestive systems.",
+              "- They enter the food chain, e.g., in bottled and tap water, {{33}} and seafood.",
+              "- They may not affect human health, but they are already banned in skin cleaning products and {{34}} in some countries.",
+              "- Microplastics enter the soil through the air, rain and {{35}}.",
+              "**Microplastics in the soil – a study by Anglia Ruskin University**",
+              "- Earthworms are important because they add {{36}} to the soil.",
+              "- The study aimed to find whether microplastics in earthworms affect the {{37}} of plants.",
+              "- The study found that microplastics caused:",
+              "  – {{38}} loss in earthworms",
+              "  – fewer seeds to germinate",
+              "  – a rise in the level of {{39}} in the soil.",
+              "The study concluded:",
+              "  – soil should be seen as an important natural process.",
+              "  – changes to soil damage both ecosystems and {{40}}."
+            ],
+            "answers": {
+              "31": ["clothing"],
+              "32": ["mouths"],
+              "33": ["salt"],
+              "34": ["toothpaste"],
+              "35": ["fertilisers", "fertilizers"],
+              "36": ["nutrients"],
+              "37": ["growth"],
+              "38": ["weight"],
+              "39": ["acid"],
+              "40": ["society"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "w1",
+        "number": 1,
+        "title": "Writing Task 1",
+        "minWords": 150,
+        "prompt": [
+          {
+            "id": "w1p1",
+            "type": "paragraph",
+            "text": "You should spend about 20 minutes on this task."
+          },
+          {
+            "id": "w1p2",
+            "type": "paragraph",
+            "text": "The diagram below shows how a biofuel called ethanol is produced."
+          },
+          {
+            "id": "w1p3",
+            "type": "paragraph",
+            "text": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+          },
+          {
+            "id": "w1p4",
+            "type": "image",
+            "src": "images/task1.png",
+            "alt": "Diagram showing how the biofuel ethanol is produced"
+          },
+          {
+            "id": "w1p5",
+            "type": "paragraph",
+            "text": "Write at least 150 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w1s1",
+            "type": "heading",
+            "text": "Candidate response (Band 6.5)"
+          },
+          {
+            "id": "w1s2",
+            "type": "paragraph",
+            "text": "The given diagram illustrates the various stages in the process of producing ethanol, a kind of biofuel."
+          },
+          {
+            "id": "w1s3",
+            "type": "paragraph",
+            "text": "Overall, there are about 9 main phrases in the ethanol production, starting with growing plants and tress, and finishing with supplying ethanol for transportation and gas mission."
+          },
+          {
+            "id": "w1s4",
+            "type": "paragraph",
+            "text": "At the first stage in the process of making ethanol, a large number of trees and plants are grown. Thanks to the source of energy from sunlight and carbon dioxide from humman and transportattin, plants and trees grow up and are haverested when they are mature enough. After being collected by machine, they are put into another machine where slice them into small pieces to form cellulose. This step is call pre-processing."
+          },
+          {
+            "id": "w1s5",
+            "type": "paragraph",
+            "text": "In the following stage, cellulose are taken to a factory where \"processing\" stage occurs. Subsequently, Sugars are extracted from original cellulose before microbes are added to make ethanol. It is then used as a tupe of fuel for a lot of means of transportation such as cars, trucks, airplanes. Finally, a huge amount of carbon dioxide which is released into the air become energy for process of \"photosynthesis\" of plants and trees."
+          },
+          {
+            "id": "w1s6",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w1s7",
+            "type": "paragraph",
+            "text": "This is a strong response. The first short paragraph is an introduction, then the second paragraph contains an overview of the process [starting with growing plants] and [finishing with supplying ethanol]. This is sufficient as an overview, but the candidate should also summarise the main stages. The rest of the response presents and highlights the process."
+          },
+          {
+            "id": "w1s8",
+            "type": "paragraph",
+            "text": "Ideas are logically organised and the response follows the order given in the diagram. There is good use of linking words to describe a process [At the first stage | After being | Subsequently] and other linking devices, including reference and substitution [they | then used]."
+          },
+          {
+            "id": "w1s9",
+            "type": "paragraph",
+            "text": "The candidate uses vocabulary well with some flexibility [extracted | photosynthesis], but there are a handful of errors [phrases / phases | tress / trees | humman / human | transportattin / transportation | tupe / type]. These errors do not get in the way of the meaning."
+          },
+          {
+            "id": "w1s10",
+            "type": "paragraph",
+            "text": "Grammatical range is quite broad and there is a variety of complex structures and sentences with multiple clauses. There are a few errors [where slice them / which slices them]."
+          },
+          {
+            "id": "w1s11",
+            "type": "paragraph",
+            "text": "To achieve a higher score, an overview which summarises the main stages should be presented, for example: This cycle for biofuel production involves three main stages: harvesting and preparing plant material for processing, producing ethanol by chemical processing, then using the fuel for transportation, before the cycle begins again."
+          }
+        ]
+      },
+      {
+        "id": "w2",
+        "number": 2,
+        "title": "Writing Task 2",
+        "minWords": 250,
+        "prompt": [
+          {
+            "id": "w2p1",
+            "type": "paragraph",
+            "text": "You should spend about 40 minutes on this task."
+          },
+          {
+            "id": "w2p2",
+            "type": "paragraph",
+            "text": "Write about the following topic:"
+          },
+          {
+            "id": "w2p3",
+            "type": "paragraph",
+            "text": "It is important for everyone, including young people, to save money for their future."
+          },
+          {
+            "id": "w2p4",
+            "type": "paragraph",
+            "text": "To what extent do you agree or disagree with this statement?"
+          },
+          {
+            "id": "w2p5",
+            "type": "paragraph",
+            "text": "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+          },
+          {
+            "id": "w2p6",
+            "type": "paragraph",
+            "text": "Write at least 250 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w2s1",
+            "type": "heading",
+            "text": "Candidate response (Band 7.0)"
+          },
+          {
+            "id": "w2s2",
+            "type": "paragraph",
+            "text": "Saving money for the future is always a very good idea. First of all money is something that is needed in almost all areas in life. Whether you are young or old you need money to buy everyday things like food, clothing, living etc."
+          },
+          {
+            "id": "w2s3",
+            "type": "paragraph",
+            "text": "young people are often full of enthusiasm about their future. They are looking forward to their first job, to meeting new people or to getting to know as much of the world as they can. Many tend to live in the present rather than in the future so that they don't always plan ahead."
+          },
+          {
+            "id": "w2s4",
+            "type": "paragraph",
+            "text": "When people get older and settle down they realize that buying a house, starting a family or caring for your health takes up a considerable amount of money and everybody who began saving money in younger years is glad to have done so. However, saving money is not always possible. Sometimes unforeseen expenses cannot be avoided, life situations are suddenly changing or there is never even enough money available even for the most necessary things. So how could you save money for the future in this case? In general, you have to ask yourself what your priorities in life are. What are the things you cherish most? Is it more important for you to plan ahead or do you prefer to just enjoy the moment that you live in?"
+          },
+          {
+            "id": "w2s5",
+            "type": "paragraph",
+            "text": "Everybody has to make own choices and to consider what is really essential for him or herself."
+          },
+          {
+            "id": "w2s6",
+            "type": "paragraph",
+            "text": "In any age taking a moment to reflect on your life and looking back at the things you have already done is always a good thing to do."
+          },
+          {
+            "id": "w2s7",
+            "type": "paragraph",
+            "text": "If you know yourself well and about all the things that really make you happy you will be able to make the right decisions in financial issues as well as other areas in life."
+          },
+          {
+            "id": "w2s8",
+            "type": "paragraph",
+            "text": "In what way money plays an important role will be easy to be found out then. Perhaps you need less than you first thought years ago."
+          },
+          {
+            "id": "w2s9",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w2s10",
+            "type": "paragraph",
+            "text": "This is a strong response to the task. In the first paragraph, the candidate makes their view clear, agreeing with the statement that saving money for the future is a good idea. In the next two paragraphs, they present ideas on how saving money is actually quite challenging: young people can [tend to live in the present], so [don't always plan ahead], the cost of housing, starting families and health care can be high, and [unforeseen expenses cannot be avoided]. The rest of the response is about how people can decide how much to spend and how much to save. The last line [Perhaps you need less than you first thought years ago] suggests that saving is not the answer for everyone. The ending gives advice to the reader, rather than summarising the main ideas."
+          },
+          {
+            "id": "w2s11",
+            "type": "paragraph",
+            "text": "Ideas are easy to follow and logically organised. Linking expressions are well integrated [Whether | Sometimes | Perhaps] and generally accurate, and cohesive devices are used well [Many tend to | everybody who] with some errors [own choices / their own choices]. Paragraphing at the start is appropriate, but the last four sentences are set out separately and inappropriately, which affects the score."
+          },
+          {
+            "id": "w2s12",
+            "type": "paragraph",
+            "text": "There is some higher-level vocabulary, with effective collocation [full of enthusiasm | tend to live in the present | settle down | unforeseen expenses]. The candidate uses a variety of structures, including comparative forms [rather than | do you prefer], conditionals [If] and a range of multi-clause sentences. Errors remain, with some missing punctuation and incorrect tenses [be found out / find out] and prepositions [In any age / At any age], but this does not affect the reader's understanding."
+          },
+          {
+            "id": "w2s13",
+            "type": "paragraph",
+            "text": "To achieve a higher score, the candidate should ensure that the conclusion summarises the main ideas, and use effective paragraphing, especially in the second half of the response."
+          }
+        ]
+      }
+    ]
+  }
+}

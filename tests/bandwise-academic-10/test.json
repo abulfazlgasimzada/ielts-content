@@ -1,0 +1,1589 @@
+{
+  "formatVersion": 1,
+  "id": "bandwise-academic-10",
+  "title": "Bandwise 19 – Test 2",
+  "kind": "academic",
+  "reading": {
+    "passages": [
+      {
+        "id": "p1",
+        "title": "The Industrial Revolution in Britain",
+        "blocks": [
+          {
+            "id": "p1-b1",
+            "type": "paragraph",
+            "text": "The Industrial Revolution began in Britain in the mid-1700s and by the 1830s and 1840s had spread to many other parts of the world, including the United States. In Britain, it was a period when a largely rural, agrarian* society was transformed into an industrialised, urban one. Goods that had once been crafted by hand started to be produced in mass quantities by machines in factories, thanks to the invention of steam power and the introduction of new machines and manufacturing techniques in textiles, iron-making and other industries."
+          },
+          {
+            "id": "p1-b2",
+            "type": "paragraph",
+            "text": "The foundations of the Industrial Revolution date back to the early 1700s, when the English inventor Thomas Newcomen designed the first modern steam engine. Called the 'atmospheric steam engine', Newcomen's invention was originally used to power machines that pumped water out of mines. In the 1760s, the Scottish engineer James Watt started to adapt one of Newcomen's models, and succeeded in making it far more efficient. Watt later worked with the English manufacturer Matthew Boulton to invent a new steam engine driven by both the forward and backward strokes of the piston, while the gear mechanism it was connected to produced rotary motion. It was a key innovation that would allow steam power to spread across British industries."
+          },
+          {
+            "id": "p1-b3",
+            "type": "paragraph",
+            "text": "The demand for coal, which was a relatively cheap energy source, grew rapidly during the Industrial Revolution, as it was needed to run not only the factories used to produce manufactured goods, but also steam-powered transportation. In the early 1800s, the English engineer Richard Trevithick built a steam-powered locomotive, and by 1830 goods and passengers were being transported between the industrial centres of Manchester and Liverpool. In addition, steam-powered boats and ships were widely used to carry goods along Britain's canals as well as across the Atlantic."
+          },
+          {
+            "id": "p1-b4",
+            "type": "paragraph",
+            "text": "Britain had produced textiles like wool, linen and cotton, for hundreds of years, but prior to the Industrial Revolution, the British textile business was a true 'cottage industry', with the work performed in small workshops or even homes by individual spinners, weavers and dyers. Starting in the mid-1700s, innovations like the spinning jenny and the power loom made weaving cloth and spinning yarn and thread much easier. With these machines, relatively little labour was required to produce cloth, and the new, mechanised textile factories that opened around the country were quickly able to meet customer demand for cloth both at home and abroad."
+          },
+          {
+            "id": "p1-b5",
+            "type": "paragraph",
+            "text": "The British iron industry also underwent major change as it adopted new innovations. Chief among the new techniques was the smelting of iron ore with coke (a material made by heating coal) instead of the traditional charcoal. This method was cheaper and produced metals that were of a higher quality, enabling Britain's iron and steel production to expand in response to demand created by the Napoleonic Wars (1803–15) and the expansion of the railways from the 1830s."
+          },
+          {
+            "id": "p1-b6",
+            "type": "paragraph",
+            "text": "The latter part of the Industrial Revolution also saw key advances in communication methods, as people increasingly saw the need to communicate efficiently over long distances. In 1837, British inventors William Cooke and Charles Wheatstone patented the first commercial telegraphy system. In the 1830s and 1840s, Samuel Morse and other inventors worked on their own versions in the United States. Cooke and Wheatstone's system was soon used for railway signalling in the UK. As the speed of the new locomotives increased, it was essential to have a fast and effective means of avoiding collisions."
+          },
+          {
+            "id": "p1-b7",
+            "type": "paragraph",
+            "text": "The impact of the Industrial Revolution on people's lives was immense. Although many people in Britain had begun moving to the cities from rural areas before the Industrial Revolution, this accelerated dramatically with industrialisation, as the rise of large factories turned smaller towns into major cities in just a few decades. This rapid urbanisation brought significant challenges, as overcrowded cities suffered from pollution and inadequate sanitation."
+          },
+          {
+            "id": "p1-b8",
+            "type": "paragraph",
+            "text": "Although industrialisation increased the country's economic output overall and improved the standard of living for the middle and upper classes, many poor people continued to struggle. Factory workers had to work long hours in dangerous conditions for extremely low wages. These conditions along with the rapid pace of change fuelled opposition to industrialisation. A group of British workers who became known as 'Luddites' were British weavers and textile workers who objected to the increased use of mechanised looms and knitting frames. Many had spent years learning their craft, and they feared that unskilled machine operators were robbing them of their livelihood. A few desperate weavers began breaking into factories and smashing textile machines. They called themselves Luddites after Ned Ludd, a young apprentice who was rumoured to have wrecked a textile machine in 1779."
+          },
+          {
+            "id": "p1-b9",
+            "type": "paragraph",
+            "text": "The first major instances of machine breaking took place in 1811 in the city of Nottingham, and the practice soon spread across the country. Machine-breaking Luddites attacked and burned factories, and in some cases they even exchanged gunfire with company guards and soldiers. The workers wanted employers to stop installing new machinery, but the British government responded to the uprisings by making machine-breaking punishable by death. The unrest finally reached its peak in April 1812, when a few Luddites were shot during an attack on a mill near Huddersfield. In the days that followed, other Luddites were arrested, and dozens were hanged or transported to Australia. By 1813, the Luddite resistance had all but vanished."
+          },
+          {
+            "id": "p1-b10",
+            "type": "paragraph",
+            "text": "* agrarian: relating to the land, especially the use of land for farming"
+          }
+        ],
+        "groups": [
+          {
+            "id": "r-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nChoose **ONE WORD ONLY** from the passage for each answer.",
+            "title": "Britain's Industrial Revolution",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "**Steam power**",
+              "- Newcomen's steam engine was used in mines to remove water.",
+              "- In Watt and Boulton's steam engine, the movement of the {{1}} was linked to a gear system.",
+              "- A greater supply of {{2}} was required to power steam engines.",
+              "**Textile industry**",
+              "- Before the Industrial Revolution, spinners and weavers worked at home and in {{3}}.",
+              "- Not as much {{4}} was needed to produce cloth once the spinning jenny and power loom were invented.",
+              "**Iron industry**",
+              "- Smelting of iron ore with coke resulted in material that was better {{5}}.",
+              "- Demand for iron increased with the growth of the {{6}}.",
+              "**Communications**",
+              "- Cooke and Wheatstone patented the first telegraphy system.",
+              "- The telegraphy system was used to prevent locomotives colliding.",
+              "**Urbanisation**",
+              "- Small towns turned into cities very quickly.",
+              "- The new cities were dirty, crowded and lacked sufficient {{7}}."
+            ],
+            "answers": {
+              "1": ["piston"],
+              "2": ["coal"],
+              "3": ["workshops"],
+              "4": ["labour", "labor"],
+              "5": ["quality"],
+              "6": ["railway(s)"],
+              "7": ["sanitation"]
+            }
+          },
+          {
+            "id": "r-g2",
+            "type": "tfng",
+            "instructions": "Do the following statements agree with the information given in Reading Passage 1?\n\nChoose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.",
+            "questions": [
+              {
+                "number": 8,
+                "statement": "Britain's canal network grew rapidly so that more goods could be transported around the country.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 9,
+                "statement": "Costs in the iron industry rose when the technique of smelting iron ore with coke was introduced.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 10,
+                "statement": "Samuel Morse's communication system was more reliable than that developed by William Cooke and Charles Wheatstone.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 11,
+                "statement": "The economic benefits of industrialisation were limited to certain sectors of society.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 12,
+                "statement": "Some skilled weavers believed that the introduction of the new textile machines would lead to job losses.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 13,
+                "statement": "There was some sympathy among local people for the Luddites who were arrested near Huddersfield.",
+                "answer": "NOT GIVEN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Athletes and stress",
+        "blocks": [
+          {
+            "id": "p2-b1",
+            "type": "paragraph",
+            "label": "A",
+            "text": "It isn't easy being a professional athlete. Not only are the physical demands greater than most people could handle, athletes also face intense psychological pressure during competition. This is something that British tennis player Emma Raducanu wrote about on social media following her withdrawal from the 2021 Wimbledon tournament. Though the young player had been doing well in the tournament, she began having difficulty regulating her breathing and heart rate during a match, which she later attributed to 'the accumulation of the excitement and the buzz'."
+          },
+          {
+            "id": "p2-b2",
+            "type": "paragraph",
+            "label": "B",
+            "text": "For athletes, some level of performance stress is almost unavoidable. But there are many different factors that dictate just how people's minds and bodies respond to stressful events. Typically, stress is the result of an exchange between two factors: demands and resources. An athlete may feel stressed about an event if they feel the demands on them are greater than they can handle. These demands include the high level of physical and mental effort required to succeed, and also the athlete's concerns about the difficulty of the event, their chance of succeeding, and any potential dangers such as injury. Resources, on the other hand, are a person's ability to cope with these demands. These include factors such as the competitor's degree of confidence, how much they believe they can control the situation's outcome, and whether they're looking forward to the event or not."
+          },
+          {
+            "id": "p2-b3",
+            "type": "paragraph",
+            "label": "C",
+            "text": "Each new demand or change in circumstances affects whether a person responds positively or negatively to stress. Typically, the more resources a person feels they have in handling the situation, the more positive their stress response. This positive stress response is called a challenge state. But should the person feel there are too many demands placed on them, the more likely they are to experience a negative stress response – known as a threat state. Research shows that the challenge states lead to good performance, while threat states lead to poorer performance. So, in Emma Raducanu's case, a much larger audience, higher expectations and facing a more skilful opponent, may all have led her to feel there were greater demands being placed on her at Wimbledon – but she didn't have the resources to tackle them. This led to her experiencing a threat response."
+          },
+          {
+            "id": "p2-b4",
+            "type": "paragraph",
+            "label": "D",
+            "text": "Our challenge and threat responses essentially influence how our body responds to stressful situations, as both affect the production of adrenaline and cortisol – also known as 'stress hormones'. During a challenge state, adrenaline increases the amount of blood pumped from the heart and expands the blood vessels, which allows more energy to be delivered to the muscles and brain. This increase of blood and decrease of pressure in the blood vessels has been consistently related to superior sport performance in everything from cricket batting, to golf putting and football penalty taking. But during a threat state, cortisol inhibits the positive effect of adrenaline, resulting in tighter blood vessels, higher blood pressure, slower psychological responses, and a faster heart rate. In short, a threat state makes people more anxious – they make worse decisions and perform more poorly. In tennis players, cortisol has been associated with more unsuccessful serves and greater anxiety."
+          },
+          {
+            "id": "p2-b5",
+            "type": "paragraph",
+            "label": "E",
+            "text": "That said, anxiety is also a common experience for athletes when they're under pressure. Anxiety can increase heart rate and perspiration, cause heart palpitations, muscle tremors and shortness of breath, as well as headaches, nausea, stomach pain, weakness and a desire to escape in more extreme cases. Anxiety can also reduce concentration and self-control and cause overthinking. The intensity with which a person experiences anxiety depends on the demands and resources they have. Anxiety may also manifest itself in the form of excitement or nervousness depending on the stress response. Negative stress responses can be damaging to both physical and mental health – and repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression."
+          },
+          {
+            "id": "p2-b6",
+            "type": "paragraph",
+            "label": "F",
+            "text": "But there are many ways athletes can ensure they respond positively under pressure. Positive stress responses can be promoted through the language that they and others – such as coaches or parents – use. Psychologists can also help athletes change how they see their physiological responses – such as helping them see a higher heart rate as excitement, rather than nerves. Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat. Visualisation may involve the athlete recreating a mental picture of a time when they performed well, or picturing themselves doing well in the future. This can help create a feeling of control over the stressful event. Recreating competitive pressure during training can also help athletes learn how to deal with stress. An example of this might be scoring athletes against their peers to create a sense of competition. This would increase the demands which players experience compared to a normal training session, while still allowing them to practise coping with stress."
+          }
+        ],
+        "groups": [
+          {
+            "id": "r-g3",
+            "type": "matching",
+            "instructions": "Reading Passage 2 has six paragraphs, **A–F**.\n\nWhich paragraph contains the following information?\n\n**NB** *You may use any letter more than once.*",
+            "optionsTitle": "Paragraphs",
+            "allowReuse": true,
+            "options": [
+              { "key": "A", "text": "Paragraph A" },
+              { "key": "B", "text": "Paragraph B" },
+              { "key": "C", "text": "Paragraph C" },
+              { "key": "D", "text": "Paragraph D" },
+              { "key": "E", "text": "Paragraph E" },
+              { "key": "F", "text": "Paragraph F" }
+            ],
+            "questions": [
+              {
+                "number": 14,
+                "prompt": "reference to two chemical compounds which impact on performance",
+                "answer": "D"
+              },
+              {
+                "number": 15,
+                "prompt": "examples of strategies for minimising the effects of stress",
+                "answer": "F"
+              },
+              {
+                "number": 16,
+                "prompt": "how a sportsperson accounted for their own experience of stress",
+                "answer": "A"
+              },
+              {
+                "number": 17,
+                "prompt": "study results indicating links between stress responses and performance",
+                "answer": "C"
+              },
+              {
+                "number": 18,
+                "prompt": "mention of people who can influence how athletes perceive their stress responses",
+                "answer": "F"
+              }
+            ]
+          },
+          {
+            "id": "r-g4",
+            "type": "gap-fill",
+            "instructions": "Complete the sentences below.\n\nChoose **ONE WORD ONLY** from the passage for each answer.",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "Performance stress involves many demands on the athlete, for example, coping with the possible risk of {{19}}.",
+              "Cortisol can cause tennis players to produce fewer good {{20}}.",
+              "Psychologists can help athletes to view their physiological responses as the effect of a positive feeling such as {{21}}.",
+              "{{22}} is an example of a psychological technique which can reduce an athlete's stress responses."
+            ],
+            "answers": {
+              "19": ["injury"],
+              "20": ["serves"],
+              "21": ["excitement"],
+              "22": ["Visualisation", "Visualization"]
+            }
+          },
+          {
+            "id": "r-g5",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [23, 24],
+            "prompt": "Which **TWO** facts about Emma Raducanu's withdrawal from the Wimbledon tournament are mentioned in the text?",
+            "options": [
+              { "key": "A", "text": "the stage at which she dropped out of the tournament" },
+              { "key": "B", "text": "symptoms of her performance stress at the tournament" },
+              { "key": "C", "text": "measures which she had taken to manage her stress levels" },
+              { "key": "D", "text": "aspects of the Wimbledon tournament which increased her stress levels" },
+              { "key": "E", "text": "reactions to her social media posts about her experience at Wimbledon" }
+            ],
+            "answer": ["B", "D"]
+          },
+          {
+            "id": "r-g6",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [25, 26],
+            "prompt": "Which **TWO** facts about anxiety are mentioned in Paragraph E of the text?",
+            "options": [
+              { "key": "A", "text": "the factors which determine how severe it may be" },
+              { "key": "B", "text": "how long it takes for its effects to become apparent" },
+              { "key": "C", "text": "which of its symptoms is most frequently encountered" },
+              { "key": "D", "text": "the types of athletes who are most likely to suffer from it" },
+              { "key": "E", "text": "the harm that can result if athletes experience it too often" }
+            ],
+            "answer": ["A", "E"]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "An inquiry into the existence of the gifted child",
+        "blocks": [
+          {
+            "id": "p3-b1",
+            "type": "paragraph",
+            "text": "Let us start by looking at a modern 'genius', Maryam Mirzakhani, who died at the early age of 40. She was the only woman to win the Fields Medal – the mathematical equivalent of a Nobel prize. It would be easy to assume that someone as special as Mirzakhani must have been one of those 'gifted' children, those who have an extraordinary ability in a specific sphere of activity or knowledge. But look closer and a different story emerges. Mirzakhani was born in Tehran, Iran. She went to a highly selective girls' school but maths wasn't her interest – reading was. She loved novels and would read anything she could lay her hands on. As for maths, she did rather poorly at it for the first couple of years in her middle school, but became interested when her elder brother told her about what he'd learned. He shared a famous maths problem from a magazine that fascinated her – and she was hooked."
+          },
+          {
+            "id": "p3-b2",
+            "type": "paragraph",
+            "text": "In adult life it is clear that she was curious, excited by what she did and also resolute in the face of setbacks. One of her comments sums it up. 'Of course, the most rewarding part is the \"Aha\" moment, the excitement of discovery and enjoyment of understanding something new ... But most of the time, doing mathematics for me is like being on a long hike with no trail and no end in sight.' That trail took her to the heights of original research into mathematics."
+          },
+          {
+            "id": "p3-b3",
+            "type": "paragraph",
+            "text": "Is her background unusual? Apparently not. Most Nobel prize winners were unexceptional in childhood. Einstein was slow to talk as a baby. He failed the general part of the entry test to Zurich Polytechnic – though they let him in because of high physics and maths scores. He struggled at work initially, but he kept plugging away and eventually rewrote the laws of Newtonian mechanics with his theory of relativity."
+          },
+          {
+            "id": "p3-b4",
+            "type": "paragraph",
+            "text": "There has been a considerable amount of research on high performance over the last century that suggests it goes way beyond tested intelligence. On top of that, research is clear that brains are flexible, new neural pathways can be created, and IQ isn't fixed. For example, just because you can read stories with hundreds of pages at the age of five doesn't mean you will still be ahead of your contemporaries in your teens."
+          },
+          {
+            "id": "p3-b5",
+            "type": "paragraph",
+            "text": "While the jury is out on giftedness being innate and other factors potentially making the difference, what is certain is that the behaviours associated with high levels of performance are replicable and most can be taught – even traits such as curiosity."
+          },
+          {
+            "id": "p3-b6",
+            "type": "paragraph",
+            "text": "According to my colleague Prof Deborah Eyre, with whom I've collaborated on the book Great Minds and How to Grow Them, the latest neuroscience and psychological research suggests most individuals can reach levels of performance associated in school with the gifted and talented. However, they must be taught the right attitudes and approaches to their learning and develop the attributes of high performers – curiosity, persistence and hard work, for example – an approach Eyre calls 'high performance learning'. Critically, they need the right support in developing those approaches at home as well as at school."
+          },
+          {
+            "id": "p3-b7",
+            "type": "paragraph",
+            "text": "Prof Anders Ericsson, an eminent education psychologist at Florida State University, US, is the co-author of Peak: Secrets from the New Science of Expertise. After research going back to 1980 into diverse achievements, from music to memory to sport, he doesn't think unique and innate talents are at the heart of performance. Deliberate practice, that stretches you every step of the way, and around 10,000 hours of it, is what produces the goods. It's not a magic number – the highest performers move on to doing a whole lot more, of course. Ericsson's memory research is particularly interesting because random students, trained in memory techniques for the study, went on to outperform others thought to have innately superior memories – those who you might call gifted."
+          },
+          {
+            "id": "p3-b8",
+            "type": "paragraph",
+            "text": "But it is perhaps the work of Benjamin Bloom, another distinguished American educationist working in the 1980s, that gives the most pause for thought. Bloom's team looked at a group of extraordinarily high achieving people in disciplines as varied as ballet, swimming, piano, tennis, maths, sculpture and neurology. He found a pattern of parents encouraging and supporting their children, often in areas they enjoyed themselves. Bloom's outstanding people had worked very hard and consistently at something they had become hooked on when at a young age, and their parents all emerged as having strong work ethics themselves."
+          },
+          {
+            "id": "p3-b9",
+            "type": "paragraph",
+            "text": "Eyre says we know how high performers learn. From that she has developed a high performing learning approach. She is working on this with a group of schools, both in Britain and abroad. Some spin-off research, which looked in detail at 24 of the 3,000 children being studied who were succeeding despite difficult circumstances, found something remarkable. Half were getting free school meals because of poverty, more than half were living with a single parent, and four in five were living in disadvantaged areas. Interviews uncovered strong evidence of an adult or adults in the child's life who valued and supported education, either in the immediate or extended family or in the child's wider community. Children talked about the need to work hard at school, to listen in class and keep trying."
+          },
+          {
+            "id": "p3-b10",
+            "type": "paragraph",
+            "text": "Let us end with Einstein, the epitome of a genius. He clearly had curiosity, character and determination. He struggled against rejection in early life but was undeterred. Did he think he was a genius or even gifted? He once wrote: 'It's not that I'm so smart, it's just that I stay with problems longer. Most people say it is the intellect which makes a great scientist. They are wrong: it is character.'"
+          }
+        ],
+        "groups": [
+          {
+            "id": "r-g7",
+            "type": "word-bank",
+            "instructions": "Complete the summary using the list of phrases, **A–K**, below.",
+            "title": "Maryam Mirzakhani",
+            "options": [
+              { "key": "A", "text": "appeal" },
+              { "key": "B", "text": "determined" },
+              { "key": "C", "text": "intrigued" },
+              { "key": "D", "text": "single" },
+              { "key": "E", "text": "achievement" },
+              { "key": "F", "text": "devoted" },
+              { "key": "G", "text": "involved" },
+              { "key": "H", "text": "unique" },
+              { "key": "I", "text": "innovative" },
+              { "key": "J", "text": "satisfaction" },
+              { "key": "K", "text": "intent" }
+            ],
+            "lines": [
+              "Maryam Mirzakhani is regarded as {{27}} in the field of mathematics because she was the only female holder of the prestigious Fields Medal – a record that she retained at the time of her death. However, maths held little {{28}} for her as a child and in fact her performance was below average until she was {{29}} by a difficult puzzle that one of her siblings showed her.",
+              "Later, as a professional mathematician, she had an inquiring mind and proved herself to be {{30}} when things did not go smoothly. She said she got the greatest {{31}} from making ground-breaking discoveries and in fact she was responsible for some extremely {{32}} mathematical studies."
+            ],
+            "answers": {
+              "27": "H",
+              "28": "A",
+              "29": "C",
+              "30": "B",
+              "31": "J",
+              "32": "I"
+            }
+          },
+          {
+            "id": "r-g8",
+            "type": "ynng",
+            "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3?\n\nChoose **YES** if the statement agrees with the claims of the writer, **NO** if the statement contradicts the claims of the writer, or **NOT GIVEN** if it is impossible to say what the writer thinks about this.",
+            "questions": [
+              {
+                "number": 33,
+                "statement": "Many people who ended up winning prestigious intellectual prizes only reached an average standard when young.",
+                "answer": "YES"
+              },
+              {
+                "number": 34,
+                "statement": "Einstein's failures as a young man were due to his lack of confidence.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 35,
+                "statement": "It is difficult to reach agreement on whether some children are actually born gifted.",
+                "answer": "YES"
+              },
+              {
+                "number": 36,
+                "statement": "Einstein was upset by the public's view of his life's work.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 37,
+                "statement": "Einstein put his success down to the speed at which he dealt with scientific questions.",
+                "answer": "NO"
+              }
+            ]
+          },
+          {
+            "id": "r-g9",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B**, **C** or **D**.",
+            "questions": [
+              {
+                "number": 38,
+                "prompt": "What does Eyre believe is needed for children to equal 'gifted' standards?",
+                "options": [
+                  { "key": "A", "text": "strict discipline from the teaching staff" },
+                  { "key": "B", "text": "assistance from their peers in the classroom" },
+                  { "key": "C", "text": "the development of a spirit of inquiry towards their studies" },
+                  { "key": "D", "text": "the determination to surpass everyone else's achievements" }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 39,
+                "prompt": "What is the result of Ericsson's research?",
+                "options": [
+                  { "key": "A", "text": "Very gifted students do not need to work on improving memory skills." },
+                  { "key": "B", "text": "Being born with a special gift is not the key factor in becoming expert." },
+                  { "key": "C", "text": "Including time for physical exercise is crucial in raising performance." },
+                  { "key": "D", "text": "10,000 hours of relevant and demanding work will create a genius." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 40,
+                "prompt": "In the penultimate paragraph, it is stated the key to some deprived children's success is",
+                "options": [
+                  { "key": "A", "text": "a regular and nourishing diet at home." },
+                  { "key": "B", "text": "the loving support of more than one parent." },
+                  { "key": "C", "text": "a community which has well-funded facilities for learning." },
+                  { "key": "D", "text": "the guidance of someone who recognises the benefits of learning." }
+                ],
+                "answer": "D"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "title": "Part 1",
+        "audio": {
+          "src": "audio/part1.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l1-t1",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Hi Coleman, how are you?"
+          },
+          {
+            "id": "l1-t2",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Good, thanks."
+          },
+          {
+            "id": "l1-t3",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I wanted to have a chat with you because our friend Josh told me that you've joined a guitar group and it sounds interesting. I'd really like to learn myself."
+          },
+          {
+            "id": "l1-t4",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Why don't you come along? I'm sure there's room for another person."
+          },
+          {
+            "id": "l1-t5",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Really? So – who runs the classes?"
+          },
+          {
+            "id": "l1-t6",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "He's called a 'coordinator' – his name's Gary Mathieson."
+          },
+          {
+            "id": "l1-t7",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Let me note that down. Gary ... How do you spell his surname?"
+          },
+          {
+            "id": "l1-t8",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "It's M-A-T-H-I-E-S-O-N."
+          },
+          {
+            "id": "l1-t9",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Right, thanks."
+          },
+          {
+            "id": "l1-t10",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "He's retired, actually, but he's a really nice guy and he used to play in a lot of bands."
+          },
+          {
+            "id": "l1-t11",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Thanks. So how long have you been going?"
+          },
+          {
+            "id": "l1-t12",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "About a month now."
+          },
+          {
+            "id": "l1-t13",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "And could you play anything before you started?"
+          },
+          {
+            "id": "l1-t14",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "I knew a few chords, but that's all."
+          },
+          {
+            "id": "l1-t15",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I'm sure everyone will be better than me."
+          },
+          {
+            "id": "l1-t16",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "That's what I thought, too. When I first spoke to Gary on the phone, he said it was a class for beginners, but I was still worried that everyone would be better than me, but we were all equally hopeless!"
+          },
+          {
+            "id": "l1-t17",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Oh, that's reassuring. So where do you meet?"
+          },
+          {
+            "id": "l1-t18",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Well, when I joined the group, they were meeting in Gary's home, but as the group got bigger, he decided to book a room at the college in town. I prefer going there."
+          },
+          {
+            "id": "l1-t19",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I know that place. I used to go to tap dancing classes there when I was at secondary school. I haven't been since, though and I can't remember what road it's in ... is it Lock Street?"
+          },
+          {
+            "id": "l1-t20",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "It's just beyond there at the bottom of New Street near the city roundabout."
+          },
+          {
+            "id": "l1-t21",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes, of course."
+          },
+          {
+            "id": "l1-t22",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "The guitar club is on the first floor in Room T347."
+          },
+          {
+            "id": "l1-t23",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Right. And when do you meet? Is it at the weekend?"
+          },
+          {
+            "id": "l1-t24",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "We meet on Thursdays. It used to be 10.30 and that suited me well, but now we meet at 11. The class that's in there before us asked if they could have the room for another 30 minutes."
+          },
+          {
+            "id": "l1-t25",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Oh, I see. Well, I'd love to come, but I don't have a guitar."
+          },
+          {
+            "id": "l1-t26",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Well, you can always buy a second-hand one. There's a website called 'The perfect instrument' that sells all kinds of guitars, violins and so on. I'm sure you'll find something there."
+          },
+          {
+            "id": "l1-t27",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "So what's a typical lesson like with Gary?"
+          },
+          {
+            "id": "l1-t28",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Well, he always starts by getting us to tune our guitars. That takes about five minutes."
+          },
+          {
+            "id": "l1-t29",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Uhuh."
+          },
+          {
+            "id": "l1-t30",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Some people have an app they use, but others do it by ear. Gary goes round and helps them. And while he's doing that, he tells us what he's going to do during the lesson."
+          },
+          {
+            "id": "l1-t31",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Right."
+          },
+          {
+            "id": "l1-t32",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "First, we usually spend about ten minutes doing some strumming."
+          },
+          {
+            "id": "l1-t33",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "So is that using ... what are they called ... plectrums?"
+          },
+          {
+            "id": "l1-t34",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "No – we just use our thumbs."
+          },
+          {
+            "id": "l1-t35",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Much easier."
+          },
+          {
+            "id": "l1-t36",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Gary reminds us where to put our fingers for each chord and then we play them together. Sometimes we all just start laughing because we're so bad at keeping time, so Gary starts clapping to help us."
+          },
+          {
+            "id": "l1-t37",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Do you learn to play any songs?"
+          },
+          {
+            "id": "l1-t38",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "Yes – we do at least one song with words and chords. I mean that's harder than you think."
+          },
+          {
+            "id": "l1-t39",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Oh, I'm sure it is!"
+          },
+          {
+            "id": "l1-t40",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "That part of the lesson takes about 15 minutes. He often brings a recording of the song and plays it to us first. Then he hands out the song and if there's a new chord in it, we practise that before we play it together – but really slowly."
+          },
+          {
+            "id": "l1-t41",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Do you do any finger picking?"
+          },
+          {
+            "id": "l1-t42",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "That's the last ten minutes of the lesson, when we pick out the individual notes from a tune he's made up. It's always quite simple."
+          },
+          {
+            "id": "l1-t43",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "That must be hard, though."
+          },
+          {
+            "id": "l1-t44",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "It is, but people like it because they can really concentrate and if we're all playing well, it sounds quite impressive. The only trouble is that he sometimes gets us to play one at a time – you know, alone."
+          },
+          {
+            "id": "l1-t45",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "That's scary."
+          },
+          {
+            "id": "l1-t46",
+            "type": "paragraph",
+            "label": "Coleman",
+            "text": "It is, but I've got used to it now. At the end he spends about five minutes telling us what to practise for the following week."
+          },
+          {
+            "id": "l1-t47",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Well, thanks Coleman. I'll go and have a look at that website, I think."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the form below.\n\nWrite **ONE WORD AND/OR A NUMBER** for each answer.",
+            "title": "Guitar Group",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": true
+            },
+            "layout": "table",
+            "table": [
+              ["Field", "Details"],
+              ["Coordinator:", "Gary {{1}}"],
+              ["Level:", "{{2}}"],
+              ["Place:", "the {{3}}"],
+              ["", "{{4}} Street"],
+              ["", "First floor, Room T347"],
+              ["Time:", "Thursday morning at {{5}}"],
+              ["Recommended website:", "'The perfect {{6}}'"]
+            ],
+            "answers": {
+              "1": ["Mathieson"],
+              "2": ["beginners"],
+              "3": ["college"],
+              "4": ["New"],
+              "5": ["11 (am)", "11am", "eleven"],
+              "6": ["instrument"]
+            }
+          },
+          {
+            "id": "l-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the table below.\n\nWrite **ONE WORD ONLY** for each answer.",
+            "title": "A typical 45-minute guitar lesson",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "table",
+            "table": [
+              ["Time", "Activity", "Notes"],
+              ["5 minutes", "tuning guitars", "using an app or by {{7}}"],
+              ["10 minutes", "strumming chords using our thumbs", "keeping time while the teacher is {{8}}"],
+              ["15 minutes", "playing songs", "often listening to a {{9}} of a song"],
+              ["10 minutes", "playing single notes and simple tunes", "playing together, then {{10}}"],
+              ["5 minutes", "noting things to practise at home", ""]
+            ],
+            "answers": {
+              "7": ["ear"],
+              "8": ["clapping"],
+              "9": ["recording"],
+              "10": ["alone"]
+            }
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "title": "Part 2",
+        "audio": {
+          "src": "audio/part2.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l2-t1",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "I never really planned to be a lifeboat volunteer when I came to live in Northsea. I'd been working in London as a website designer, but although that was interesting, I didn't like city life. I'd been really keen on boats as a teenager, and I thought if I went to live by the sea, I might be able to pursue that interest a bit more in my free time. Then I found that the Lifeboat Institution was looking for volunteers, so I decided to apply."
+          },
+          {
+            "id": "l2-t2",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "The Lifeboat Institution building here in Northsea's hard to miss, it's one of the largest in the country. It was built 15 years ago with funds provided by a generous member of the public who'd lived here all her life. As the Lifeboat Institution is a charity that relies on that kind of donation, rather than funding provided by the government, that was a huge help to us."
+          },
+          {
+            "id": "l2-t3",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "When I applied, I had to have a health assessment. The doctors were particularly interested in my vision. I used to be short-sighted, so I'd had to wear glasses, but I'd had laser eye surgery two years earlier so that was OK. They gave me tests for colour blindness and they thought I might have a problem there, but it turned out I was OK."
+          },
+          {
+            "id": "l2-t4",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "When the coastguard gets an alert, all the volunteers are contacted and rush to the lifeboat station. Our target's to get there in five minutes, then we try to get the boat off the dock and out to sea in another six to eight minutes. Our team's proud that we usually achieve that – the average time across the country's eight and a half minutes."
+          },
+          {
+            "id": "l2-t5",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "I've recently qualified as what's called a 'helmsman', which means I have the ultimate responsibility for the lifeboat. I have to check that the equipment we use is in working order – the crew have special life jackets that can support up to four people in the water. And it's ultimately my decision whether it's safe to launch the boat. But it's very rare not to launch it, even in the worst weather."
+          },
+          {
+            "id": "l2-t6",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "As well as going out on the lifeboat, my work involves other things too. A lot of people underestimate how quickly conditions can change at sea, so I speak to youth groups and sailing clubs in the area about the sorts of problems that sailors and swimmers can have if the weather suddenly gets bad. We also have a lot of volunteers who organise activities to raise money for us, and we couldn't manage without them."
+          },
+          {
+            "id": "l2-t7",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "The training we get is a continuous process, focusing on technical competence and safe handling techniques, and it's given me the confidence to deal with extreme situations without panicking. I was glad I'd done a first aid course before I started, as that's a big help with the casualty care activities we do. We've done a lot on how to deal with ropes and tie knots – that's an essential skill. After a year, I did a one-week residential course, led by specialists. They had a wave-tank where they could create extreme weather conditions – so we could get experience at what to do if the boat turned over in a storm at night, for example."
+          },
+          {
+            "id": "l2-t8",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "Since I started, I've had to deal with a range of emergency situations."
+          },
+          {
+            "id": "l2-t9",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "But the work's hugely motivating. It's not just about saving lives – I've learned a lot about the technology involved. My background in IT's been useful here, and I can use my expertise to help other volunteers. They're a great group – we're like a family really, which helps when you're dragging yourself out of bed on a cold stormy night. But actually, it's the colder months that can be the most rewarding time. That's when the incidents tend to be more serious, and you realise that you can make a huge difference to the outcome."
+          },
+          {
+            "id": "l2-t10",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "So if any of you listeners are interested ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l-g3",
+            "type": "mcq-single",
+            "instructions": "**Working as a lifeboat volunteer**\n\nChoose the correct letter, **A**, **B** or **C**.",
+            "questions": [
+              {
+                "number": 11,
+                "prompt": "What made David leave London and move to Northsea?",
+                "options": [
+                  { "key": "A", "text": "He was eager to develop a hobby." },
+                  { "key": "B", "text": "He wanted to work shorter hours." },
+                  { "key": "C", "text": "He found his job in website design unsatisfying." }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 12,
+                "prompt": "The Lifeboat Institution in Northsea was built with money provided by",
+                "options": [
+                  { "key": "A", "text": "a local organisation." },
+                  { "key": "B", "text": "a local resident." },
+                  { "key": "C", "text": "the local council." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 13,
+                "prompt": "In his health assessment, the doctor was concerned about the fact that David",
+                "options": [
+                  { "key": "A", "text": "might be colour blind." },
+                  { "key": "B", "text": "was rather short-sighted." },
+                  { "key": "C", "text": "had undergone eye surgery." }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 14,
+                "prompt": "After arriving at the lifeboat station, they aim to launch the boat within",
+                "options": [
+                  { "key": "A", "text": "five minutes." },
+                  { "key": "B", "text": "six to eight minutes." },
+                  { "key": "C", "text": "eight and a half minutes." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 15,
+                "prompt": "As a 'helmsman', David has the responsibility of deciding",
+                "options": [
+                  { "key": "A", "text": "who will be the members of his crew." },
+                  { "key": "B", "text": "what equipment it will be necessary to take." },
+                  { "key": "C", "text": "if the lifeboat should be launched." }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 16,
+                "prompt": "As well as going out on the lifeboat, David",
+                "options": [
+                  { "key": "A", "text": "gives talks on safety at sea." },
+                  { "key": "B", "text": "helps with fundraising." },
+                  { "key": "C", "text": "recruits new volunteers." }
+                ],
+                "answer": "A"
+              }
+            ]
+          },
+          {
+            "id": "l-g4",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [17, 18],
+            "prompt": "Which **TWO** things does David say about the lifeboat volunteer training?",
+            "options": [
+              { "key": "A", "text": "The residential course developed his leadership skills." },
+              { "key": "B", "text": "The training in use of ropes and knots was quite brief." },
+              { "key": "C", "text": "The training exercises have built up his mental strength." },
+              { "key": "D", "text": "The casualty care activities were particularly challenging for him." },
+              { "key": "E", "text": "The wave tank activities provided practice in survival techniques." }
+            ],
+            "answer": ["C", "E"]
+          },
+          {
+            "id": "l-g5",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [19, 20],
+            "prompt": "Which **TWO** things does David find most motivating about the work he does?",
+            "options": [
+              { "key": "A", "text": "working as part of a team" },
+              { "key": "B", "text": "experiences when working in winter" },
+              { "key": "C", "text": "being thanked by those he has helped" },
+              { "key": "D", "text": "the fact that it keeps him fit" },
+              { "key": "E", "text": "the chance to develop new equipment" }
+            ],
+            "answer": ["A", "B"]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "title": "Part 3",
+        "audio": {
+          "src": "audio/part3.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l3-t1",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Hi Don – did you get the copy of the article on recycling footwear that I emailed you?"
+          },
+          {
+            "id": "l3-t2",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Yeah – it's here ... I've had a look at it."
+          },
+          {
+            "id": "l3-t3",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "So do you think it's a good topic for our presentation?"
+          },
+          {
+            "id": "l3-t4",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Well, before I started reading it, I thought recycling footwear, well, although it's quite interesting, perhaps there isn't enough to say about it, cos we put shoes in recycling bins, they go to charity shops and that's about it."
+          },
+          {
+            "id": "l3-t5",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "... but there's much more to it than that."
+          },
+          {
+            "id": "l3-t6",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "I realise that now and I'm keen to research the topic more."
+          },
+          {
+            "id": "l3-t7",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "That's great."
+          },
+          {
+            "id": "l3-t8",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "One of the things I didn't realise until I read the article was just how many pairs of trainers get recycled!"
+          },
+          {
+            "id": "l3-t9",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Well, a lot of young people wear them all the time now. They've become more popular than ordinary shoes."
+          },
+          {
+            "id": "l3-t10",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "I know. I guess they are very hard-wearing, but don't they look a bit casual for school uniform? I don't think they're right for that."
+          },
+          {
+            "id": "l3-t11",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Actually, I think some of them look quite smart on pupils ... better than a scruffy old pair of shoes. So do you keep shoes a long time?"
+          },
+          {
+            "id": "l3-t12",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Yes. Though I do tend to wear my old pairs for doing dirty jobs like cleaning my bike."
+          },
+          {
+            "id": "l3-t13",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "I must admit, I've recycled some perfectly good shoes, that haven't gone out of fashion and still fit, just because they don't look great on me any more. That's awful isn't it?"
+          },
+          {
+            "id": "l3-t14",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "I think it's common because there's so much choice. The article did say that recent sales of footwear have increased enormously."
+          },
+          {
+            "id": "l3-t15",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "That didn't surprise me."
+          },
+          {
+            "id": "l3-t16",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "No. But then it said that the amount of recycled footwear has fallen: it's 6 percent now compared to a previous level of 11 percent. That doesn't seem to make sense."
+          },
+          {
+            "id": "l3-t17",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "That's because not everything goes through the recycling process. Some footwear just isn't good enough to re-sell, for one reason or another, and gets rejected."
+          },
+          {
+            "id": "l3-t18",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "So let's find some examples in the article of footwear that was rejected for recycling."
+          },
+          {
+            "id": "l3-t19",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "OK. I think there are some in the interview with the recycling manager. Yeah – here it is."
+          },
+          {
+            "id": "l3-t20",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Mmm. Let's start with the ladies' high-heeled shoes. What did he say about those?"
+          },
+          {
+            "id": "l3-t21",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "He said they were probably expensive – the material was suede and they were beige in colour – it looked like someone had only worn them once, but in a very wet field so the heels were too stained with mud and grass to re-sell them."
+          },
+          {
+            "id": "l3-t22",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "OK ... and the leather ankle boots. What was wrong with them?"
+          },
+          {
+            "id": "l3-t23",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Apparently, the heels were worn – but that wasn't the problem. One of the shoes was a much lighter shade than the other one – it had obviously been left in the sun. I suppose even second-hand shoes should look the same!"
+          },
+          {
+            "id": "l3-t24",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Sure. Then there were the red baby shoes."
+          },
+          {
+            "id": "l3-t25",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Oh yes – we're told to tie shoes together when we put them in a recycling bin, but people often don't bother."
+          },
+          {
+            "id": "l3-t26",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "You'd think it would have been easy to find the other, but it wasn't. That was a shame because they were obviously new."
+          },
+          {
+            "id": "l3-t27",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "The trainers were interesting. He said they looked like they'd been worn by a marathon runner."
+          },
+          {
+            "id": "l3-t28",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Yeah – weren't they split?"
+          },
+          {
+            "id": "l3-t29",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Not exactly. One of the soles was so worn under the foot that you could put your finger through it. Well, we could certainly use some of those examples in our presentation to explain why 90 percent of shoes that people take to recycling centres or bins get thrown into landfill."
+          },
+          {
+            "id": "l3-t30",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Mmm. What did you think about the project his team set up to avoid this by making new shoes out of the good parts of old shoes?"
+          },
+          {
+            "id": "l3-t31",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "It sounded like a good idea. They get so many shoes, they should be able to match parts. I wasn't surprised that it failed, though. I mean who wants to buy second-hand shoes really? Think of all the germs you could catch!"
+          },
+          {
+            "id": "l3-t32",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "Well, people didn't refuse them for that reason, did they? It was because the pairs of shoes weren't identical."
+          },
+          {
+            "id": "l3-t33",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "They still managed to ship them overseas, though."
+          },
+          {
+            "id": "l3-t34",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "That's another area we need to discuss."
+          },
+          {
+            "id": "l3-t35",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "You know I used to consider this topic just from my own perspective, by thinking about my own recycling behaviour without looking at the bigger picture. So much happens once shoes leave the recycling area."
+          },
+          {
+            "id": "l3-t36",
+            "type": "paragraph",
+            "label": "Bella",
+            "text": "It's not as simple as you first think, and we can show that by taking a very different approach to it."
+          },
+          {
+            "id": "l3-t37",
+            "type": "paragraph",
+            "label": "Don",
+            "text": "Absolutely. So let's discuss ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l-g6",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B** or **C**.",
+            "questions": [
+              {
+                "number": 21,
+                "prompt": "At first, Don thought the topic of recycling footwear might be too",
+                "options": [
+                  { "key": "A", "text": "limited in scope." },
+                  { "key": "B", "text": "hard to research." },
+                  { "key": "C", "text": "boring for listeners." }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 22,
+                "prompt": "When discussing trainers, Bella and Don disagree about",
+                "options": [
+                  { "key": "A", "text": "how popular they are among young people." },
+                  { "key": "B", "text": "how suitable they are for school." },
+                  { "key": "C", "text": "how quickly they wear out." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 23,
+                "prompt": "Bella says that she sometimes recycles shoes because",
+                "options": [
+                  { "key": "A", "text": "they no longer fit." },
+                  { "key": "B", "text": "she no longer likes them." },
+                  { "key": "C", "text": "they are no longer in fashion." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 24,
+                "prompt": "What did the article say that confused Don?",
+                "options": [
+                  { "key": "A", "text": "Public consumption of footwear has risen." },
+                  { "key": "B", "text": "Less footwear is recycled now than in the past." },
+                  { "key": "C", "text": "People dispose of more footwear than they used to." }
+                ],
+                "answer": "B"
+              }
+            ]
+          },
+          {
+            "id": "l-g7",
+            "type": "matching",
+            "instructions": "What reasons did the recycling manager give for rejecting footwear, according to the students?\n\nChoose **FOUR** answers from the box and write the correct letter, **A–F**, next to Questions 25–28.",
+            "optionsTitle": "Reasons",
+            "allowReuse": false,
+            "options": [
+              { "key": "A", "text": "one shoe was missing" },
+              { "key": "B", "text": "the colour of one shoe had faded" },
+              { "key": "C", "text": "one shoe had a hole in it" },
+              { "key": "D", "text": "the shoes were brand new" },
+              { "key": "E", "text": "the shoes were too dirty" },
+              { "key": "F", "text": "the stitching on the shoes was broken" }
+            ],
+            "questions": [
+              {
+                "number": 25,
+                "prompt": "the high-heeled shoes",
+                "answer": "E"
+              },
+              {
+                "number": 26,
+                "prompt": "the ankle boots",
+                "answer": "B"
+              },
+              {
+                "number": 27,
+                "prompt": "the baby shoes",
+                "answer": "A"
+              },
+              {
+                "number": 28,
+                "prompt": "the trainers",
+                "answer": "C"
+              }
+            ]
+          },
+          {
+            "id": "l-g8",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B** or **C**.",
+            "questions": [
+              {
+                "number": 29,
+                "prompt": "Why did the project to make 'new' shoes out of old shoes fail?",
+                "options": [
+                  { "key": "A", "text": "People believed the 'new' pairs of shoes were unhygienic." },
+                  { "key": "B", "text": "There were not enough good parts to use in the old shoes." },
+                  { "key": "C", "text": "The shoes in the 'new' pairs were not completely alike." }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 30,
+                "prompt": "Bella and Don agree that they can present their topic",
+                "options": [
+                  { "key": "A", "text": "from a new angle." },
+                  { "key": "B", "text": "with relevant images." },
+                  { "key": "C", "text": "in a straightforward way." }
+                ],
+                "answer": "A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "title": "Part 4",
+        "audio": {
+          "src": "audio/part4.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l4-t1",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "For my project on invertebrates, I chose to study tardigrades. These are microscopic – or to be more precise – near-microscopic animals. There are well over a thousand known species of these tiny animals, which belong to the phylum Tardigrada. Most tardigrades range in length from 0.05 to 1 millimetre, though the largest species can grow to be 1.2 millimetres in length. They are also sometimes called 'water bears': 'water' because that's where they thrive best, and 'bear' because of the way they move. 'Moss piglet' is another name for tardigrades because of the way they look when viewed from the front. They were first discovered in Germany in 1773 by Johann Goeze, who coined the name Tardigrada."
+          },
+          {
+            "id": "l4-t2",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "As I say, there are many different species of tardigrade – too many to describe here – but, generally speaking, the different species share similar physical traits. They have a body which is short, and also rounded – a bit like a barrel – and the body comprises four segments. Each segment has a pair of legs, at the end of which are between four and eight sharp claws. I should also say that some species don't have any claws; what they have are discs, and these work by means of suction. They enable the tardigrade to cling on to surfaces or to grip its prey. Within the body, there are no lungs, or any organs for breathing at all. Instead, oxygen and also blood are transported in a fluid that fills the cavity of the body."
+          },
+          {
+            "id": "l4-t3",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "As far as the tardigrade's head is concerned, the best way I can describe this is that it looks rather strange – a bit squashed even – though many of the websites I looked at described its appearance as cute, which isn't exactly very scientific. The tardigrade's mouth is a kind of tube that can open outwards to reveal teeth-like structures known as 'stylets'. These are sharp enough to pierce plant or animal cells."
+          },
+          {
+            "id": "l4-t4",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "So, where are tardigrades found? Well, they live in every part of the world, in a variety of habitats: most commonly, on the bed of a lake, or on many kinds of plants or in very wet environments. There's been some interesting research which has found that tardigrades are capable of surviving radiation and very high pressure, and they're also able to withstand temperatures as cold as –200 degrees centigrade, or highs of more than 148 degrees centigrade, which is incredibly hot."
+          },
+          {
+            "id": "l4-t5",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "It has been said that tardigrades could survive long after human beings have been wiped out, even in the event of an asteroid hitting the earth. If conditions become too extreme and tardigrades are at risk of drying out, they enter a state called cryptobiosis. They curl into a ball, called a tun – that's T-U-N – by retracting their head and legs, and their metabolism drops to less than one percent of normal levels. They can remain like this until they are re-introduced to water, when they will come back to life in a matter of a few hours. While in a state of cryptobiosis, tardigrades produce a protein that protects their DNA. In 2016, scientists revived two tardigrades that had been tuns for more than 30 years. There was a report that, in 1948, a 120-year-old tun was revived, but this experiment has never been repeated. There are currently several tests taking place in space, to determine how long tardigrades might be able to survive there. I believe the record so far is 10 days."
+          },
+          {
+            "id": "l4-t6",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "So, erm, moving on. In terms of their diet, tardigrades consume liquids in order to survive. Although they have teeth, they don't use these for chewing. They suck the juices from moss, or extract fluid from seaweed, but some species prey on other tardigrades, from other species or within their own. I suppose this isn't surprising, given that tardigrades are mainly comprised of liquid and are coated with a type of gel."
+          },
+          {
+            "id": "l4-t7",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "Finally, I'd like to mention the conservation status of tardigrades. It is estimated that they have been in existence for approximately half a billion years and, in that time, they have survived five mass extinctions. So, it will probably come as no surprise to you, that tardigrades have not been evaluated by the International Union for Conservation of Nature and are not on any endangered list. Some researchers have described them as thriving."
+          },
+          {
+            "id": "l4-t8",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "Does anyone have any questions they'd like to ask?"
+          }
+        ],
+        "groups": [
+          {
+            "id": "l-g9",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nWrite **ONE WORD ONLY** for each answer.",
+            "title": "Tardigrades",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "- more than 1,000 species, 0.05–1.2 millimetres long",
+              "- also known as water 'bears' (due to how they {{31}}) and 'moss piglets'",
+              "**Physical appearance**",
+              "- a {{32}} round body and four pairs of legs",
+              "- claws or {{33}} for gripping",
+              "- absence of respiratory organs",
+              "- body filled with a liquid that carries both {{34}} and blood",
+              "- mouth shaped like a {{35}} with teeth called stylets",
+              "**Habitat**",
+              "- often found at the bottom of a lake or on plants",
+              "- very resilient and can exist in very low or high {{36}}",
+              "**Cryptobiosis**",
+              "- In dry conditions, they roll into a ball called a 'tun'.",
+              "- They stay alive with a much lower metabolism than usual.",
+              "- A type of {{37}} ensures their DNA is not damaged.",
+              "- Research is underway to find out how many days they can stay alive in {{38}}.",
+              "**Feeding**",
+              "- consume liquids, e.g., those found in moss or {{39}}",
+              "- may eat other tardigrades",
+              "**Conservation status**",
+              "- They are not considered to be {{40}}."
+            ],
+            "answers": {
+              "31": ["move"],
+              "32": ["short"],
+              "33": ["discs"],
+              "34": ["oxygen"],
+              "35": ["tube"],
+              "36": ["temperatures"],
+              "37": ["protein"],
+              "38": ["space"],
+              "39": ["seaweed"],
+              "40": ["endangered"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "w1",
+        "number": 1,
+        "title": "Writing Task 1",
+        "minWords": 150,
+        "prompt": [
+          {
+            "id": "w1p1",
+            "type": "paragraph",
+            "text": "You should spend about 20 minutes on this task."
+          },
+          {
+            "id": "w1p2",
+            "type": "paragraph",
+            "text": "The plans below show a harbour in 2000 and how it looks today."
+          },
+          {
+            "id": "w1p3",
+            "type": "paragraph",
+            "text": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+          },
+          {
+            "id": "w1p4",
+            "type": "image",
+            "src": "images/task1.png",
+            "alt": "Two plans showing Porth Harbour in 2000 and how it looks today"
+          },
+          {
+            "id": "w1p5",
+            "type": "paragraph",
+            "text": "Write at least 150 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w1s1",
+            "type": "heading",
+            "text": "Candidate response (Band 6.5)"
+          },
+          {
+            "id": "w1s2",
+            "type": "paragraph",
+            "text": "The maps give the information about the improvement of the Porth Harbour from 2000 to today. The first impression is that the Harbour today made use of more areas than in the past."
+          },
+          {
+            "id": "w1s3",
+            "type": "paragraph",
+            "text": "It can be seen that there are several areas that still stay the same today as in 2000. These include the Carpark and the Showers and Toilets which are located in the north west of the map. However, one more Showers and Toilets are built between the two Carpark today. Besides, the Porth Harbour today also has one more Passenger ferries which right next to the left of the existing one from 2000. Moreover, an area for Cafés and shops is added next to the Lifeboat one. Another significant difference is the relocation of the Marina (private yachts) and the fishing boats areas. Today, the Marina is moved down to the place of the old Fishing boats area to have more space and vice-versa, the Fishing boats area is relocated at the old Marina area. The last noticeable change in this Harbour is the Construction in the South East. The disused old Castle was destroyed and a new Hotel was built there today and another Hotel Is also added in the Private beach area."
+          },
+          {
+            "id": "w1s4",
+            "type": "paragraph",
+            "text": "Overall, even that the harbour still keeps some areas unchanged, there are many reconstructions and improvements for the Porth Harbour today."
+          },
+          {
+            "id": "w1s5",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w1s6",
+            "type": "paragraph",
+            "text": "Overall, this is a strong response. The candidate has covered the main features of the changes and has included an overview to summarise the changes, in the first and the last paragraph. The main details are accurate, apart from the addition of [another Hotel] in the private beach area."
+          },
+          {
+            "id": "w1s7",
+            "type": "paragraph",
+            "text": "The reader can follow the ideas as they are logically organised. This is due to the linking words [However | Besides | also | Another | Overall] and cohesive features [existing one | vice-versa], but there are some errors."
+          },
+          {
+            "id": "w1s8",
+            "type": "paragraph",
+            "text": "Vocabulary demonstrates some flexibility [first impression | relocated | noticeable change], but there is also some inaccuracy and repetition. The weakest area, though, is the use of grammatical structures. There is a mix of sentence forms, with some good complex use [made use of | can be seen that | These include ... which are] but some errors, such as inaccurate use of the plural [one more Showers | boats areas] (because the candidate has copied the plural form from the question) and incorrect verb form [is moved down | has been moved down]."
+          },
+          {
+            "id": "w1s9",
+            "type": "paragraph",
+            "text": "To achieve a higher score, the candidate should present an overview to summarise the main stages, for example: The changes to the harbour between 2000 and now focus on improvements that are targeted towards attracting visitors or tourists to the harbour, and include a new hotel, with private beach, more capacity for the passenger ferries and expanded facilities."
+          }
+        ]
+      },
+      {
+        "id": "w2",
+        "number": 2,
+        "title": "Writing Task 2",
+        "minWords": 250,
+        "prompt": [
+          {
+            "id": "w2p1",
+            "type": "paragraph",
+            "text": "You should spend about 40 minutes on this task."
+          },
+          {
+            "id": "w2p2",
+            "type": "paragraph",
+            "text": "Write about the following topic:"
+          },
+          {
+            "id": "w2p3",
+            "type": "paragraph",
+            "text": "The working week should be shorter and workers should have a longer weekend."
+          },
+          {
+            "id": "w2p4",
+            "type": "paragraph",
+            "text": "Do you agree or disagree?"
+          },
+          {
+            "id": "w2p5",
+            "type": "paragraph",
+            "text": "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+          },
+          {
+            "id": "w2p6",
+            "type": "paragraph",
+            "text": "Write at least 250 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w2s1",
+            "type": "heading",
+            "text": "Candidate response (Band 6.0)"
+          },
+          {
+            "id": "w2s2",
+            "type": "paragraph",
+            "text": "I personally disagree with the issue whether the working days should be one day less. By no means should we make the weekend three days long. There are two aspects that support my point of view."
+          },
+          {
+            "id": "w2s3",
+            "type": "paragraph",
+            "text": "First of all, now all over the world are facing an unprecedented economic recession caused by COVID-19. Many factories are forced to close and the shops shut down. The economic loss is substantial. Nevertheless, with the advent of vaccine, I perceive that now people can go back to their work. This would certainly be conducive to our economy. If we reduce one day from work, even just from a week, it would cause repercussions on our society in terms of the development of economy."
+          },
+          {
+            "id": "w2s4",
+            "type": "paragraph",
+            "text": "Secondly, I am used to do my leisure activities in Saturday and Sunday. If there is one day more, I would wonder what to do on that day, and that means I have to rearrange my weekend plans. I think it would be tiring. Most importantly, I come to admit that, too some degree, I am a workaholic. I cannot even image if I am separated from my favourite place – my office. It is the place where I retreat to when I feel anxious and want to get rid of everything. Working, indeed, gives me a sense of achievement and contentment. I, therefore, would oppose to the idea of cutting one working day."
+          },
+          {
+            "id": "w2s5",
+            "type": "paragraph",
+            "text": "Though some people may argue that they need one day more in the week to reduce their stress from work, it could be harmful to our economic growth in this harsh time. Also, I believe that many people are used to the current working system, which provides two days for break. The sudden change will make people confused. Unless the government enacts a comprehensive policy for this new system, I think the idea does not work, and it would surely brings chaos in our society."
+          },
+          {
+            "id": "w2s6",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w2s7",
+            "type": "paragraph",
+            "text": "In this good response, the candidate presents their opinion at the start, then gives two main points about why the current working week should not change: economic development and the disruption to our existing pattern of a two-day weekend. In the final paragraph, they consider the other side of the argument and people who might like an additional day off. (However, a counter argument is not necessary for this type of question.)"
+          },
+          {
+            "id": "w2s8",
+            "type": "paragraph",
+            "text": "Overall, ideas are presented in a clear order, and there is some good use of linking words and expressions [First of all | Nevertheless | Most importantly | Unless]."
+          },
+          {
+            "id": "w2s9",
+            "type": "paragraph",
+            "text": "The response contains some good vocabulary with effective collocation [unprecedented economic recession | conducive to | sense of achievement], and there is a range of structures including conditionals [if], modals [would | may | could] and multi-clause sentences. There are some errors in prepositions and other structures [I am used to do / I am used to doing], but the impact is not disruptive."
+          },
+          {
+            "id": "w2s10",
+            "type": "paragraph",
+            "text": "To achieve a higher score, ideas could be more fully extended, for example, by giving more detail on how removing a working day could be negative for the economy or for workers."
+          }
+        ]
+      }
+    ]
+  }
+}

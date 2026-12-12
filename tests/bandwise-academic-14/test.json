@@ -1,0 +1,1450 @@
+{
+  "formatVersion": 1,
+  "id": "bandwise-academic-14",
+  "title": "Bandwise 18 – Test 2",
+  "kind": "academic",
+  "reading": {
+    "passages": [
+      {
+        "id": "p1",
+        "title": "Stonehenge",
+        "blocks": [
+          {
+            "id": "p1-b1",
+            "type": "paragraph",
+            "text": "For centuries, historians and archaeologists have puzzled over the many mysteries of Stonehenge, a prehistoric monument that took an estimated 1,500 years to erect. Located on Salisbury Plain in southern England, it is comprised of roughly 100 massive upright stones placed in a circular layout."
+          },
+          {
+            "id": "p1-b2",
+            "type": "paragraph",
+            "text": "Archaeologists believe England's most iconic prehistoric ruin was built in several stages, with the earliest constructed 5,000 or more years ago. First, Neolithic* Britons used primitive tools, which may have been fashioned out of deer antlers, to dig a massive circular ditch and bank, or henge. Deep pits dating back to that era and located within the circle may have once held a ring of timber posts, according to some scholars."
+          },
+          {
+            "id": "p1-b3",
+            "type": "paragraph",
+            "text": "Several hundred years later, it is thought, Stonehenge's builders hoisted an estimated 80 bluestones, 43 of which remain today, into standing positions and placed them in either a horseshoe or circular formation. These stones have been traced all the way to the Preseli Hills in Wales, some 300 kilometres from Stonehenge. How, then, did prehistoric builders without sophisticated tools or engineering haul these boulders, which weigh up to four tons, over such a great distance?"
+          },
+          {
+            "id": "p1-b4",
+            "type": "paragraph",
+            "text": "According to one long-standing theory among archaeologists, Stonehenge's builders fashioned sledges and rollers out of tree trunks to lug the bluestones from the Preseli Hills. They then transferred the boulders onto rafts and floated them first along the Welsh coast and then up the River Avon toward Salisbury Plain; alternatively, they may have towed each stone with a fleet of vessels. More recent archaeological hypotheses have them transporting the bluestones with supersized wicker baskets on a combination of ball bearings and long grooved planks, hauled by oxen."
+          },
+          {
+            "id": "p1-b5",
+            "type": "paragraph",
+            "text": "As early as the 1970s, geologists have been adding their voices to the debate over how Stonehenge came into being. Challenging the classic image of industrious builders pushing, carting, rolling or hauling giant stones from faraway Wales, some scientists have suggested that it was glaciers, not humans, that carried the bluestones to Salisbury Plain. Most archaeologists have remained sceptical about this theory, however, wondering how the forces of nature could possibly have delivered the exact number of stones needed to complete the circle."
+          },
+          {
+            "id": "p1-b6",
+            "type": "paragraph",
+            "text": "The third phase of construction took place around 2000 BCE. At this point, sandstone slabs – known as 'sarsens' – were arranged into an outer crescent or ring; some were assembled into the iconic three-pieced structures called trilithons that stand tall in the centre of Stonehenge. Some 50 of these stones are now visible on the site, which may once have contained many more. Radiocarbon dating has revealed that work continued at Stonehenge until roughly 1600 BCE, with the bluestones in particular being repositioned multiple times."
+          },
+          {
+            "id": "p1-b7",
+            "type": "paragraph",
+            "text": "But who were the builders of Stonehenge? In the 17th century, archaeologist John Aubrey made the claim that Stonehenge was the work of druids, who had important religious, judicial and political roles in Celtic** society. This theory was widely popularized by the antiquarian William Stukeley, who had unearthed primitive graves at the site. Even today, people who identify as modern druids continue to gather at Stonehenge for the summer solstice. However, in the mid-20th century, radiocarbon dating demonstrated that Stonehenge stood more than 1,000 years before the Celts inhabited the region."
+          },
+          {
+            "id": "p1-b8",
+            "type": "paragraph",
+            "text": "Many modern historians and archaeologists now agree that several distinct tribes of people contributed to Stonehenge, each undertaking a different phase of its construction. Bones, tools and other artefacts found on the site seem to support this hypothesis. The first stage was achieved by Neolithic agrarians who were likely to have been indigenous to the British Isles. Later, it is believed, groups with advanced tools and a more communal way of life left their mark on the site. Some believe that they were immigrants from the European continent, while others maintain that they were probably native Britons, descended from the original builders."
+          },
+          {
+            "id": "p1-b9",
+            "type": "paragraph",
+            "text": "If the facts surrounding the architects and construction of Stonehenge remain shadowy at best, the purpose of the striking monument is even more of a mystery. While there is consensus among the majority of modern scholars that Stonehenge once served the function of burial ground, they have yet to determine what other purposes it had."
+          },
+          {
+            "id": "p1-b10",
+            "type": "paragraph",
+            "text": "In the 1960s, the astronomer Gerald Hawkins suggested that the cluster of megalithic stones operated as a form of calendar, with different points corresponding to astrological phenomena such as solstices, equinoxes and eclipses occurring at different times of the year. While his theory has received a considerable amount of attention over the decades, critics maintain that Stonehenge's builders probably lacked the knowledge necessary to predict such events or that England's dense cloud cover would have obscured their view of the skies."
+          },
+          {
+            "id": "p1-b11",
+            "type": "paragraph",
+            "text": "More recently, signs of illness and injury in the human remains unearthed at Stonehenge led a group of British archaeologists to speculate that it was considered a place of healing, perhaps because bluestones were thought to have curative powers."
+          },
+          {
+            "id": "p1-f1",
+            "type": "paragraph",
+            "text": "* Neolithic – The era, also known as the New Stone Age, which began around 12,000 years ago and ended around 3500 BCE"
+          },
+          {
+            "id": "p1-f2",
+            "type": "paragraph",
+            "text": "** Celtic – The Celts were people who lived in Britain and northwest Europe during the Iron Age from 600 BCE to 43 CE"
+          }
+        ],
+        "groups": [
+          {
+            "id": "p1-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nChoose **NO MORE THAN TWO WORDS** from the passage for each answer.",
+            "title": "Stonehenge",
+            "wordLimit": {
+              "maxWords": 2,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "**Construction**",
+              "Stage 1:",
+              "- the ditch and henge were dug, possibly using tools made from {{1}}",
+              "- {{2}} may have been arranged in deep pits inside the circle",
+              "Stage 2:",
+              "- bluestones from the Preseli Hills were placed in standing position",
+              "- theories about the transportation of the bluestones:",
+              "  - archaeological:",
+              "    - builders used {{3}} to make sledges and rollers",
+              "    - {{4}} pulled them on giant baskets",
+              "  - geological:",
+              "    - they were brought from Wales by {{5}}",
+              "Stage 3:",
+              "- sandstone slabs were arranged into an outer crescent or ring",
+              "**Builders**",
+              "- a theory arose in the 17th century that its builders were Celtic {{6}}",
+              "**Purpose**",
+              "- many experts agree it has been used as a {{7}} site",
+              "- in the 1960s, it was suggested that it worked as a kind of {{8}}"
+            ],
+            "answers": {
+              "1": ["(deer) antlers"],
+              "2": ["(timber) posts"],
+              "3": ["tree trunks"],
+              "4": ["oxen"],
+              "5": ["glaciers"],
+              "6": ["druids"],
+              "7": ["burial"],
+              "8": ["calendar"]
+            }
+          },
+          {
+            "id": "p1-g2",
+            "type": "tfng",
+            "instructions": "Do the following statements agree with the information given in Reading Passage 1?\n\n- **TRUE** if the statement agrees with the information\n- **FALSE** if the statement contradicts the information\n- **NOT GIVEN** if there is no information on this",
+            "questions": [
+              {
+                "number": 9,
+                "statement": "During the third phase of construction, sandstone slabs were placed in both the outer areas and the middle of the Stonehenge site.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 10,
+                "statement": "There is scientific proof that the bluestones stood in the same spot until approximately 1600 BCE.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 11,
+                "statement": "John Aubrey's claim about Stonehenge was supported by 20th-century findings.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 12,
+                "statement": "Objects discovered at Stonehenge seem to indicate that it was constructed by a number of different groups of people.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 13,
+                "statement": "Criticism of Gerald Hawkins' theory about Stonehenge has come mainly from other astronomers.",
+                "answer": "NOT GIVEN"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Living with artificial intelligence",
+        "blocks": [
+          {
+            "id": "p2-h1",
+            "type": "heading",
+            "text": "Powerful artificial intelligence (AI) needs to be reliably aligned with human values, but does this mean AI will eventually have to police those values?"
+          },
+          {
+            "id": "p2-b1",
+            "type": "paragraph",
+            "text": "This has been the decade of AI, with one astonishing feat after another. A chess-playing AI that can defeat not only all human chess players, but also all previous human-programmed chess machines, after learning the game in just four hours? That's yesterday's news, what's next? True, these prodigious accomplishments are all in so-called narrow AI, where machines perform highly specialised tasks. But many experts believe this restriction is very temporary. By mid-century, we may have artificial general intelligence (AGI) – machines that can achieve human-level performance on the full range of tasks that we ourselves can tackle."
+          },
+          {
+            "id": "p2-b2",
+            "type": "paragraph",
+            "text": "If so, there's little reason to think it will stop there. Machines will be free of many of the physical constraints on human intelligence. Our brains run at slow biochemical processing speeds on the power of a light bulb, and their size is restricted by the dimensions of the human birth canal. It is remarkable what they accomplish, given these handicaps. But they may be as far from the physical limits of thought as our eyes are from the incredibly powerful Webb Space Telescope."
+          },
+          {
+            "id": "p2-b3",
+            "type": "paragraph",
+            "text": "Once machines are better than us at designing even smarter machines, progress towards these limits could accelerate. What would this mean for us? Could we ensure a safe and worthwhile coexistence with such machines? On the plus side, AI is already useful and profitable for many things, and super AI might be expected to be super useful, and super profitable. But the more powerful AI becomes, the more important it will be to specify its goals with great care. Folklore is full of tales of people who ask for the wrong thing, with disastrous consequences – King Midas, for example, might have wished that everything he touched turned to gold, but didn't really intend this to apply to his breakfast."
+          },
+          {
+            "id": "p2-b4",
+            "type": "paragraph",
+            "text": "So we need to create powerful AI machines that are 'human-friendly' – that have goals reliably aligned with our own values. One thing that makes this task difficult is that we are far from reliably human-friendly ourselves. We do many terrible things to each other and to many other creatures with whom we share the planet. If superintelligent machines don't do a lot better than us, we'll be in deep trouble. We'll have powerful new intelligence amplifying the dark sides of our own fallible natures."
+          },
+          {
+            "id": "p2-b5",
+            "type": "paragraph",
+            "text": "For safety's sake, then, we want the machines to be ethically as well as cognitively superhuman. We want them to aim for the moral high ground, not for the troughs in which many of us spend some of our time. Luckily they'll be smart enough for the job. If there are routes to the moral high ground, they'll be better than us at finding them, and steering us in the right direction."
+          },
+          {
+            "id": "p2-b6",
+            "type": "paragraph",
+            "text": "However, there are two big problems with this utopian vision. One is how we get the machines started on the journey, the other is what it would mean to reach this destination. The 'getting started' problem is that we need to tell the machines what they're looking for with sufficient clarity that we can be confident they will find it – whatever 'it' actually turns out to be. This won't be easy, given that we are tribal creatures and conflicted about the ideals ourselves. We often ignore the suffering of strangers, and even contribute to it, at least indirectly. How then, do we point machines in the direction of something better?"
+          },
+          {
+            "id": "p2-b7",
+            "type": "paragraph",
+            "text": "As for the 'destination' problem, we might, by putting ourselves in the hands of these moral guides and gatekeepers, be sacrificing our own autonomy – an important part of what makes us human. Machines who are better than us at sticking to the moral high ground may be expected to discourage some of the lapses we presently take for granted. We might lose our freedom to discriminate in favour of our own communities, for example."
+          },
+          {
+            "id": "p2-b8",
+            "type": "paragraph",
+            "text": "Loss of freedom to behave badly isn't always a bad thing, of course: denying ourselves the freedom to put children to work in factories, or to smoke in restaurants are signs of progress. But are we ready for ethical silicon police limiting our options? They might be so good at doing it that we won't notice them; but few of us are likely to welcome such a future."
+          },
+          {
+            "id": "p2-b9",
+            "type": "paragraph",
+            "text": "These issues might seem far-fetched, but they are to some extent already here. AI already has some input into how resources are used in our National Health Service (NHS) here in the UK, for example. If it was given a greater role, it might do so much more efficiently than humans can manage, and act in the interests of taxpayers and those who use the health system. However, we'd be depriving some humans (e.g. senior doctors) of the control they presently enjoy. Since we'd want to ensure that people are treated equally and that policies are fair, the goals of AI would need to be specified correctly."
+          },
+          {
+            "id": "p2-b10",
+            "type": "paragraph",
+            "text": "We have a new powerful technology to deal with – itself, literally, a new way of thinking. For our own safety, we need to point these new thinkers in the right direction, and get them to act well for us. It is not yet clear whether this is possible, but if it is, it will require a cooperative spirit, and a willingness to set aside self-interest."
+          },
+          {
+            "id": "p2-b11",
+            "type": "paragraph",
+            "text": "Both general intelligence and moral reasoning are often thought to be uniquely human capacities. But safety seems to require that we think of them as a package: if we are to give general intelligence to machines, we'll need to give them moral authority, too. And where exactly would that leave human beings? All the more reason to think about the destination now, and to be careful about what we wish for."
+          }
+        ],
+        "groups": [
+          {
+            "id": "p2-g1",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B**, **C** or **D**.",
+            "questions": [
+              {
+                "number": 14,
+                "prompt": "What point does the writer make about AI in the first paragraph?",
+                "options": [
+                  { "key": "A", "text": "It is difficult to predict how quickly AI will progress." },
+                  { "key": "B", "text": "Much can be learned about the use of AI in chess machines." },
+                  { "key": "C", "text": "The future is unlikely to see limitations on the capabilities of AI." },
+                  { "key": "D", "text": "Experts disagree on which specialised tasks AI will be able to perform." }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 15,
+                "prompt": "What is the writer doing in the second paragraph?",
+                "options": [
+                  { "key": "A", "text": "explaining why machines will be able to outperform humans" },
+                  { "key": "B", "text": "describing the characteristics that humans and machines share" },
+                  { "key": "C", "text": "giving information about the development of machine intelligence" },
+                  { "key": "D", "text": "indicating which aspects of humans are the most advanced" }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 16,
+                "prompt": "Why does the writer mention the story of King Midas?",
+                "options": [
+                  { "key": "A", "text": "to compare different visions of progress" },
+                  { "key": "B", "text": "to illustrate that poorly defined objectives can go wrong" },
+                  { "key": "C", "text": "to emphasise the need for cooperation" },
+                  { "key": "D", "text": "to point out the financial advantages of a course of action" }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 17,
+                "prompt": "What challenge does the writer refer to in the fourth paragraph?",
+                "options": [
+                  { "key": "A", "text": "encouraging humans to behave in a more principled way" },
+                  { "key": "B", "text": "deciding which values we want AI to share with us" },
+                  { "key": "C", "text": "creating a better world for all creatures on the planet" },
+                  { "key": "D", "text": "ensuring AI is more human-friendly than we are ourselves" }
+                ],
+                "answer": "D"
+              },
+              {
+                "number": 18,
+                "prompt": "What does the writer suggest about the future of AI in the fifth paragraph?",
+                "options": [
+                  { "key": "A", "text": "The safety of machines will become a key issue." },
+                  { "key": "B", "text": "It is hard to know what impact machines will have on the world." },
+                  { "key": "C", "text": "Machines will be superior to humans in certain respects." },
+                  { "key": "D", "text": "Many humans will oppose machines having a wider role." }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 19,
+                "prompt": "Which of the following best summarises the writer's argument in the sixth paragraph?",
+                "options": [
+                  { "key": "A", "text": "More intelligent machines will result in greater abuses of power." },
+                  { "key": "B", "text": "Machine learning will share very few features with human learning." },
+                  { "key": "C", "text": "There are a limited number of people with the knowledge to program machines." },
+                  { "key": "D", "text": "Human shortcomings will make creating the machines we need more difficult." }
+                ],
+                "answer": "D"
+              }
+            ]
+          },
+          {
+            "id": "p2-g2",
+            "type": "ynng",
+            "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 2?\n\n- **YES** if the statement agrees with the claims of the writer\n- **NO** if the statement contradicts the claims of the writer\n- **NOT GIVEN** if it is impossible to say what the writer thinks about this",
+            "questions": [
+              {
+                "number": 20,
+                "statement": "Machines with the ability to make moral decisions may prevent us from promoting the interests of our communities.",
+                "answer": "YES"
+              },
+              {
+                "number": 21,
+                "statement": "Silicon police would need to exist in large numbers in order to be effective.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 22,
+                "statement": "Many people are comfortable with the prospect of their independence being restricted by machines.",
+                "answer": "NO"
+              },
+              {
+                "number": 23,
+                "statement": "If we want to ensure that machines act in our best interests, we all need to work together.",
+                "answer": "YES"
+              }
+            ]
+          },
+          {
+            "id": "p2-g3",
+            "type": "word-bank",
+            "instructions": "Complete the summary using the list of phrases, **A–F**, below.",
+            "title": "Using AI in the UK health system",
+            "options": [
+              { "key": "A", "text": "medical practitioners" },
+              { "key": "B", "text": "specialised tasks" },
+              { "key": "C", "text": "available resources" },
+              { "key": "D", "text": "reduced illness" },
+              { "key": "E", "text": "professional authority" },
+              { "key": "F", "text": "technology experts" }
+            ],
+            "lines": [
+              "AI currently has a limited role in the way {{24}} are allocated in the health service. The positive aspect of AI having a bigger role is that it would be more efficient and lead to patient benefits. However, such a change would result, for example, in certain {{25}} not having their current level of {{26}}. It is therefore important that AI goals are appropriate so that discriminatory practices could be avoided."
+            ],
+            "answers": {
+              "24": "C",
+              "25": "A",
+              "26": "E"
+            }
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "An ideal city",
+        "blocks": [
+          {
+            "id": "p3-h1",
+            "type": "heading",
+            "text": "Leonardo da Vinci's ideal city was centuries ahead of its time"
+          },
+          {
+            "id": "p3-b1",
+            "type": "paragraph",
+            "text": "The word 'genius' is universally associated with the name of Leonardo da Vinci. A true Renaissance man, he embodied scientific spirit, artistic talent and humanist sensibilities. Five hundred years have passed since Leonardo died in his home at Château du Clos Lucé, outside Tours, France. Yet far from fading into insignificance, his thinking has carried down the centuries and still surprises today."
+          },
+          {
+            "id": "p3-b2",
+            "type": "paragraph",
+            "text": "The Renaissance marked the transition from the 15th century to modernity and took place after the spread of the plague in the 14th century, which caused a global crisis resulting in some 200 million deaths across Europe and Asia. Today, the world is on the cusp of a climate crisis, which is predicted to cause widespread displacement, extinctions and death, if left unaddressed. Then, as now, radical solutions were called for to revolutionise the way people lived and safeguard humanity against catastrophe."
+          },
+          {
+            "id": "p3-b3",
+            "type": "paragraph",
+            "text": "Around 1486 – after a pestilence that killed half the population in Milan, Italy – Leonardo turned his thoughts to urban planning problems. Following a typical Renaissance trend, he began to work on an 'ideal city' project, which – due to its excessive costs – would remain unfulfilled. Yet given that unsustainable urban models are a key cause of global climate change today, it's only natural to wonder how Leonardo might have changed the shape of modern cities."
+          },
+          {
+            "id": "p3-b4",
+            "type": "paragraph",
+            "text": "Although the Renaissance is renowned as an era of incredible progress in art and architecture, it is rarely noted that the 15th century also marked the birth of urbanism as a true academic discipline. The rigour and method behind the conscious conception of a city had been largely missing in Western thought until the moment when prominent Renaissance men pushed forward large-scale urban projects in Italy, such as the reconfiguration of the town of Pienza and the expansion of the city of Ferrara. These works surely inspired Leonardo's decision to rethink the design of medieval cities, with their winding and overcrowded streets and with houses piled against one another."
+          },
+          {
+            "id": "p3-b5",
+            "type": "paragraph",
+            "text": "It is not easy to identify a coordinated vision of Leonardo's ideal city because of his disordered way of working with notes and sketches. But from the largest collection of Leonardo's papers ever assembled, a series of innovative thoughts can be reconstructed regarding the foundation of a new city along the Ticino River, which runs from Switzerland into Italy and is 248 kilometres long. He designed the city for the easy transport of goods and clean urban spaces, and he wanted a comfortable and spacious city, with well-ordered streets and architecture. He recommended 'high, strong walls', with 'towers and battlements of all necessary and pleasant beauty'."
+          },
+          {
+            "id": "p3-b6",
+            "type": "paragraph",
+            "text": "His plans for a modern and 'rational' city were consistent with Renaissance ideals. But, in keeping with his personality, Leonardo included several innovations in his urban design. Leonardo wanted the city to be built on several levels, linked with vertical outdoor staircases. This design can be seen in some of today's high-rise buildings but was unconventional at the time. Indeed, this idea of taking full advantage of the interior spaces wasn't implemented until the 1920s and 1930s, with the birth of the Modernist movement."
+          },
+          {
+            "id": "p3-b7",
+            "type": "paragraph",
+            "text": "While in the upper layers of the city, people could walk undisturbed between elegant palaces and streets, the lower layer was the place for services, trade, transport and industry. But the true originality of Leonardo's vision was its fusion of architecture and engineering. Leonardo designed extensive hydraulic plants to create artificial canals throughout the city. The canals, regulated by clocks and basins, were supposed to make it easier for boats to navigate inland. Leonardo also thought that the width of the streets ought to match the average height of the adjacent houses: a rule still followed in many contemporary cities across Italy, to allow access to sun and reduce the risk of damage from earthquakes."
+          },
+          {
+            "id": "p3-b8",
+            "type": "paragraph",
+            "text": "Although some of these features existed in Roman cities, before Leonardo's drawings there had never been a multi-level, compact modern city which was thoroughly technically conceived. Indeed, it wasn't until the 19th century that some of his ideas were applied. For example, the subdivision of the city by function – with services and infrastructures located in the lower levels and wide and well-ventilated boulevards and walkways above for residents – is an idea that can be found in Georges-Eugène Haussmann's renovation of Paris under Emperor Napoleon III between 1853 and 1870."
+          },
+          {
+            "id": "p3-b9",
+            "type": "paragraph",
+            "text": "Today, Leonardo's ideas are not simply valid, they actually suggest a way forward for urban planning. Many scholars think that the compact city, built upwards instead of outwards, integrated with nature (especially water systems), with efficient transport infrastructure, could help modern cities become more efficient and sustainable. This is yet another reason why Leonardo was aligned so closely with modern urban planning and centuries ahead of his time."
+          }
+        ],
+        "groups": [
+          {
+            "id": "p3-g1",
+            "type": "tfng",
+            "instructions": "Do the following statements agree with the information given in Reading Passage 3?\n\n- **TRUE** if the statement agrees with the information\n- **FALSE** if the statement contradicts the information\n- **NOT GIVEN** if there is no information on this",
+            "questions": [
+              {
+                "number": 27,
+                "statement": "People first referred to Leonardo da Vinci as a genius 500 years ago.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 28,
+                "statement": "The current climate crisis is predicted to cause more deaths than the plague.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 29,
+                "statement": "Some of the challenges we face today can be compared to those of earlier times.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 30,
+                "statement": "Leonardo da Vinci's 'ideal city' was constructed in the 15th century.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 31,
+                "statement": "Poor town planning is a major contributor to climate change.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 32,
+                "statement": "In Renaissance times, local people fought against the changes to Pienza and Ferrara.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 33,
+                "statement": "Leonardo da Vinci kept a neat, organised record of his designs.",
+                "answer": "FALSE"
+              }
+            ]
+          },
+          {
+            "id": "p3-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the summary below.\n\nChoose **ONE WORD ONLY** from the passage for each answer.",
+            "title": "Leonardo da Vinci's ideal city",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "A collection of Leonardo da Vinci's paperwork reveals his design of a new city beside the Ticino River. This was to provide better {{34}} for trade and a less polluted environment. Although Leonardo da Vinci's city shared many of the ideals of his time, some of his innovations were considered unconventional in their design. They included features that can be seen in some tower blocks today, such as {{35}} on the exterior of a building.",
+              "Leonardo da Vinci wasn't only an architect. His expertise in {{36}} was evident in his plans for artificial canals within his ideal city. He also believed that the height of houses should relate to the width of streets in case earthquakes occurred. The design of many cities in Italy today follows this {{37}}.",
+              "While some cities from {{38}} times have aspects that can also be found in Leonardo's designs, his ideas weren't put into practice until long after his death. {{39}} is one example of a city that was redesigned in the 19th century in the way that Leonardo had envisaged. His ideas are also relevant to today's world, where building {{40}} no longer seems to be the best approach."
+            ],
+            "answers": {
+              "34": ["transport"],
+              "35": ["staircases"],
+              "36": ["engineering"],
+              "37": ["rule"],
+              "38": ["Roman"],
+              "39": ["Paris"],
+              "40": ["outwards"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "title": "Part 1",
+        "audio": {
+          "src": "audio/part1.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l1-t1",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "So, I understand you're interested in restaurant work?"
+          },
+          {
+            "id": "l1-t2",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Yes. I've got a bit of experience and I can provide references."
+          },
+          {
+            "id": "l1-t3",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "That's good. I can check all that later. Now, Milo's Restaurants have some vacancies at the moment. They're a really good company to work for. Lots of benefits."
+          },
+          {
+            "id": "l1-t4",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Oh right."
+          },
+          {
+            "id": "l1-t5",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes. They've got a very good reputation for looking after staff. For example, all employees get training – even temporary staff."
+          },
+          {
+            "id": "l1-t6",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Oh really? That's quite unusual, isn't it?"
+          },
+          {
+            "id": "l1-t7",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Certainly is."
+          },
+          {
+            "id": "l1-t8",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "And do staff get free uniforms too?"
+          },
+          {
+            "id": "l1-t9",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Um ... you just need to wear a white T-shirt and black trousers, it says here. So I guess not ... But another benefit of working for a big company like this is that you can get a discount at any of their restaurants."
+          },
+          {
+            "id": "l1-t10",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Even at weekends?"
+          },
+          {
+            "id": "l1-t11",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "No, but you'll be working then anyway."
+          },
+          {
+            "id": "l1-t12",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Oh yes. I suppose so. Most of their restaurants are in the city centre, aren't they? So, easy to get to by bus?"
+          },
+          {
+            "id": "l1-t13",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes. That's right. But if you have to do a late shift and finish work after midnight, the company will pay for you to get a taxi home."
+          },
+          {
+            "id": "l1-t14",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "I probably won't need one. I think I'd use my bike."
+          },
+          {
+            "id": "l1-t15",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "OK. Now, they do have some quite specific requirements for the kind of person they're looking for. Milo's is a young, dynamic company and they're really keen on creating a strong team. It's really important that you can fit in and get on well with everyone."
+          },
+          {
+            "id": "l1-t16",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Yeah. I've got no problem with that. It sounds good, actually. The last place I worked for was quite demanding too. We had to make sure we gave a really high level of service."
+          },
+          {
+            "id": "l1-t17",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "That's good to hear because that will be equally important at Milo's. I know they want people who have an eye for detail."
+          },
+          {
+            "id": "l1-t18",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "That's fine. I'm very used to working in that kind of environment."
+          },
+          {
+            "id": "l1-t19",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Perfect. So the only other thing that's required is good communication skills, so you'll need to have a certificate in English."
+          },
+          {
+            "id": "l1-t20",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Sure."
+          },
+          {
+            "id": "l1-t21",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "OK. Let's have a look at the current job vacancies at Milo's. The first one is in Wivenhoe Street."
+          },
+          {
+            "id": "l1-t22",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Sorry, where?"
+          },
+          {
+            "id": "l1-t23",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Wivenhoe. W-I-V-E-N-H-O-E. It's quite central, just off Cork Street."
+          },
+          {
+            "id": "l1-t24",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Oh right."
+          },
+          {
+            "id": "l1-t25",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "They're looking for a breakfast supervisor."
+          },
+          {
+            "id": "l1-t26",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "That would be OK."
+          },
+          {
+            "id": "l1-t27",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "So you're probably familiar with the kind of responsibilities involved. Obviously checking that all the portions are correct, etc., and then things like checking all the procedures for cleaning the equipment are being followed."
+          },
+          {
+            "id": "l1-t28",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "OK. And what about the salary? In my last job I was getting £9.50 per hour. I was hoping to get a bit more than that."
+          },
+          {
+            "id": "l1-t29",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Well, to begin with, you'd be getting £9.75 but that goes up to £11.25 after three months."
+          },
+          {
+            "id": "l1-t30",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "That's not too bad. And I suppose it's a very early start?"
+          },
+          {
+            "id": "l1-t31",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Mmm. That's the only unattractive thing about this job. But then you have the afternoons and evenings free. So the restaurant starts serving breakfast from 7 a.m. And you'd have to be there at 5.30 to set everything up. But you'd be finished at 12.30."
+          },
+          {
+            "id": "l1-t32",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Mmm. Well, as you say, there are advantages to that."
+          },
+          {
+            "id": "l1-t33",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Now, you might also be interested in the job at the City Road branch. That's for a junior chef, so again a position of responsibility."
+          },
+          {
+            "id": "l1-t34",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "I might prefer that, actually."
+          },
+          {
+            "id": "l1-t35",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Right, well obviously this role would involve supporting the sous chef and other senior staff. And you'd be responsible for making sure there's enough stock each week – and sorting out all the deliveries."
+          },
+          {
+            "id": "l1-t36",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "I've never done that before, but I imagine it's fairly straightforward, once you get the hang of it."
+          },
+          {
+            "id": "l1-t37",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes, and you'd be working alongside more experienced staff to begin with, so I'm sure it wouldn't be a problem. The salary's slightly higher here. It's an annual salary of £23,000."
+          },
+          {
+            "id": "l1-t38",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Right."
+          },
+          {
+            "id": "l1-t39",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I know that if they like you, it's likely you'll be promoted quite quickly. So that's worth thinking about."
+          },
+          {
+            "id": "l1-t40",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Yes. It does sound interesting. What are the hours like?"
+          },
+          {
+            "id": "l1-t41",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "The usual, I think. There's a lot of evening and weekend work, but they're closed on Mondays. But you do get one Sunday off every four weeks. So would you like me to send off your ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l1-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nWrite **ONE WORD ONLY** for each answer.",
+            "title": "Working at Milo's Restaurants",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "**Benefits**",
+              "- {{1}} provided for all staff",
+              "- {{2}} during weekdays at all Milo's Restaurants",
+              "- {{3}} provided after midnight",
+              "**Person specification**",
+              "- must be prepared to work well in a team",
+              "- must care about maintaining a high standard of {{4}}",
+              "- must have a qualification in {{5}}"
+            ],
+            "answers": {
+              "1": ["training"],
+              "2": ["discount"],
+              "3": ["taxi"],
+              "4": ["service"],
+              "5": ["English"]
+            }
+          },
+          {
+            "id": "l1-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the table below.\n\nWrite **ONE WORD AND/OR A NUMBER** for each answer.",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": true
+            },
+            "layout": "table",
+            "table": [
+              ["Location", "Job title", "Responsibilities include", "Pay and conditions"],
+              ["{{6}} Street", "Breakfast supervisor", "Checking portions, etc. are correct\n\nMaking sure {{7}} is clean", "Starting salary £{{8}} per hour\n\nStart work at 5.30 a.m."],
+              ["City Road", "Junior chef", "Supporting senior chefs\n\nMaintaining stock and organising {{9}}", "Annual salary £23,000\n\nNo work on a {{10}} once a month"]
+            ],
+            "answers": {
+              "6": ["Wivenhoe"],
+              "7": ["equipment"],
+              "8": ["9.75"],
+              "9": ["deliveries"],
+              "10": ["Sunday"]
+            }
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "title": "Part 2",
+        "audio": {
+          "src": "audio/part2.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l2-t1",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "Hello everyone. It's good to see that so many members of the public have shown up for our presentation on the new housing development planned on the outskirts of Nunston. I'm Mark Reynolds and I'm Communications Manager at the development."
+          },
+          {
+            "id": "l2-t2",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "I'll start by giving you a brief overview of our plans for the development. So one thing I'm sure you'll want to know is why we've selected this particular site for a housing development. At present it's being used for farming, like much of the land around Nunston. But because of the new industrial centre in Nunston, there's a lot of demand for housing for employees in the region, as many employees are having to commute long distances at present. Of course, there's also the fact that we have an international airport just 20 minutes' drive away, but although that's certainly convenient, it wasn't one of our major criteria for choosing the site. We were more interested in the fact that there's an excellent hospital just 15 kilometres away, and a large secondary school even closer than that. One drawback to the site is that it's on quite a steep slope, but we've taken account of that in our planning so it shouldn't be a major problem."
+          },
+          {
+            "id": "l2-t3",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "We've had a lot of positive feedback about the plans. People like the wide variety of accommodation types and prices, and the fact that it's only a short drive to get out into the countryside from the development. We were particularly pleased that so many people liked the designs for the layout of the development, with the majority of people saying it generally made a good impression and blended in well with the natural features of the landscape, with provision made for protecting trees and wildlife on the site. Some people have mentioned that they'd like to see more facilities for cyclists, and we'll look at that, but the overall feedback has been that the design and facilities of the development make it seem a place where people of all ages can live together happily."
+          },
+          {
+            "id": "l2-t4",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "OK. So I'll put a map of the proposed development up on the screen. You'll see it's bounded on the south side by the main road, which then goes on to Nunston. Another boundary is formed by London Road, on the western side of the development. Inside the development there'll be about 400 houses and 3 apartment blocks."
+          },
+          {
+            "id": "l2-t5",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "There'll also be a school for children up to 11 years old. If you look at the South Entrance at the bottom of the map, there's a road from there that goes right up through the development. The school will be on that road, at the corner of the second turning to the left."
+          },
+          {
+            "id": "l2-t6",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "A large sports centre is planned with facilities for indoor and outdoor activities. This will be on the western side of the development, just below the road that branches off from London Road."
+          },
+          {
+            "id": "l2-t7",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "There'll be a clinic where residents can go if they have any health problems. Can you see the lake towards the top of the map? The clinic will be just below this, to the right of a street of houses."
+          },
+          {
+            "id": "l2-t8",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "There'll also be a community centre for people of all ages. On the northeast side of the development, there'll be a row of specially designed houses specifically for residents over 65, and the community centre will be adjoining this."
+          },
+          {
+            "id": "l2-t9",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "We haven't forgotten about shopping. There'll be a supermarket between the two entrances to the development. We're planning to leave the three large trees near London Road, and it'll be just to the south of these."
+          },
+          {
+            "id": "l2-t10",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "It's planned to have a playground for younger children. If you look at the road that goes up from the South Entrance, you'll see it curves round to the left at the top, and the playground will be in that curve, with nice views of the lake."
+          },
+          {
+            "id": "l2-t11",
+            "type": "paragraph",
+            "label": "Speaker",
+            "text": "OK, so now does anyone ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l2-g1",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [11, 12],
+            "prompt": "What are the **TWO** main reasons why this site has been chosen for the housing development?",
+            "options": [
+              { "key": "A", "text": "It has suitable geographical features." },
+              { "key": "B", "text": "There is easy access to local facilities." },
+              { "key": "C", "text": "It has good connections with the airport." },
+              { "key": "D", "text": "The land is of little agricultural value." },
+              { "key": "E", "text": "It will be convenient for workers." }
+            ],
+            "answer": ["B", "E"]
+          },
+          {
+            "id": "l2-g2",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [13, 14],
+            "prompt": "Which **TWO** aspects of the planned housing development have people given positive feedback about?",
+            "options": [
+              { "key": "A", "text": "the facilities for cyclists" },
+              { "key": "B", "text": "the impact on the environment" },
+              { "key": "C", "text": "the encouragement of good relations between residents" },
+              { "key": "D", "text": "the low cost of all the accommodation" },
+              { "key": "E", "text": "the rural location" }
+            ],
+            "answer": ["B", "C"]
+          },
+          {
+            "id": "l2-g3",
+            "type": "diagram-label",
+            "instructions": "Label the map below.\n\nWrite the correct letter, **A–I**, next to Questions 15–20.",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "image": {
+              "src": "images/housing-map.png",
+              "alt": "Map of the planned housing development showing lettered locations A to I and questions 15 to 20"
+            },
+            "labels": [
+              { "number": 15, "x": 40.5, "y": 73.0, "answer": ["G"] },
+              { "number": 16, "x": 40.5, "y": 77.6, "answer": ["C"] },
+              { "number": 17, "x": 40.5, "y": 82.3, "answer": ["D"] },
+              { "number": 18, "x": 40.5, "y": 86.9, "answer": ["B"] },
+              { "number": 19, "x": 40.5, "y": 91.5, "answer": ["H"] },
+              { "number": 20, "x": 40.5, "y": 96.2, "answer": ["A"] }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "title": "Part 3",
+        "audio": {
+          "src": "audio/part3.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l3-t1",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "So, Michelle, shall we make a start on our presentation? We haven't got that much time left."
+          },
+          {
+            "id": "l3-t2",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "No, Adam. But at least we've done all the background reading. I found it really interesting – I'd never even heard of the Laki eruption before this."
+          },
+          {
+            "id": "l3-t3",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Me neither. I suppose 1783 is a long time ago."
+          },
+          {
+            "id": "l3-t4",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "But it was a huge eruption and it had such devastating consequences."
+          },
+          {
+            "id": "l3-t5",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "I know. It was great there were so many primary sources to look at. It really gives you a sense of how catastrophic the volcano was. People were really trying to make sense of the science for the first time."
+          },
+          {
+            "id": "l3-t6",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "That's right. But what I found more significant was how it impacted directly and indirectly on political events, as well as having massive social and economic consequences."
+          },
+          {
+            "id": "l3-t7",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "I know. That should be the main focus of our presentation."
+          },
+          {
+            "id": "l3-t8",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "The observations made by people at the time were interesting, weren't they? I mean, they all gave a pretty consistent account of what happened, even if they didn't always use the same terminology."
+          },
+          {
+            "id": "l3-t9",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Yeah. I was surprised there were so many weather stations established by that time – so, you know, you can see how the weather changed, often by the hour."
+          },
+          {
+            "id": "l3-t10",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "Right. Writers at the time talked about the Laki haze to describe the volcanic fog that spread across Europe. They all realised that this wasn't the sort of fog they were used to – and of course this was in pre-industrial times – so they hadn't experienced sulphur-smelling fog before."
+          },
+          {
+            "id": "l3-t11",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "No, that's true."
+          },
+          {
+            "id": "l3-t12",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "Reports from the period blamed the haze for an increase in headaches, respiratory issues and asthma attacks. And they all describe how it covered the sun and made it look a strange red colour."
+          },
+          {
+            "id": "l3-t13",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Must have been very weird."
+          },
+          {
+            "id": "l3-t14",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "It's interesting that Benjamin Franklin wrote about the haze. Did you read that? He was the American ambassador in Paris at the time."
+          },
+          {
+            "id": "l3-t15",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Yeah. At first no one realised that the haze was caused by the volcanic eruption in Iceland."
+          },
+          {
+            "id": "l3-t16",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "It was Benjamin Franklin who realised that before anyone else."
+          },
+          {
+            "id": "l3-t17",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "He's often credited with that, apparently. But a French naturalist beat him to it – I can't remember his name. I'd have to look it up. Then other naturalists had the same idea – all independently of each other."
+          },
+          {
+            "id": "l3-t18",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "Oh right. We should talk about the immediate impact of the eruption, which was obviously enormous – especially in Iceland, where so many people died."
+          },
+          {
+            "id": "l3-t19",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Mmm. You'd expect that – and the fact that the volcanic ash drifted so swiftly – but not that the effects would go on for so long. Or that two years after the eruption, strange weather events were being reported as far away as North America and North Africa."
+          },
+          {
+            "id": "l3-t20",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "No. I found all that hard to believe too. It must have been terrible – and there was nothing anyone could do about it, even if they knew the ash cloud was coming in their direction."
+          },
+          {
+            "id": "l3-t21",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "We should run through some of the terrible consequences of the eruption experienced in different countries. There's quite a varied range."
+          },
+          {
+            "id": "l3-t22",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Starting with Iceland, where the impact on farming was devastating."
+          },
+          {
+            "id": "l3-t23",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "Mmm. One of the most dramatic things there was the effect on livestock as they grazed in the fields. They were poisoned because they ate vegetation that had been contaminated with fluorine as a result of the volcanic fallout."
+          },
+          {
+            "id": "l3-t24",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "That was horrible. In Egypt, the bizarre weather patterns led to a severe drought and as a result the Nile didn't flood, which meant the crops all failed."
+          },
+          {
+            "id": "l3-t25",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "It's so far from where the eruption happened and yet the famine there led to more people dying than any other country. It was worse than the plague."
+          },
+          {
+            "id": "l3-t26",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "OK. Then in the UK the mortality rate went up a lot – presumably from respiratory illnesses. According to one report it was about double the usual number and included an unusually high percentage of people under the age of 25."
+          },
+          {
+            "id": "l3-t27",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "Mmm. I think people will be surprised to hear that the weather in the USA was badly affected too. George Washington even makes a note in his diary that they were snowbound until March in Virginia. That was before he became president."
+          },
+          {
+            "id": "l3-t28",
+            "type": "paragraph",
+            "label": "Adam",
+            "text": "Yes, and there was ice floating down the Mississippi, which was unprecedented."
+          },
+          {
+            "id": "l3-t29",
+            "type": "paragraph",
+            "label": "Michelle",
+            "text": "Astonishing, really. Anyway, what do you think ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l3-g1",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B** or **C**.",
+            "questions": [
+              {
+                "number": 21,
+                "prompt": "Why do the students think the Laki eruption of 1783 is so important?",
+                "options": [
+                  { "key": "A", "text": "It was the most severe eruption in modern times." },
+                  { "key": "B", "text": "It led to the formal study of volcanoes." },
+                  { "key": "C", "text": "It had a profound effect on society." }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 22,
+                "prompt": "What surprised Adam about observations made at the time?",
+                "options": [
+                  { "key": "A", "text": "the number of places producing them" },
+                  { "key": "B", "text": "the contradictions in them" },
+                  { "key": "C", "text": "the lack of scientific data to support them" }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 23,
+                "prompt": "According to Michelle, what did the contemporary sources say about the Laki haze?",
+                "options": [
+                  { "key": "A", "text": "People thought it was similar to ordinary fog." },
+                  { "key": "B", "text": "It was associated with health issues." },
+                  { "key": "C", "text": "It completely blocked out the sun for weeks." }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 24,
+                "prompt": "Adam corrects Michelle when she claims that Benjamin Franklin",
+                "options": [
+                  { "key": "A", "text": "came to the wrong conclusion about the cause of the haze." },
+                  { "key": "B", "text": "was the first to identify the reason for the haze." },
+                  { "key": "C", "text": "supported the opinions of other observers about the haze." }
+                ],
+                "answer": "B"
+              }
+            ]
+          },
+          {
+            "id": "l3-g2",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [25, 26],
+            "prompt": "Which **TWO** issues following the Laki eruption surprised the students?",
+            "options": [
+              { "key": "A", "text": "how widespread the effects were" },
+              { "key": "B", "text": "how long-lasting the effects were" },
+              { "key": "C", "text": "the number of deaths it caused" },
+              { "key": "D", "text": "the speed at which the volcanic ash cloud spread" },
+              { "key": "E", "text": "how people ignored the warning signs" }
+            ],
+            "answer": ["A", "B"]
+          },
+          {
+            "id": "l3-g3",
+            "type": "matching",
+            "instructions": "What comment do the students make about the impact of the Laki eruption on the following countries?\n\nChoose **FOUR** answers from the box and write the correct letter, **A–F**, next to Questions 27–30.",
+            "optionsTitle": "Comments",
+            "allowReuse": false,
+            "options": [
+              { "key": "A", "text": "This country suffered the most severe loss of life." },
+              { "key": "B", "text": "The impact on agriculture was predictable." },
+              { "key": "C", "text": "There was a significant increase in deaths of young people." },
+              { "key": "D", "text": "Animals suffered from a sickness." },
+              { "key": "E", "text": "This country saw the highest rise in food prices in the world." },
+              { "key": "F", "text": "It caused a particularly harsh winter." }
+            ],
+            "questions": [
+              { "number": 27, "prompt": "Iceland", "answer": "D" },
+              { "number": 28, "prompt": "Egypt", "answer": "A" },
+              { "number": 29, "prompt": "UK", "answer": "C" },
+              { "number": 30, "prompt": "USA", "answer": "F" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "title": "Part 4",
+        "audio": {
+          "src": "audio/part4.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l4-t1",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Good morning. Now, we've been asked to choose an aspect of European clothing or fashion and to talk about its development over time."
+          },
+          {
+            "id": "l4-t2",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "I decided to focus on a rather small area of clothing and that's pockets. I chose pockets for two reasons, really. We all have them – in jeans, jackets, coats, for example – and even though we often carry bags or briefcases as well, nothing is quite as convenient as being able to pop your phone or credit card into your pocket. Yet, I suspect that, other than that, people don't really think about pockets too much and they're rather overlooked as a fashion item."
+          },
+          {
+            "id": "l4-t3",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "It's certainly very interesting to go back in time and see how pockets developed for men and women. In the 18th century, fashions were quite different from the way they are now, and pockets were too. If we think about male fashion first ... that was the time when suits became popular. Trousers were knee-length only and referred to as 'breeches', the waistcoats were short and the jackets were long, but all three garments were lined with material and pockets were sewn into this cloth by whichever tailor the customer used. The wearer could then carry small objects such as pencils or coins on their person and reach them through a gap in the lining. Coat pockets became increasingly decorative on the outside for men who wanted to look stylish, but they were often larger but plainer if the wearer was someone with a profession who needed to carry medical instruments – a doctor or physician, for example."
+          },
+          {
+            "id": "l4-t4",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "The development of women's pockets was a little different. For one thing, they weren't nearly as visible or as easy to reach as men's. In the 18th and 19th centuries, women carried numerous possessions on their person and some of these could be worth a lot of money. Women were more vulnerable to theft and wealthy women, in particular, worried constantly about pickpockets. So – what they did was to have a pair of pockets made that were tied together with string. The pockets were made of fabric, which might be recycled cloth if the wearer had little money or something more expensive, such as linen, sometimes featuring very delicate embroidery. Women tied the pockets around their waist so that they hung beneath their clothes. Remember, skirts were long then and there was plenty of room to hide a whole range of small possessions between the layers of petticoats that were commonly worn. They would have an opening in the folds of their skirts through which they could reach whatever they needed, like their perfume. Working women, of course, also needed to carry around items that they might use for whatever job or trade they were involved in, but their pairs of pockets still remained on the inside of their clothing, they just got bigger or longer – sometimes reaching down to their knees!"
+          },
+          {
+            "id": "l4-t5",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "So the tie-on pockets went well into the 19th century and only changed when fashion altered towards the end of that period. That's when dresses became tighter and less bulky, and the pairs of pockets became very noticeable – they stood out too much and detracted from the woman's image. Women who had been used to carrying around a range of personal possessions – and still wanted to – needed somewhere to carry these items about their person. That was when small bags, or pouches as they were known, came into fashion and, of course, they inevitably led on to the handbag of more modern times, particularly when fashion removed pockets altogether."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l4-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below.\n\nWrite **ONE WORD ONLY** for each answer.",
+            "title": "Pockets",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "**Reason for choice of subject**",
+              "- They are {{31}} but can be overlooked by consumers and designers.",
+              "**Pockets in men's clothes**",
+              "- Men started to wear {{32}} in the 18th century.",
+              "- A {{33}} sewed pockets into the lining of the garments.",
+              "- The wearer could use the pockets for small items.",
+              "- Bigger pockets might be made for men who belonged to a certain type of {{34}}.",
+              "**Pockets in women's clothes**",
+              "- Women's pockets were less {{35}} than men's.",
+              "- Women were very concerned about pickpockets.",
+              "- Pockets were produced in pairs using {{36}} to link them together.",
+              "- Pockets hung from the women's {{37}} under skirts and petticoats.",
+              "- Items such as {{38}} could be reached through a gap in the material.",
+              "- Pockets, of various sizes, stayed inside clothing for many decades.",
+              "- When dresses changed shape, hidden pockets had a negative effect on the {{39}} of women.",
+              "- Bags called 'pouches' became popular, before women carried a {{40}}."
+            ],
+            "answers": {
+              "31": ["convenient"],
+              "32": ["suits"],
+              "33": ["tailor"],
+              "34": ["profession"],
+              "35": ["visible"],
+              "36": ["string(s)"],
+              "37": ["waist(s)"],
+              "38": ["perfume"],
+              "39": ["image"],
+              "40": ["handbag"]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "w1",
+        "number": 1,
+        "title": "Writing Task 1",
+        "minWords": 150,
+        "prompt": [
+          {
+            "id": "w1p1",
+            "type": "paragraph",
+            "text": "You should spend about 20 minutes on this task."
+          },
+          {
+            "id": "w1p2",
+            "type": "paragraph",
+            "text": "The chart below shows the number of households in the US by their annual income in 2007, 2011 and 2015.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant."
+          },
+          {
+            "id": "w1p3",
+            "type": "image",
+            "src": "images/task1.png",
+            "alt": "Bar chart showing the number of US households in millions by annual income in 2007, 2011 and 2015"
+          },
+          {
+            "id": "w1p4",
+            "type": "paragraph",
+            "text": "Write at least 150 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w1s1",
+            "type": "heading",
+            "text": "Candidate response (Band 5.5)"
+          },
+          {
+            "id": "w1s2",
+            "type": "paragraph",
+            "text": "The graph illustrats the data of different levels of annual wage of families in the united states in 2007, 2011 and 2015."
+          },
+          {
+            "id": "w1s3",
+            "type": "paragraph",
+            "text": "As far as the number of families whose annual income was less than $25,000, it began with around >5 million in 2007, then increased to approximately 27 million in 2011, but decreased by 2 million 4 years later. Similarly, those of families that earned $25,000 to $49,999 were about 25 million in 2007, after that it rose to nearly 30 million in 2011. Finally it decreased to around 27 million in 2015."
+          },
+          {
+            "id": "w1s4",
+            "type": "paragraph",
+            "text": "By contrast, the groups of families which have high income, including $75,000 to $99,999 and $100,000 or more, experienced a drop in 2011, but their data went up in 2015."
+          },
+          {
+            "id": "w1s5",
+            "type": "paragraph",
+            "text": "Interesting things could be seen in the group of middle income, the data remain the same in 2007, 2011 and 2015."
+          },
+          {
+            "id": "w1s6",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w1s7",
+            "type": "paragraph",
+            "text": "This response does present most of the data within the bar chart and the key features required."
+          },
+          {
+            "id": "w1s8",
+            "type": "paragraph",
+            "text": "To improve the response, an overview of the information should be included, for example: Across the 8 years, households with incomes below $50,000 rose, then fell back slightly, households with incomes of over $75,000 fell slightly then increased and those with the mid-level incomes remained the same."
+          },
+          {
+            "id": "w1s9",
+            "type": "paragraph",
+            "text": "The information is arranged coherently, starting with the details for the lower-income households, then the higher, then the mid-section. There are some effective cohesive devices [As far as | Similarly | By contrast]."
+          },
+          {
+            "id": "w1s10",
+            "type": "paragraph",
+            "text": "The vocabulary is suitable for the task, but there is an error [>5 million / 25 million] which is not helpful when reporting the details."
+          },
+          {
+            "id": "w1s11",
+            "type": "paragraph",
+            "text": "There is a mix of simple and complex structures, with sentences that contain multiple clauses. There are some examples of missing capitalisation [united states / United States] with some errors [remain / remained]."
+          },
+          {
+            "id": "w1s12",
+            "type": "paragraph",
+            "text": "To improve the response, it is important to re-read to check for small errors with vocabulary and to include an overview or summary of the salient information."
+          }
+        ]
+      },
+      {
+        "id": "w2",
+        "number": 2,
+        "title": "Writing Task 2",
+        "minWords": 250,
+        "prompt": [
+          {
+            "id": "w2p1",
+            "type": "paragraph",
+            "text": "You should spend about 40 minutes on this task."
+          },
+          {
+            "id": "w2p2",
+            "type": "paragraph",
+            "text": "Write about the following topic:"
+          },
+          {
+            "id": "w2p3",
+            "type": "paragraph",
+            "text": "Some university students want to learn about other subjects in addition to their main subjects. Others believe it is more important to give all their time and attention to studying for a qualification.\n\nDiscuss both these views and give your own opinion."
+          },
+          {
+            "id": "w2p4",
+            "type": "paragraph",
+            "text": "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+          },
+          {
+            "id": "w2p5",
+            "type": "paragraph",
+            "text": "Write at least 250 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w2s1",
+            "type": "heading",
+            "text": "Model answer (Examiner)"
+          },
+          {
+            "id": "w2s2",
+            "type": "paragraph",
+            "text": "Students attend university to improve their prospects and find suitable employment after graduation. For this reason, some feel that they should focus all their energy on their main subjects to gain a relevant qualification. Others want a more well-rounded education, so they try to learn about additional subjects."
+          },
+          {
+            "id": "w2s3",
+            "type": "paragraph",
+            "text": "It is perfectly reasonable for students to enter university with a strong sense of curiosity and a desire to learn as much as possible. Unfortunately, we tend to put subjects into artificial boxes, suggesting that business, art and science are not connected. If students become too focused on a single area, it may stifle their initial curiosity, limiting their potential. They could also graduate with a very narrow skill set that doesn't translate well to the current job market, which often favours those who have taken a multidisciplinary approach to their studies."
+          },
+          {
+            "id": "w2s4",
+            "type": "paragraph",
+            "text": "Despite this, caution is certainly needed. The more we learn about a subject, the more complex it becomes. Gaining an in-depth, specialist knowledge of a subject requires a certain level of focus and dedication over a long period. If we try to learn about too many things at once, our knowledge may lack the depth required to obtain a qualification. If they are not careful, young people could begin to lose interest in their main subjects, which would be detrimental to their studies."
+          },
+          {
+            "id": "w2s5",
+            "type": "paragraph",
+            "text": "While learning about other subjects is not necessarily a bad thing, I believe university students should ensure that their main subjects remain the priority so that they do not lose sight of their objective: gaining a qualification. Then they can calculate how much time, energy and headspace they have left for learning about other topics."
+          },
+          {
+            "id": "w2s6",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w2s7",
+            "type": "paragraph",
+            "text": "This response addresses both parts of the task and presents a clear opinion at the end. The second paragraph explains how the current university system is set up to [put subjects into artificial boxes] and how this narrow focus can disadvantage students. The third paragraph presents the benefits of [Gaining an in-depth, specialist knowledge] and the dangers of trying to include too much. Both sides of the question are addressed in well-developed paragraphs."
+          },
+          {
+            "id": "w2s8",
+            "type": "paragraph",
+            "text": "To improve the response, it would be helpful to set out the opinion at the start, for added continuity of the position."
+          },
+          {
+            "id": "w2s9",
+            "type": "paragraph",
+            "text": "Vocabulary is natural and sophisticated [stifle their initial curiosity | Gaining an in-depth, specialist knowledge | detrimental to their studies] without errors."
+          },
+          {
+            "id": "w2s10",
+            "type": "paragraph",
+            "text": "Grammatical structures are wide-ranging, with a range of tenses and conditional [if] and modal [may | could | would | can] structures embedded in complex, flexible sentences."
+          },
+          {
+            "id": "w2s11",
+            "type": "paragraph",
+            "text": "This is a high-level response which fully addresses the task."
+          }
+        ]
+      }
+    ]
+  }
+}
