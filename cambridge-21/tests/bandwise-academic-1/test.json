@@ -1,0 +1,1861 @@
+{
+  "formatVersion": 1,
+  "id": "bandwise-academic-1",
+  "title": "Bandwise Academic 1",
+  "kind": "academic",
+  "reading": {
+    "passages": [
+      {
+        "id": "p1",
+        "title": "The Davies Sisters",
+        "blocks": [
+          {
+            "id": "p1-h1",
+            "type": "heading",
+            "text": "Between 1908 and 1924, Gwendoline and Margaret Davies amassed one of the largest collections of late-nineteenth and early-twentieth-century French paintings in Britain"
+          },
+          {
+            "id": "p1-b1",
+            "type": "paragraph",
+            "text": "Gwendoline (1882–1951) and Margaret (1884–1963) Davies were the granddaughters of David Davies, a Welshman who amassed a fortune in the shipping and mining industries. In 1907, when Gwendoline came into her inheritance (Margaret would follow in 1909), the sisters were said to be the wealthiest unmarried women in Britain. Their religious upbringing in rural Wales gave them a deep sense of social responsibility and they chose to use their inheritance for cultural and philanthropic* purposes."
+          },
+          {
+            "id": "p1-b2",
+            "type": "paragraph",
+            "text": "While there was no real family history of art collecting, the sisters' education was rigorously geared toward such pursuits. Their London school focused on cultural rather than academic study, and they travelled extensively with their governess, Jane Blaker, visiting art galleries and making extensive notes on the collections there."
+          },
+          {
+            "id": "p1-b3",
+            "type": "paragraph",
+            "text": "The sisters began to make regular art purchases from 1908, which roughly coincided with the dates of their inheritance. They took advice from various people, including the art dealer Hugh Blaker (the brother of Jane Blaker) and David Croal Thompson, who was also an art dealer. While it was long assumed that these men were largely responsible for the nature of the sisters' collection, it has recently been accepted that Gwendoline and Margaret retained a far more active role in the process."
+          },
+          {
+            "id": "p1-b4",
+            "type": "paragraph",
+            "text": "The sisters' journals reveal their preference for Old Master** paintings. Yet they initially made very few attempts to secure any such works. While the sisters were wealthy in relative terms, their income was nothing compared to the fortunes of American art collectors of this period, such as J. Pierpont Morgan. Quite simply, high quality Old Master works were, if not beyond their means, then beyond what they were willing to pay for them. Instead, their early purchases were of the fashionable, safe variety, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot."
+          },
+          {
+            "id": "p1-b5",
+            "type": "paragraph",
+            "text": "However, it was only a few years before their collecting took a new direction and they turned to the work of the French Impressionists***. We know that Hugh Blaker, as a champion of contemporary French art had a hand in the decision, and we know also that they would have seen examples on their various trips to Paris. Whatever the precise reason for this change, their first purchases of Impressionist art, made in October 1912, were scenes of Venice by the French artist Claude Monet. Over the next 12 years, the sisters amassed the bulk of their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne."
+          },
+          {
+            "id": "p1-b6",
+            "type": "paragraph",
+            "text": "The First World War (1914–1918) played a part in the development of the sisters' collection. Their initial response to the war effort was to finance the safe passage of artists from occupied Belgium to Wales, as a humanitarian act, but also with the hope of establishing a vibrant artists' community in the area. Later in the conflict, both sisters decided to volunteer at a canteen for troops at Troyes, in northern France; Gwendoline in 1916, followed by Margaret in 1917."
+          },
+          {
+            "id": "p1-b7",
+            "type": "paragraph",
+            "text": "It was tedious and distressing work, which would have a permanent effect on Gwendoline's health. Yet on one of numerous trips to nearby Paris, she visited the Bernheim-Jeune Gallery. Here she acquired two works by Cézanne – Provençal Landscape and The François Zola Dam. The paintings were shipped directly to Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain."
+          },
+          {
+            "id": "p1-b8",
+            "type": "paragraph",
+            "text": "Commentators have often described the sisters as unlikely pioneer collectors. Much is made of their isolation in rural Wales and the fact that they didn't make friends with artists or gallery owners. Yet they didn't feel obliged to follow fashionable tastes and were free to pursue their own preferences. Although they relied on a trusted circle of advisers, they made frequent trips to London and Paris, and also regularly had paintings sent to their home for consideration."
+          },
+          {
+            "id": "p1-b9",
+            "type": "paragraph",
+            "text": "By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when faced with the poverty and social upheaval created by the First World War. Her philanthropic pursuits then became focused almost exclusively on social causes and the development of the sisters' home at Gregynog Hall into a conference center and venue for the Gregynog Festival of Music and Poetry. Gwendoline made her final art purchase in March 1926. Margaret also stopped collecting around this time, but started again in the 1930s acquiring, on a relatively small scale, work by contemporary British artists."
+          },
+          {
+            "id": "p1-b10",
+            "type": "paragraph",
+            "text": "The sisters collected French Impressionist paintings at a time when such art was routinely ignored by individuals and institutions alike. The Gwendoline and Margaret Davies collection, donated in 1951 and 1963 respectively to the National Museum Wales, contains major examples of work by leading French Impressionists. In collecting paintings that they loved, the sisters created a lasting and meaningful cultural legacy for the people of Wales and beyond."
+          },
+          {
+            "id": "p1-fn1",
+            "type": "paragraph",
+            "text": "* philanthropic: seeking to promote the welfare of others, often by charitable funding"
+          },
+          {
+            "id": "p1-fn2",
+            "type": "paragraph",
+            "text": "** Old Master: a highly respected artist of great skill who worked in Europe before about 1800"
+          },
+          {
+            "id": "p1-fn3",
+            "type": "paragraph",
+            "text": "*** Impressionist: an artist with a style of painting that developed in France in the late 1800s by Renoir, including his well-known painting La Parisienne"
+          }
+        ],
+        "groups": [
+          {
+            "id": "p1-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below. Choose **ONE WORD ONLY** from the passage for each answer.",
+            "title": "Gwendoline and Margaret Davies",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "**Family and early life**",
+              "- their grandfather's wealth came from {{1}} and transportation businesses",
+              "- their upbringing gave them a sense of social responsibility",
+              "- their {{2}} was designed to give them an interest in activities such as collecting art",
+              "- their governess took them on trips to art galleries",
+              "- they took lengthy {{3}} about the things they saw in art galleries",
+              "**The sisters as art collectors**",
+              "- their {{4}} showed they liked Old Master paintings, but they were expensive to buy",
+              "- their early purchases were safe, popular paintings",
+              "- the first Impressionist paintings they bought showed places in {{5}}",
+              "**Impact of First World War**",
+              "- they helped bring artists from Belgium to Wales",
+              "- they worked in a {{6}} for soldiers in France",
+              "**Opinions about the sisters as art collectors**",
+              "- were not considered typical collectors – they lived in isolation in the countryside and did not have any {{7}} who were artists"
+            ],
+            "answers": {
+              "1": [
+                "mining"
+              ],
+              "2": [
+                "education"
+              ],
+              "3": [
+                "notes"
+              ],
+              "4": [
+                "journals"
+              ],
+              "5": [
+                "Venice"
+              ],
+              "6": [
+                "canteen"
+              ],
+              "7": [
+                "friends"
+              ]
+            }
+          },
+          {
+            "id": "p1-g2",
+            "type": "tfng",
+            "instructions": "Do the following statements agree with the information given in Reading Passage 1?\n\n**TRUE** if the statement agrees with the information\n**FALSE** if the statement contradicts the information\n**NOT GIVEN** if there is no information on this",
+            "questions": [
+              {
+                "number": 8,
+                "statement": "The Davies sisters' childhood influenced the way they decided to use their wealth.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 9,
+                "statement": "The Jean-Baptiste-Camille Corot paintings in the Davies sisters' collection were purchased from a gallery in France.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 10,
+                "statement": "Hugh Blaker opposed the Davies sisters' decision to buy art by French Impressionists.",
+                "answer": "FALSE"
+              },
+              {
+                "number": 11,
+                "statement": "The exhibition of Cézanne paintings at the Bath gallery was very popular with the public.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 12,
+                "statement": "The impact of the First World War encouraged Gwendoline to reconsider her interest in collecting art.",
+                "answer": "TRUE"
+              },
+              {
+                "number": 13,
+                "statement": "The Davies sisters bought French Impressionist art during a period when very few people were doing so.",
+                "answer": "TRUE"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Why we need silence",
+        "blocks": [
+          {
+            "id": "p2-a",
+            "type": "paragraph",
+            "label": "A",
+            "text": "Humans are finely attuned to noise, and for good reason. From an evolutionary perspective, sounds give us vital information, helping us navigate the world and avoid danger. To help ensure loud or unexpected noises get the attention they deserve, our internal chemistry alters in response to them. Our blood pressure goes up, muscles tense and glands release hormones that prepare us for fight or flight. In the short term, this is a good thing. When we are exposed to too much noise over the long term, however, those responses can lead to a multitude of health issues, from sleep disturbance to even cardiovascular disease."
+          },
+          {
+            "id": "p2-b",
+            "type": "paragraph",
+            "label": "B",
+            "text": "The World Health Organization has recently designated excessive noise as an 'underestimated threat' to public health, and has said that people living in cities such as Mumbai, Tokyo and Buenos Aires are being exposed to far more than the recommended 40 decibels of noise at night. A report from the European Environment Agency concluded that noise was an ongoing and widespread issue in Europe, with at least 1 in 5 people consistently exposed to levels considered harmful to health. 'There are no \"earlids\" that can protect your brain from noise,' says Nick Antonio, an acoustic consultant who has contributed to the British and international standards for noise."
+          },
+          {
+            "id": "p2-c",
+            "type": "paragraph",
+            "label": "C",
+            "text": "The good news is that several cities have been working to turn the volume down. One of the first to do so was London. 'By providing recommendations for quieter buses, reducing noise from roads and also controlling noise from aircraft, they were able to make the city quieter,' says Antonio. Other cities have introduced noise-reducing road coatings, for instance, alongside greenery that muffles sound. Some solutions are more specific: Washington DC's ban on petrol-powered leaf blowers came into effect recently, while in New York City, legislation has been approved to fine people who modify their vehicles to make them noisier. 'People are seeing the benefits of these more quiet environments in their cities,' Antonio says. 'I expect we will see much more of this in the future.'"
+          },
+          {
+            "id": "p2-d",
+            "type": "paragraph",
+            "label": "D",
+            "text": "Researchers are also seeking to understand what aspects of silent experiences are most beneficial to our health. One of the best-researched is the flotation tank: a lightproof, soundproof tank of salt water in which a person floats as a form of deep relaxation. While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects, these effects are benign and do not detract from the benefits of the experience, says Justin Feinstein, a clinical neuropsychologist. 'When you don't have external sensory stimuli coming in, the brain tries to fill the void to make sense of this dark and silent world,' he explains. 'In these tanks, some people can even hear the sound of their eyes blinking,' says Feinstein. 'But it is the ability to focus on the breath that helps people reach a relaxed or meditative state.'"
+          },
+          {
+            "id": "p2-e1",
+            "type": "paragraph",
+            "label": "E",
+            "text": "To further explore flotation tanks as a therapeutic tool, Feinstein and his colleagues recruited 50 people with a variety of conditions related to stress and had them answer a questionnaire prior to and following a flotation session. Participants reported decreases in muscle tension, pain and symptoms of their conditions after a single, 1-hour float, alongside an increase in feelings of relaxation and overall wellbeing."
+          },
+          {
+            "id": "p2-e2",
+            "type": "paragraph",
+            "text": "Less is known about what effects sensory deprivation can have on the brain. To investigate, Feinstein's team had 48 people participate in either three 90-minute float sessions or three 90-minute periods of relaxing on a chair which reclined. Participants had their brains scanned using functional magnetic resonance imaging at the beginning and end of the trial. Float sessions uniquely decreased activity in the default mode network (DMN), a collection of brain regions commonly linked with depression. Feinstein says it is an exciting finding, because flotation tanks seem to offer a way of 'resetting' our nervous system to prevent it from getting out of balance."
+          },
+          {
+            "id": "p2-f1",
+            "type": "paragraph",
+            "label": "F",
+            "text": "Neurobiologist Tal Dotan Ben-Soussan is also an advocate of silence as a therapy. 'When we find ways to be quiet, we are not only quiet in our environment, but quiet in our inner selves,' she explains. 'This allows us to be more aware of what is happening around us and what the situation may require from us so we can provide [a more] adequate response.'"
+          },
+          {
+            "id": "p2-f2",
+            "type": "paragraph",
+            "text": "Not everyone will benefit from silence to the same extent, but Ben-Soussan says one characteristic is key: the person must need to want to engage in the experience. 'We see from animal models and human studies that volition and intentionality is important,' she says. 'When people do not want silence, it can be very distressing.'"
+          },
+          {
+            "id": "p2-g",
+            "type": "paragraph",
+            "label": "G",
+            "text": "Eric Pfeifer, a psychotherapy researcher, also concedes that some people may not benefit from silence, particularly those who are in a heightened state of stress. 'People in these states may not be able to relax or calm down in a silent condition,' he says. Professional guidance can be useful, he adds, allowing people to approach silence slowly so that they can gradually enjoy the benefits. And Pfeifer is convinced that silence is more attainable in everyday life than people think. First, complete silence isn't necessary. In a recent study, he found that participants reported more relaxation and less boredom when they sat quietly in an outdoor garden compared with a completely silent room. Second, Pfeifer believes we don't need a lot of silence to gain benefits. 'You don't need to spend hours in silence,' he says. 'It is likely better to have more frequency of silence for a few minutes at a time than a longer period of silence only once a week. Just finding those places in your daily life where you can find some silence ... can make a big difference.'"
+          }
+        ],
+        "groups": [
+          {
+            "id": "p2-g1",
+            "type": "matching",
+            "instructions": "Reading Passage 2 has seven sections, **A–G**. Which section contains the following information?",
+            "optionsTitle": "Sections",
+            "allowReuse": false,
+            "options": [
+              {
+                "key": "A",
+                "text": "Section A"
+              },
+              {
+                "key": "B",
+                "text": "Section B"
+              },
+              {
+                "key": "C",
+                "text": "Section C"
+              },
+              {
+                "key": "D",
+                "text": "Section D"
+              },
+              {
+                "key": "E",
+                "text": "Section E"
+              },
+              {
+                "key": "F",
+                "text": "Section F"
+              },
+              {
+                "key": "G",
+                "text": "Section G"
+              }
+            ],
+            "questions": [
+              {
+                "number": 14,
+                "prompt": "examples of strategies to decrease the noise that the public are exposed to",
+                "answer": "C"
+              },
+              {
+                "number": 15,
+                "prompt": "data indicating the extent of the problem of excessive noise",
+                "answer": "B"
+              },
+              {
+                "number": 16,
+                "prompt": "a description of physiological changes in our bodies when we hear sudden noises",
+                "answer": "A"
+              },
+              {
+                "number": 17,
+                "prompt": "evidence that a relatively quiet environment can be more beneficial than a totally silent one",
+                "answer": "G"
+              }
+            ]
+          },
+          {
+            "id": "p2-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the summary below. Choose **ONE WORD ONLY** from the passage for each answer.",
+            "title": "Flotation Tanks",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "According to Justin Feinstein, flotation tanks allow people to concentrate on their own {{18}}, which helps them relax and enables them to meditate.",
+              "Feinstein and his colleagues conducted an experiment in which 50 people, who were all suffering from stress and related issues, were given a {{19}} to complete before and after using a flotation tank. Participants reported a reduction in their symptoms after an hour in the tank, together with signs of relaxation and improved general {{20}}.",
+              "In another experiment, the researchers had 48 people spend periods of 90 minutes either lying back in a chair or floating in a tank. Brain scans then revealed that those people who had been in a tank had decreased activity in parts of the brain associated with {{21}}."
+            ],
+            "answers": {
+              "18": [
+                "breath"
+              ],
+              "19": [
+                "questionnaire"
+              ],
+              "20": [
+                "wellbeing"
+              ],
+              "21": [
+                "depression"
+              ]
+            }
+          },
+          {
+            "id": "p2-g3",
+            "type": "matching",
+            "instructions": "Look at the following statements (Questions 22–26) and the list of people below. Match each statement with the correct person, **A**, **B**, **C** or **D**.\n\n**NB** You may use any letter more than once.",
+            "optionsTitle": "List of People",
+            "allowReuse": true,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nick Antonio"
+              },
+              {
+                "key": "B",
+                "text": "Justin Feinstein"
+              },
+              {
+                "key": "C",
+                "text": "Tal Dotan Ben-Soussan"
+              },
+              {
+                "key": "D",
+                "text": "Eric Pfeifer"
+              }
+            ],
+            "questions": [
+              {
+                "number": 22,
+                "prompt": "It is unpleasant and upsetting for people to be placed in a silent environment against their will.",
+                "answer": "C"
+              },
+              {
+                "number": 23,
+                "prompt": "The trend towards creating quieter urban locations is likely to increase in the coming years.",
+                "answer": "A"
+              },
+              {
+                "number": 24,
+                "prompt": "When our body's senses are completely deprived of input, our minds compensate for this by creating the illusion of images and sounds.",
+                "answer": "B"
+              },
+              {
+                "number": 25,
+                "prompt": "Even a short amount of silent time can have a positive impact.",
+                "answer": "D"
+              },
+              {
+                "number": 26,
+                "prompt": "External and internal quietness makes us more conscious of events occurring in our surroundings and helps us react appropriately to these events.",
+                "answer": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Book review: The World of Sugar by Ulbe Bosma",
+        "blocks": [
+          {
+            "id": "p3-b1",
+            "type": "paragraph",
+            "text": "Ulbe Bosma's The World of Sugar is a genuinely global history. Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century. But this is a history not just of cane sugar but also of beet sugar, an equally important form of traded sugar over the last hundred years. Beet sugar is grown mainly in Europe and the United States. It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar."
+          },
+          {
+            "id": "p3-b2",
+            "type": "paragraph",
+            "text": "Bosma's discussion of the sugar market in Britain gives a sense of the book's range. The sweet-toothed British first bought cane sugar from their own slavery-dependent colonial plantations. Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which retained the practice, such as Cuba and Brazil. Towards the end of the 19th century, the British started to import beet sugar from continental Europe. Only in the 20th century was there a move to develop a national beet sugar industry."
+          },
+          {
+            "id": "p3-b3",
+            "type": "paragraph",
+            "text": "The book provides a global labour history, investigating the wide range of labour regimes associated with growing sugar. Contrary to popular belief, cane sugar production was never just restricted to large, dedicated plantations owned by rich men. For example, in Java, a huge exporter of sugar in the early 20th century, sugar cane was grown together with rice in an extraordinarily labour-intensive way by small farmers."
+          },
+          {
+            "id": "p3-b4",
+            "type": "paragraph",
+            "text": "The World of Sugar is also a story of similarity and continuity in sugar cultivation. For example, imported labour has been used for much large-scale production. German beet fields employed Polish workers; Mexicans and many others, including Sicilians, were vital to US sugar production. Cane cutting, Bosma shows, remains a poorly paid and brutal business to this day in many places in the world. But as well as this, the book is about the continuity of the use of traditional methods on small farms. In the mid 20th-century, this type of sugar production dominated in South Asia and Latin America."
+          },
+          {
+            "id": "p3-b5",
+            "type": "paragraph",
+            "text": "This is also a history of capitalists and sugar dynasties, as well as corporations that in some cases have remained influential over very long periods. Great firms and great interests have had profound influence on the policies of states. In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by trade barriers and subsidies. In the battle for control of the industry, it was inevitably the poor countries which came off worse. All this is explored by Bosma with wonderful subtlety and control."
+          },
+          {
+            "id": "p3-b6",
+            "type": "paragraph",
+            "text": "But sugar production was never just a matter of agriculture. It also involved the extraction, close to the place of harvest, of sucrose from the sugar plant, a process which required machinery powered by humans, animals, wind or steam. Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the separation of sugar from other materials in a process known as refinement. From very early on, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large. The growth of the industry entailed a very rapid diffusion of ideas and techniques from one country to another. Cuba, for example, developed an extraordinarily dense system of railways to transport workers and cane, as well as steam-powered sugar factories. Particular varieties of cane sugar and beet sugar spread very rapidly across the world, in accordance with local needs and demands."
+          },
+          {
+            "id": "p3-b7",
+            "type": "paragraph",
+            "text": "Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical. Over the same time, there has been a massive increase in consumption. Once regarded as a luxury, sugar came to be promoted as a valuable source of energy. But as the consumption of sugar has increased, so has the harm it does, whether to people's teeth or weight. In the face of appalling obstruction from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about. The sugar industry has a history of attacking its critics and, when it comes to obesity, of trying to blame fats, and lack of exercise and self-control. And the recent past has seen worrying new developments in mass sweetening. High-fructose corn syrup made from maize using an enzymatic process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce. It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a leading cause of obesity."
+          },
+          {
+            "id": "p3-b8",
+            "type": "paragraph",
+            "text": "This is a wonderfully rich book, a model of global history, the history of production and the history of capitalism. Bosma avoids outbursts of emotion, celebratory or critical, even if they might have made his analysis of the multiple tragedies involving sugar all the more powerful. He shows that we could always have done without sugar and that today we have many alternative sources of sweetness. Yet many of the poorest people in the world still depend on it to make a living."
+          }
+        ],
+        "groups": [
+          {
+            "id": "p3-g1",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B**, **C** or **D**.",
+            "questions": [
+              {
+                "number": 27,
+                "prompt": "What does the reviewer suggest about the cultivation and trading of sugar in the first paragraph?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "Sugar has played a major role in international relations."
+                  },
+                  {
+                    "key": "B",
+                    "text": "Beet sugar has been made more internationally competitive."
+                  },
+                  {
+                    "key": "C",
+                    "text": "Cane sugar is thought to be of superior quality to beet sugar."
+                  },
+                  {
+                    "key": "D",
+                    "text": "New locations for cultivating sugar have increased production."
+                  }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 28,
+                "prompt": "In the second paragraph, when discussing the sugar market in Britain, the reviewer stresses",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "how the sources used changed over time."
+                  },
+                  {
+                    "key": "B",
+                    "text": "how developments in agriculture affected trade."
+                  },
+                  {
+                    "key": "C",
+                    "text": "the increased demand for sugar over the years."
+                  },
+                  {
+                    "key": "D",
+                    "text": "the growing support for ethical methods of cultivation."
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 29,
+                "prompt": "What is the reviewer doing in the third paragraph?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "describing an efficient approach to sugar cultivation"
+                  },
+                  {
+                    "key": "B",
+                    "text": "explaining why the use of sugar plantations declined"
+                  },
+                  {
+                    "key": "C",
+                    "text": "addressing a misconception about the growing of sugar cane"
+                  },
+                  {
+                    "key": "D",
+                    "text": "evaluating different approaches to the cultivation of sugar cane"
+                  }
+                ],
+                "answer": "C"
+              },
+              {
+                "number": 30,
+                "prompt": "In the final paragraph, what does the reviewer suggest is the overall message of Bosma's book?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "Sugar is a harmful and unnecessary product."
+                  },
+                  {
+                    "key": "B",
+                    "text": "Economic pressure is needed to control sugar production."
+                  },
+                  {
+                    "key": "C",
+                    "text": "Conditions for workers in sugar production should be improved."
+                  },
+                  {
+                    "key": "D",
+                    "text": "Intensive marketing of sugar has had disastrous consequences."
+                  }
+                ],
+                "answer": "A"
+              }
+            ]
+          },
+          {
+            "id": "p3-g2",
+            "type": "word-bank",
+            "instructions": "Complete the summary using the list of words, **A–I**, below.",
+            "title": "Sugar cultivation and production",
+            "options": [
+              {
+                "key": "A",
+                "text": "national governments"
+              },
+              {
+                "key": "B",
+                "text": "agricultural developments"
+              },
+              {
+                "key": "C",
+                "text": "less wealthy nations"
+              },
+              {
+                "key": "D",
+                "text": "untrained workers"
+              },
+              {
+                "key": "E",
+                "text": "small-scale cultivation"
+              },
+              {
+                "key": "F",
+                "text": "outdated methods"
+              },
+              {
+                "key": "G",
+                "text": "financial controls"
+              },
+              {
+                "key": "H",
+                "text": "migrant workers"
+              },
+              {
+                "key": "I",
+                "text": "powerful individuals and businesses"
+              }
+            ],
+            "lines": [
+              "The book *The World of Sugar* points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on {{31}}. However, in other parts of the world such as South Asia and Latin America, {{32}} continued.",
+              "Sugar production has also involved {{33}} who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on {{34}}.",
+              "To support the interests of sugar producers, {{35}} were established. As a result of this, {{36}} were penalised."
+            ],
+            "answers": {
+              "31": "H",
+              "32": "E",
+              "33": "I",
+              "34": "A",
+              "35": "G",
+              "36": "C"
+            }
+          },
+          {
+            "id": "p3-g3",
+            "type": "ynng",
+            "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3?\n\n**YES** if the statement agrees with the views of the writer\n**NO** if the statement contradicts the views of the writer\n**NOT GIVEN** if it is impossible to say what the writer thinks about this",
+            "questions": [
+              {
+                "number": 37,
+                "statement": "Sugar has now become available in large quantities due to a range of agricultural developments.",
+                "answer": "YES"
+              },
+              {
+                "number": 38,
+                "statement": "Advertisers initially marketed sugar as a luxury product.",
+                "answer": "NOT GIVEN"
+              },
+              {
+                "number": 39,
+                "statement": "The invention of high-fructose corn syrup was a positive development.",
+                "answer": "NO"
+              },
+              {
+                "number": 40,
+                "statement": "High-fructose corn syrup is an ingredient in many processed foods.",
+                "answer": "YES"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "parts": [
+      {
+        "id": "l1",
+        "title": "Part 1",
+        "audio": {
+          "src": "audio/part1.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l1-t1",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Hello, Oyster Bay Sailing Club. How can I help you?"
+          },
+          {
+            "id": "l1-t2",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Oh hi. I'd like to find out about sailing courses for beginners."
+          },
+          {
+            "id": "l1-t3",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "No problem. Is it for yourself?"
+          },
+          {
+            "id": "l1-t4",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Yes. I had a look online but I'm not sure which course would be best."
+          },
+          {
+            "id": "l1-t5",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "OK. Well you might be interested in our Taster Days?"
+          },
+          {
+            "id": "l1-t6",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Possibly."
+          },
+          {
+            "id": "l1-t7",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "So these are for people who've never sailed before – it's basically an introduction to sailing to find out whether you enjoy it and want to carry on with it."
+          },
+          {
+            "id": "l1-t8",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "And how much is that?"
+          },
+          {
+            "id": "l1-t9",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "It's £120 for the day – but it's reduced to £110 each if there are two of you."
+          },
+          {
+            "id": "l1-t10",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "No, it would just be me."
+          },
+          {
+            "id": "l1-t11",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Oh that's fine. You'd be in a small group, usually about eight people but no more than ten – and everyone's always very friendly."
+          },
+          {
+            "id": "l1-t12",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Uh huh. And are there any other suitable courses?"
+          },
+          {
+            "id": "l1-t13",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "The other option is the Level 1 course. These are two-day weekend courses and we run those all year round."
+          },
+          {
+            "id": "l1-t14",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "OK. And what do you learn on that course?"
+          },
+          {
+            "id": "l1-t15",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "This is a mix of theory and practical skills. So you learn about things like the weather, which is obviously really important and also the tides, as well as learning basic sailing skills. You go out into the harbour in special training dinghies for beginners, two people in each dinghy and an instructor. He or she will make sure you understand everything you need to know about safety."
+          },
+          {
+            "id": "l1-t16",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "It sounds like hard work!"
+          },
+          {
+            "id": "l1-t17",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes, but you'll have a lot of fun too."
+          },
+          {
+            "id": "l1-t18",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "And the cost of that one is...?"
+          },
+          {
+            "id": "l1-t19",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "£200. But it's a bit cheaper if you decide to join the club. There's a discount for members."
+          },
+          {
+            "id": "l1-t20",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Well, I'm not sure about that yet."
+          },
+          {
+            "id": "l1-t21",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "You've got plenty of time to decide."
+          },
+          {
+            "id": "l1-t22",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "And does the cost include everything?"
+          },
+          {
+            "id": "l1-t23",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes, everything's included and you also get a really good dictionary explaining all the sailing terminology. A lot of people struggle with this at first. It's got lots of pictures, so I'm sure you'd find it really helpful. And on completion of the course you get a certificate. Then you're ready to move on to the Level 2 course."
+          },
+          {
+            "id": "l1-t24",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Sounds good."
+          },
+          {
+            "id": "l1-t25",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I think that's all the info you need for now. Just a couple of general things. For example, it's really important that you know how to swim."
+          },
+          {
+            "id": "l1-t26",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Yes, I'm pretty confident in the water."
+          },
+          {
+            "id": "l1-t27",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Great. The other thing I should tell you is that we provide wetsuits and life jackets but you need to bring swimming trunks and some old trainers."
+          },
+          {
+            "id": "l1-t28",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "And a towel?"
+          },
+          {
+            "id": "l1-t29",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes definitely. And you might want to bring your own toiletries, things like shampoo."
+          },
+          {
+            "id": "l1-t30",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "OK. What about food and drink? Do I need to bring that or is there a café at the club?"
+          },
+          {
+            "id": "l1-t31",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes, you can get sandwiches, cakes and snacks there. The food's pretty reasonable."
+          },
+          {
+            "id": "l1-t32",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "OK good. Well I think I'm interested in the Level 1 course. But I know absolutely nothing about sailing so is there anything I can do to prepare myself a bit?"
+          },
+          {
+            "id": "l1-t33",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I recommend you watch some videos we use for training. They're available online. I can send you the link. They'll give you an idea of what to expect."
+          },
+          {
+            "id": "l1-t34",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Perfect, thanks. That would be very helpful. Oh and just one other thing – I'll be cycling to the club and will need somewhere to put valuables. I'm just wondering if there are lockers for people to use?"
+          },
+          {
+            "id": "l1-t35",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Yes, there are plenty in the changing rooms."
+          },
+          {
+            "id": "l1-t36",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Great. OK well could you book me onto..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l1-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the table below. Write **ONE WORD AND/OR A NUMBER** for each answer.",
+            "title": "Oyster Bay Sailing Club Courses",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": true
+            },
+            "layout": "table",
+            "table": [
+              [
+                "Name of course",
+                "What you learn",
+                "Cost",
+                "Other information"
+              ],
+              [
+                "Taster day",
+                "introduction to sailing",
+                "£120 if booking one place",
+                "small groups (max {{1}} people)"
+              ],
+              [
+                "Level 1",
+                "basic theory e.g. understanding the {{2}} and tides\n\nbasic sailing skills including {{3}} information",
+                "£200\n\n{{4}} available for club members\n\nall inclusive (plus a useful {{5}})",
+                "a {{6}} at the end of the course for all participants"
+              ]
+            ],
+            "answers": {
+              "1": [
+                "10",
+                "ten"
+              ],
+              "2": [
+                "weather"
+              ],
+              "3": [
+                "safety"
+              ],
+              "4": [
+                "discount"
+              ],
+              "5": [
+                "dictionary"
+              ],
+              "6": [
+                "certificate"
+              ]
+            }
+          },
+          {
+            "id": "l1-g2",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below. Write **ONE WORD ONLY** for each answer.",
+            "title": "General information",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "- Participants must be able to swim.",
+              "- Bring suitable clothing, a {{7}} and toiletries (e.g. shampoo).",
+              "- There is a {{8}} at the club.",
+              "- Online training {{9}} are recommended.",
+              "- {{10}} are available for course participants."
+            ],
+            "answers": {
+              "7": [
+                "towel"
+              ],
+              "8": [
+                "café",
+                "cafe"
+              ],
+              "9": [
+                "videos"
+              ],
+              "10": [
+                "Lockers"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "l2",
+        "title": "Part 2",
+        "audio": {
+          "src": "audio/part2.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l2-t1",
+            "type": "paragraph",
+            "label": "Man",
+            "text": "Hello and welcome to the film making podcast. In this week's episode, Claire Lemarre talks to us about how to become a makeup artist. Claire's been working as a makeup artist in the film industry for over 20 years and has lots of useful advice about how to get started."
+          },
+          {
+            "id": "l2-t2",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Thanks Ian. Well, before you can become a makeup artist on films you have to spend about 2 years working as a makeup trainee."
+          },
+          {
+            "id": "l2-t3",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "A good place to get your first job would be on a low budget short film. Of course, this means that you'll be working for free. But it's often worth it for the experience. Make sure your transport costs are covered – and remember, there's very unlikely to be any catering provided, so bring plenty of food."
+          },
+          {
+            "id": "l2-t4",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "If you're lucky, you might start out on a big budget film where you'll get the most useful experience. On productions like this, makeup and hair styling are separate departments – so you won't need to bring your curling tongs! But you're likely to get the opportunity to work with a range of age groups, as well as different ethnicities. Doing makeup for special effects is highly specialised, so don't expect to be offered any practical experience in that."
+          },
+          {
+            "id": "l2-t5",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "One problem with working in the makeup department is that it's a high-pressure environment. There are very few times when you'll be bored or have nothing to do. It can be stressful but you'll see that the top makeup artists are very professional – even when they're having to work with directors who are impatient, or unhappy with the makeup artist's work. Follow your supervisor's lead and try to remain calm at all times."
+          },
+          {
+            "id": "l2-t6",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "I've worked with many very famous actors over the years. At first, I found it overwhelming and could hardly speak, I was so in awe. That's preferable, by the way, to becoming too excited and asking for selfies. Now meeting the talent is just a normal part of the job and to be honest most actors don't look that special without all the makeup!"
+          },
+          {
+            "id": "l2-t7",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Every makeup trainee will need a makeup kit, which they'll be expected to have with them at all times. Just the essentials will do for the kinds of tasks you'll be given – it won't be anything complicated. It's worth looking at what the other makeup artists have in their kits – but whatever you do, don't borrow anything without asking first."
+          },
+          {
+            "id": "l2-t8",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "It's very important to build your portfolio. You should take photos of all the work you do and ideally show the different stages of makeup application if you can. But remember you'll need to get approval from the makeup designer in charge of the department. As you'll be sending your portfolio digitally, you won't need to get photos printed."
+          },
+          {
+            "id": "l2-t9",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "So what does a makeup trainee actually do? You need to think about whether you're the right kind of person to do the job and whether you'd enjoy it. So, to give you some idea, here are some of the things you might be required to do."
+          },
+          {
+            "id": "l2-t10",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "You may be asked to help prep an actor ready for makeup. Some actors will arrive having already cleansed and moisturized their skin. But sometimes you'll need to step in and get this done without wasting any time, otherwise the makeup artist will get behind schedule."
+          },
+          {
+            "id": "l2-t11",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "Trainees play a useful role in continuity. It will be your responsibility to take photos, log them digitally and print out a hard copy to put in each actor's file. This information needs to be kept in good order as a reshoot can mean replicating makeup months later."
+          },
+          {
+            "id": "l2-t12",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "General duties mean doing anything from getting the teas and coffees to putting on a wash. Having a positive attitude and being willing to do whatever is asked of you will help you get your next film job."
+          },
+          {
+            "id": "l2-t13",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "You won't be asked to apply makeup to any of the principal cast, only the extras. If there are dozens of extras involved you'll need to keep up a swift pace and not spend too long on each person. It takes quite a lot of confidence to be able to do this well."
+          },
+          {
+            "id": "l2-t14",
+            "type": "paragraph",
+            "label": "Woman",
+            "text": "OK now about terms and conditions..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l2-g1",
+            "type": "mcq-single",
+            "instructions": "Choose the correct letter, **A**, **B** or **C**.\n\n**Working as a makeup trainee**",
+            "questions": [
+              {
+                "number": 11,
+                "prompt": "What should trainees always expect to get when working on low budget short films?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "travel expenses"
+                  },
+                  {
+                    "key": "B",
+                    "text": "a minimum wage"
+                  },
+                  {
+                    "key": "C",
+                    "text": "meals"
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 12,
+                "prompt": "According to the speaker, on big budget films trainees may get experience of",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "makeup for special effects."
+                  },
+                  {
+                    "key": "B",
+                    "text": "working with different ethnicities."
+                  },
+                  {
+                    "key": "C",
+                    "text": "creating a variety of hair styles."
+                  }
+                ],
+                "answer": "B"
+              },
+              {
+                "number": 13,
+                "prompt": "The speaker says a problem for makeup artists is",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "dealing with difficult directors."
+                  },
+                  {
+                    "key": "B",
+                    "text": "being shouted at by their supervisor."
+                  },
+                  {
+                    "key": "C",
+                    "text": "waiting around for hours doing nothing."
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 14,
+                "prompt": "How did the speaker feel when she met famous actors for the first time?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "very shy"
+                  },
+                  {
+                    "key": "B",
+                    "text": "very proud"
+                  },
+                  {
+                    "key": "C",
+                    "text": "very disappointed"
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 15,
+                "prompt": "What advice does the speaker give about makeup kits?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "Always carry a basic kit with you."
+                  },
+                  {
+                    "key": "B",
+                    "text": "Only buy the best products for a makeup kit."
+                  },
+                  {
+                    "key": "C",
+                    "text": "Ask other makeup artists to check your kit."
+                  }
+                ],
+                "answer": "A"
+              },
+              {
+                "number": 16,
+                "prompt": "What advice does the speaker give about creating a portfolio?",
+                "options": [
+                  {
+                    "key": "A",
+                    "text": "Keep print and digital photos."
+                  },
+                  {
+                    "key": "B",
+                    "text": "Only include a small selection of photos."
+                  },
+                  {
+                    "key": "C",
+                    "text": "Get permission to use photos."
+                  }
+                ],
+                "answer": "C"
+              }
+            ]
+          },
+          {
+            "id": "l2-g2",
+            "type": "matching",
+            "instructions": "What ability is required for each of the following duties? Write the correct letter, **A**, **B**, or **C**, next to Questions 17–20.",
+            "optionsTitle": "Abilities",
+            "allowReuse": true,
+            "options": [
+              {
+                "key": "A",
+                "text": "being well-organised"
+              },
+              {
+                "key": "B",
+                "text": "being flexible"
+              },
+              {
+                "key": "C",
+                "text": "working quickly"
+              }
+            ],
+            "questions": [
+              {
+                "number": 17,
+                "prompt": "Prepping an actor",
+                "answer": "C"
+              },
+              {
+                "number": 18,
+                "prompt": "Continuity",
+                "answer": "A"
+              },
+              {
+                "number": 19,
+                "prompt": "General",
+                "answer": "B"
+              },
+              {
+                "number": 20,
+                "prompt": "Applying makeup",
+                "answer": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "title": "Part 3",
+        "audio": {
+          "src": "audio/part3.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l3-t1",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "That lecture from the visiting speaker yesterday was good, wasn't it?"
+          },
+          {
+            "id": "l3-t2",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Yeah. I learned a lot from her about ocean biodiversity. I've already done some reading on it, and I did an assignment on some of the problems associated with it last year, but I especially liked the way her lecture focused on more long-term issues."
+          },
+          {
+            "id": "l3-t3",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Yes, things that aren't currently receiving widespread attention but are likely to be important in the future. That impressed me too. It wasn't exactly a feel-good conclusion because it's hard to see any real solution for a lot of the problems."
+          },
+          {
+            "id": "l3-t4",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "No, though she did point to where policy changes could be made to protect our marine and coastal environments."
+          },
+          {
+            "id": "l3-t5",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Mm. But that's just at a national level. The examples she gave were at a more global level, and they really made it clear to me just how wide-ranging the threats to ocean biodiversity are."
+          },
+          {
+            "id": "l3-t6",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Yes, me too."
+          },
+          {
+            "id": "l3-t7",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "The research project she described was impressive, wasn't it? I'd have thought it was quite unusual to have so many experts working together."
+          },
+          {
+            "id": "l3-t8",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Yeah, and from such different backgrounds. Must have been a really exciting team to work with. I'd heard of a couple of them before – they were involved in research way back in 2009 warning about the dangers of ocean pollution."
+          },
+          {
+            "id": "l3-t9",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "But now people are much more aware of that, aren't they?"
+          },
+          {
+            "id": "l3-t10",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "I suppose so."
+          },
+          {
+            "id": "l3-t11",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Another thing about the research is that the team members came from all round the world. Though I suppose that's not unusual nowadays, now everyone can work remotely."
+          },
+          {
+            "id": "l3-t12",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Right. I liked the way she didn't bombard us with figures – I mean, they were available, but she focused more on the general points they indicated."
+          },
+          {
+            "id": "l3-t13",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Mm. And the description of improvements in systems used for tracking marine animals and things like robots were really interesting."
+          },
+          {
+            "id": "l3-t14",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Yes, and her description of how robotics can be used to investigate threats to biodiversity."
+          },
+          {
+            "id": "l3-t15",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Absolutely."
+          },
+          {
+            "id": "l3-t16",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "While you're here, can we talk about the list of resources we have to evaluate for the seminar tomorrow. I've had a look at them all, but it's been a bit of a rush."
+          },
+          {
+            "id": "l3-t17",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Yeah. What did you think of that article on invasive lionfish? The one claiming they were expanding their habitat throughout the Mediterranean Sea."
+          },
+          {
+            "id": "l3-t18",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Well, the writer went on about how dangerous they were in environmental terms, which is probably true, but he didn't really provide much information to explain why."
+          },
+          {
+            "id": "l3-t19",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "I know what you mean."
+          },
+          {
+            "id": "l3-t20",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "I watched the documentary on microplastics, at least I started to, but then I found it was made ten years ago so I gave up."
+          },
+          {
+            "id": "l3-t21",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "I watched to the end but you're right, it was showing its age. People had hardly heard of microplastics then, whereas now everyone knows about them and how dangerous they are."
+          },
+          {
+            "id": "l3-t22",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Yeah. Did you listen to the podcast on ocean pollution?"
+          },
+          {
+            "id": "l3-t23",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "Mm. I didn't get anything out of it though. Most of it was stating the obvious."
+          },
+          {
+            "id": "l3-t24",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Yes, it mentioned pesticides and plastic and things, and it clearly made the point that they were a bad thing, but everybody knows that anyway. Did you read that book on coastal ecosystems?"
+          },
+          {
+            "id": "l3-t25",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "The one by John Harper? Yes, I found it hard going at first, it went into a lot of detail about things like the effects of offshore windfarms and fish farms, but actually I ended up with a much better understanding of the issues."
+          },
+          {
+            "id": "l3-t26",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Yes, I agree and I thought it was a well-written summary of those. And the diagrams helped a lot too."
+          },
+          {
+            "id": "l3-t27",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "The article on metal toxicity was way above my head, I didn't know anything about how metals from industrial emissions react in the ocean... and I still don't understand it."
+          },
+          {
+            "id": "l3-t28",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "I gave up reading after the first chapter – I just couldn't follow it."
+          },
+          {
+            "id": "l3-t29",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "That podcast on floating marine cities was interesting, though it presented a rather one-sided picture, I thought."
+          },
+          {
+            "id": "l3-t30",
+            "type": "paragraph",
+            "label": "Phil",
+            "text": "Yes, it focused on how this would benefit people and ignored the effects on the environment."
+          },
+          {
+            "id": "l3-t31",
+            "type": "paragraph",
+            "label": "Lucy",
+            "text": "But anyway, shall we ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l3-g1",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [
+              21,
+              22
+            ],
+            "prompt": "Which **TWO** features of the lecture on ocean biodiversity had the greatest impact on the students?",
+            "options": [
+              {
+                "key": "A",
+                "text": "the references to local problems"
+              },
+              {
+                "key": "B",
+                "text": "the broad focus of the examples"
+              },
+              {
+                "key": "C",
+                "text": "the practical suggestions for solutions"
+              },
+              {
+                "key": "D",
+                "text": "the type of issues discussed"
+              },
+              {
+                "key": "E",
+                "text": "the implications for government policy"
+              }
+            ],
+            "answer": [
+              "B",
+              "D"
+            ]
+          },
+          {
+            "id": "l3-g2",
+            "type": "mcq-multi",
+            "instructions": "Choose **TWO** letters, **A–E**.",
+            "numbers": [
+              23,
+              24
+            ],
+            "prompt": "Which **TWO** details about the research project particularly impressed the students?",
+            "options": [
+              {
+                "key": "A",
+                "text": "the team's previous successes"
+              },
+              {
+                "key": "B",
+                "text": "its wide geographical scale"
+              },
+              {
+                "key": "C",
+                "text": "the use of new technology"
+              },
+              {
+                "key": "D",
+                "text": "the extensive statistical evidence"
+              },
+              {
+                "key": "E",
+                "text": "the large range of specialists involved"
+              }
+            ],
+            "answer": [
+              "C",
+              "E"
+            ]
+          },
+          {
+            "id": "l3-g3",
+            "type": "matching",
+            "instructions": "What is the students' opinion of each of the following resources related to ocean biodiversity? Choose **SIX** answers from the box and write the correct letter, **A–H**, next to Questions 25–30.",
+            "optionsTitle": "Opinions",
+            "allowReuse": false,
+            "options": [
+              {
+                "key": "A",
+                "text": "This is aimed at a very specialist audience."
+              },
+              {
+                "key": "B",
+                "text": "This is now rather outdated."
+              },
+              {
+                "key": "C",
+                "text": "This was an effective description of a new danger."
+              },
+              {
+                "key": "D",
+                "text": "This suggests possible ways to improve the situation."
+              },
+              {
+                "key": "E",
+                "text": "This does not give a balanced account."
+              },
+              {
+                "key": "F",
+                "text": "This is too predictable to be useful."
+              },
+              {
+                "key": "G",
+                "text": "This gives insufficient evidence for its claims."
+              },
+              {
+                "key": "H",
+                "text": "This gives a clear explanation of the problems."
+              }
+            ],
+            "questions": [
+              {
+                "number": 25,
+                "prompt": "Article on invasive lionfish",
+                "answer": "G"
+              },
+              {
+                "number": 26,
+                "prompt": "Documentary on microplastics",
+                "answer": "B"
+              },
+              {
+                "number": 27,
+                "prompt": "Podcast on ocean pollution",
+                "answer": "F"
+              },
+              {
+                "number": 28,
+                "prompt": "Book on coastal ecosystems",
+                "answer": "H"
+              },
+              {
+                "number": 29,
+                "prompt": "Article on metal toxicity",
+                "answer": "A"
+              },
+              {
+                "number": 30,
+                "prompt": "Podcast on floating marine cities",
+                "answer": "E"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "l4",
+        "title": "Part 4",
+        "audio": {
+          "src": "audio/part4.mp3",
+          "durationSec": 300
+        },
+        "transcript": [
+          {
+            "id": "l4-t1",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Much of the world now lives in an industrial civilisation. But this has only become possible because we have the necessary natural resources. There are three types of natural resource without which industry could not exist. One of these is metal – without that we'd have no machines and no transportation. Another is fossil fuels, which we need to power those machines. But there's a third resource that's essential to connect the different parts of a machine together with belts and pipes and shock absorbers, and that is rubber. It's now used in over 40,000 products, from waterproof footwear to surgical gloves."
+          },
+          {
+            "id": "l4-t2",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "At present, we have two types of rubber in common use. One is natural rubber, which nearly all comes from the Pará rubber tree. This was originally native to Brazil, but is now cultivated on plantations in South-East Asia. Recently, however, concern's been growing that supplies may soon be insufficient for the world's needs. So what exactly is limiting the supply of natural rubber?"
+          },
+          {
+            "id": "l4-t3",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Well, for one thing, rubber trees don't just spring up overnight. It can take eight to ten years for a tree to start producing rubber, so cultivating them's a slow process. And this leads to another problem. With most crops, farmers don't have to think very far ahead, so they can easily change what crop they produce, or how much of a crop they produce, if they find the demand for that crop is rising or falling. But if you have to plant eight or ten years ahead, that's much harder. And also the rubber tree's very choosy about where it grows. It needs the right temperature, the right amount of rainfall, and the right altitude – not too high and not too low. The result is that it can't be grown in the northern or southern parts of the globe, only around the equator. Another problem is that the rubber is basically extracted in the same way as it's been done for hundreds of years, and that's by hand, by making small cuts in the trunk of the tree, and putting a little cup there to catch the latex, as the rubber is called. It's very labour-intensive. And it's not just the initial production that's limiting supplies. With other resources such as water and glass, when we've finished using them we can recycle them, but although this is also possible with rubber, it's very difficult, so that also reduces the amount we have available."
+          },
+          {
+            "id": "l4-t4",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "And in the last few years, there have been new threats to the supply of natural rubber. One problem is linked to the fact that nearly all the rubber trees in South-East Asia are descended from just a small number of seeds brought from Brazil in the nineteenth century. This means that there's very little genetic diversity among the trees, which in turn makes them very vulnerable to disease. The most dangerous threat is a fungus, which destroyed large numbers of rubber trees in Brazil, and which could cause devastation to plantations worldwide. Another problem is that farmers in South-East Asia are increasingly turning to the cultivation of palm oil, which is easier and more profitable for them. And finally, in recent years South-East Asia, like other parts of the world, has been repeatedly hit by extreme types of weather, and this looks likely to continue in the future."
+          },
+          {
+            "id": "l4-t5",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "However, as well as using natural rubber, it's also possible to make rubber synthetically. This works very well for some purposes, for example, making engine parts, or silicone pots and pans used for cooking. But compared with natural rubber, it's not anything like as strong, and this means it can't replace natural rubber in other products. For example, while a mixture of natural rubber and synthetic rubber works well in car tyres, only natural rubber can stand up to the extreme speeds of aircraft tyres during take-off and landing."
+          },
+          {
+            "id": "l4-t6",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "So for some time, scientists have been looking for alternative sources of natural rubber. One that's been known about for some time seems initially to be a rather unlikely source. It's a wild plant with yellow flowers that we normally regard as a weed when we see it in our gardens. But when it's pulled up and its roots cut open, they're found to contain rubber."
+          },
+          {
+            "id": "l4-t7",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Now, compared to the rubber tree, dandelions produce relatively small amounts of rubber, but unlike rubber trees, they're very adaptable. They'll grow in all sorts of places, and they don't need rich soil. So at present there are several projects underway investigating the possibility of using dandelions as a source of rubber."
+          },
+          {
+            "id": "l4-t8",
+            "type": "paragraph",
+            "label": "Lecturer",
+            "text": "Another possibility is a desert shrub grown in Mexico and Texas ..."
+          }
+        ],
+        "groups": [
+          {
+            "id": "l4-g1",
+            "type": "gap-fill",
+            "instructions": "Complete the notes below. Write **ONE WORD ONLY** for each answer.",
+            "title": "Sources of rubber",
+            "wordLimit": {
+              "maxWords": 1,
+              "allowNumber": false
+            },
+            "layout": "text",
+            "lines": [
+              "Three resources which are essential for industrial civilisation",
+              "- {{31}}",
+              "- fossil fuels",
+              "- rubber",
+              "**Natural rubber**",
+              "This mainly comes from the Pará rubber tree, now cultivated in South-East Asia.",
+              "The supply is limited because",
+              "- the growth of the tree is {{32}}",
+              "- production cannot easily be adjusted because of increasing or decreasing {{33}}",
+              "- the tree only grows near the {{34}}",
+              "- extracting the latex (rubber) is labour-intensive",
+              "- it is very difficult to {{35}} rubber after production.",
+              "**New threats include**",
+              "- lack of genetic diversity, leading to danger of disease caused by a {{36}}",
+              "- a shift to the cultivation of palm oil",
+              "- extreme {{37}} events.",
+              "**Synthetic rubber**",
+              "- may be used for engine parts and cooking utensils",
+              "- is less {{38}} than natural rubber",
+              "- is unsuitable for many purposes e.g. the tyres of aircraft.",
+              "**An alternative source of natural rubber**",
+              "- A wild flower (a type of dandelion) has rubber in its {{39}}.",
+              "- It can be grown in many locations and does not require good {{40}}."
+            ],
+            "answers": {
+              "31": [
+                "metal(s)"
+              ],
+              "32": [
+                "slow"
+              ],
+              "33": [
+                "demand"
+              ],
+              "34": [
+                "equator"
+              ],
+              "35": [
+                "recycle"
+              ],
+              "36": [
+                "fungus"
+              ],
+              "37": [
+                "weather"
+              ],
+              "38": [
+                "strong"
+              ],
+              "39": [
+                "roots"
+              ],
+              "40": [
+                "soil"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "w1",
+        "number": 1,
+        "title": "Writing Task 1",
+        "minWords": 150,
+        "prompt": [
+          {
+            "id": "w1p1",
+            "type": "paragraph",
+            "text": "You should spend about 20 minutes on this task."
+          },
+          {
+            "id": "w1p2",
+            "type": "paragraph",
+            "text": "The graph below gives information about the number of jobs in four sectors of the economy in the US between 1960 and 2020."
+          },
+          {
+            "id": "w1p3",
+            "type": "paragraph",
+            "text": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+          },
+          {
+            "id": "w1p4",
+            "type": "image",
+            "src": "images/task1.png",
+            "alt": "Number of jobs in four sectors of the economy in the US, 1960–2020 (Manufacturing, Retail, Agriculture, Healthcare)"
+          },
+          {
+            "id": "w1p5",
+            "type": "paragraph",
+            "text": "Write at least 150 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w1s1",
+            "type": "heading",
+            "text": "Candidate response (Band 5.5)"
+          },
+          {
+            "id": "w1s2",
+            "type": "paragraph",
+            "text": "The graph shows how changes are occupations in four different kind of jobs in the US from 1960 to 2020."
+          },
+          {
+            "id": "w1s3",
+            "type": "paragraph",
+            "text": "In 1960, the number of Manufacturing is the highest in these four sectors, 15 millions, and the second highest is Retail and Agriculture as a same number (5 million). I can see the hugh gap between highest number of occupations and second's in 1960. Moreover, Healthcare is lowest number at approximately 2.5 million."
+          },
+          {
+            "id": "w1s4",
+            "type": "paragraph",
+            "text": "Firstly, the number of healthcare increace dramatically rather than the other three sectors. People who work as a healthcare had grown more than six times in 60 years, which is the highest number in 2020 with Retail sector. Furthermore, the number of Retail is also great rise."
+          },
+          {
+            "id": "w1s5",
+            "type": "paragraph",
+            "text": "Manufacturing was most common jobs in 1960, however these declined from 15 million to 13 million in 2020."
+          },
+          {
+            "id": "w1s6",
+            "type": "paragraph",
+            "text": "In addition, Agriculture was third highest in 1960 and had decreased 6 million to 2 million, which is the lowest in 2020."
+          },
+          {
+            "id": "w1s7",
+            "type": "paragraph",
+            "text": "To sum up, it can be seen that the economy in the US changed significantly in 60 years from 1960 to 2020, and at the same time occupations had been altered."
+          },
+          {
+            "id": "w1s8",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w1s9",
+            "type": "paragraph",
+            "text": "This response is a good attempt at the task. It does include the main information in the line chart but there are some details missing, for example, manufacturing [declined from 15 million to 13 million] with no mention of the peak in 1980 at 20 million."
+          },
+          {
+            "id": "w1s10",
+            "type": "paragraph",
+            "text": "There is an attempt at an overview in the final paragraph, [To sum up, it can be seen that the economy in the US changed significantly in 60 years from 1960 to 2020, and at the same time occupations had been altered.] However, this is too generic. An overview needs to summarise the main changes that have occurred."
+          },
+          {
+            "id": "w1s11",
+            "type": "paragraph",
+            "text": "Ideas are presented coherently. There are some nice examples of cohesive devices [Moreover | Firstly | In addition | To sum up] but some overuse [Furthermore | however]."
+          },
+          {
+            "id": "w1s12",
+            "type": "paragraph",
+            "text": "Some effective vocabulary is used [second highest | approximately | dramatically | common | significantly | altered] but, generally, the lapses in word choice have a negative impact on the score, [healthcare / jobs in healthcare | as a healthcare / as a healthcare assistant]. Spelling is generally good, with a sprinkle of errors [hugh / huge] that do not impede understanding. Grammatical structures are not well controlled, with frequent errors, for example, in verb tenses [how changes are occupations / changes in occupations | increase / increased], countable forms [four different kind of / kinds of | Manufacturing was most common jobs / Manufacturing jobs were the most common / Manufacturing was most common] and articles [as a same number / as the same number]."
+          },
+          {
+            "id": "w1s13",
+            "type": "paragraph",
+            "text": "To achieve a higher score, the candidate should include an overview that summarises the main changes, and demonstrate a greater level of accuracy in vocabulary and grammar."
+          },
+          {
+            "id": "w1s14",
+            "type": "heading",
+            "text": "Example overview"
+          },
+          {
+            "id": "w1s15",
+            "type": "paragraph",
+            "text": "To sum up, it can be seen that the economy in the US changed significantly in 60 years, with jobs in manufacturing starting out as the highest, but being overtaken by the rising numbers in the retail and healthcare sectors by the end, and a downward trend in the numbers of jobs in the agricultural sector."
+          }
+        ]
+      },
+      {
+        "id": "w2",
+        "number": 2,
+        "title": "Writing Task 2",
+        "minWords": 250,
+        "prompt": [
+          {
+            "id": "w2p1",
+            "type": "paragraph",
+            "text": "You should spend about 40 minutes on this task."
+          },
+          {
+            "id": "w2p2",
+            "type": "paragraph",
+            "text": "Write about the following topic:"
+          },
+          {
+            "id": "w2p3",
+            "type": "paragraph",
+            "text": "The best way to provide enough homes in large cities is to build tall apartment blocks."
+          },
+          {
+            "id": "w2p4",
+            "type": "paragraph",
+            "text": "To what extent do you agree or disagree with this statement?"
+          },
+          {
+            "id": "w2p5",
+            "type": "paragraph",
+            "text": "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+          },
+          {
+            "id": "w2p6",
+            "type": "paragraph",
+            "text": "Write at least 250 words."
+          }
+        ],
+        "sampleAnswer": [
+          {
+            "id": "w2s1",
+            "type": "heading",
+            "text": "Candidate response (Band 7)"
+          },
+          {
+            "id": "w2s2",
+            "type": "paragraph",
+            "text": "Firstly, tall apartment blocks economize land area since it makes use of its vertical space compared to multiple residential areas which waste a major portion of area, multiple apartments can squeeze in more homes at each floor. Besides, heavily populated cities are rife with locals and expatriates seeking a place to live in a while they go about their business there. By utilising the apartment's geometrical structure, more homes can be provided for them at a cheaper cost."
+          },
+          {
+            "id": "w2s3",
+            "type": "paragraph",
+            "text": "Moreover, apartment blocks usually offer homes at a price lower than the ones set for onland homes. Bungalows, semi-detached, double story houses and others would usually be a pain in the wallet for someone without a stable or sufficient income, much like those who are new to the city. By building more apartments, more affordable housing can be accessed by many layers of the society. To paint a picture, we can visualize an example of a rookie worker at a major firm in a big city like Kuala Lumpur. He or she might not be planning to permanently reside there and raise a family but they definitely have the option of a stable house to return to at the end of a day's work. For families, they definitely can benefit the most as they do not have to pay a throat-choking price while still juggling the cost of raising children and dealing with bills and taxes."
+          },
+          {
+            "id": "w2s4",
+            "type": "paragraph",
+            "text": "In conclusion, governments should implement an urban-planning scheme which involve building more tall apartment blocks in large cities. In doing so, the percentage of homelessness may decrease largely. Not only that, the productivity of the city will improve and boost the country's overall economy. Homes are crucial for a harmonious and safe community as well as healing one's mental health. Although there may be other mechanisms in place to achieve this common goal, I still stand firm with my reasons."
+          },
+          {
+            "id": "w2s5",
+            "type": "heading",
+            "text": "Examiner's comment"
+          },
+          {
+            "id": "w2s6",
+            "type": "paragraph",
+            "text": "This is a strong response overall. The first part addresses the benefits of tall apartment blocks, and includes the efficient use of 'vertical space' to fit in more homes, the benefits of 'geometrical structure' providing cheaper costs. The writer states that homes in apartments are usually more affordable and gives examples of [rookie workers] and [families] in Kuala Lumpur, having a safe place to return to [at the end of a day's work]."
+          },
+          {
+            "id": "w2s7",
+            "type": "paragraph",
+            "text": "There is no mention of the advantages of other types of homes, but in this kind of question, it does not need to be presented. In the conclusion, the writer states that governments should build these kinds of tall apartment blocks, to decrease homelessness, increase the economy, and benefit community mental health."
+          },
+          {
+            "id": "w2s8",
+            "type": "paragraph",
+            "text": "Progression is logical. Linking expressions are appropriate [Firstly | Besides | By... | Moreover | To paint a picture] with some good examples of reference [the ones | those who are | which] and paragraphing is helpful."
+          },
+          {
+            "id": "w2s9",
+            "type": "paragraph",
+            "text": "Vocabulary use is strong with some precise meanings and effective collocation [squeeze in | rife with | stable or sufficient income | implement | boost | harmonious | healing one's mental health | mechanisms in place | common goal]. There are some small slips in lexis [onland homes | throat-choking price] although the meaning is clear. Sentences are varied and contain complex structures. There are multi-clause sentences with a range of structures, including modal verbs [might | can | should], but a few errors remain."
+          },
+          {
+            "id": "w2s10",
+            "type": "paragraph",
+            "text": "Overall, this is a good response. To achieve a higher score, the candidate should include a few more ideas around the 'best way' to provide enough homes. Comparing the 'tall apartment blocks' to other solutions for providing enough homes would be beneficial."
+          }
+        ]
+      }
+    ]
+  }
+}
